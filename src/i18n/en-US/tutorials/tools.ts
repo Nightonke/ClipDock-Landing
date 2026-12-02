@@ -188,80 +188,105 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "transcode-video-iphone": {
     "title": "How to convert and compress videos on iPhone and iPad",
-    "description": "Use Transcode Video to change a video’s format or reduce its file size. Choose a format, resolution, and quality, then preview the exported result.",
-    "intro": "Use Transcode Video to change a video’s format or reduce its file size. Choose a format, resolution, and quality, then preview the exported result.",
+    "description": "Apple Photos has no video format or bitrate converter. Transcode MP4, MOV, or M4V clips locally on iPhone with ClipDock—balance H.264/HEVC, resolution, quality, and sound.",
+    "intro": "Apple Photos saves camera clips as MOV/HEVC and offers no built-in way to convert containers to universal MP4 or dial down resolution and bitrate for smaller uploads. ClipDock’s Transcode Video runs offline on your iPhone or iPad, letting you pick the container, codec, resolution, and quality preset—or strip audio—before saving a separate copy.",
+    "overview": {
+      "title": "Before you transcode: container vs. codec vs. bitrate (and free vs. VIP)",
+      "sections": [
+        {
+          "title": "Container (MP4, MOV, M4V) vs. Codec (H.264, HEVC*)",
+          "text": "Output Format chooses the file wrapper: MP4 plays reliably across browsers, Windows, Android, and iOS; MOV and M4V suit Apple software and legacy media players. Inside that wrapper, Codec controls compression—H.264 offers the broadest compatibility across older apps and TVs, whereas HEVC* (VIP) compresses detail into smaller files when the receiving device supports it."
+        },
+        {
+          "title": "How resolution, quality preset, and bitrate shrink file size",
+          "text": "Lowering Resolution (such as 720p or 480p) or switching Output Quality to Smaller Size reduces file size far more reliably than re-encoding at the same dimensions. Bitrate controls data rate per second: Auto adjusts automatically, while Target Size* and Custom Bitrate* let VIP users aim for strict upload caps."
+        },
+        {
+          "title": "Free controls vs. starred VIP options",
+          "text": "Without a subscription, you can convert between MP4, MOV, and M4V using H.264, Original (non-HD) / 720p / 480p resolution, High Quality / Standard / Smaller Size presets, Keep Sound or Mute, and Auto bitrate—matching the tested 6-second 640×338 run below. 1080p*, original high resolution, HEVC*, Target Size*, and Custom Bitrate* require VIP."
+        },
+        {
+          "title": "Cut dead footage first to save more space without losing clarity",
+          "text": "Trimming off unused seconds shrinks a video faster than heavy compression, and cropping/padding canvas belongs in Resize / Canvas rather than Transcode Video.",
+          "link": {
+            "label": "Trim unwanted seconds before compressing",
+            "href": "/articles/trim-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Unhappy with the compression?",
-        "text": "Keep the original and compare settings on a short clip. Avoid repeatedly compressing an already compressed result."
+        "title": "Compressed output looks blocky or barely shrunk",
+        "text": "Always keep your original video and test settings on a short clip first. Re-transcoding an already compressed clip repeatedly smears text and dark gradients without saving much space—lower resolution one step (e.g., to 720p or 480p) or trim dead seconds instead."
       }
     ],
     "faq": [
       {
-        "question": "Why is the file not much smaller?",
-        "answer": "The input may already be small, or output settings may preserve more quality. Duration, dimensions, codec, and bitrate all affect size."
+        "question": "Why did my transcoded video barely shrink—or turn out slightly larger?",
+        "answer": "If the source clip was already heavily compressed or low bitrate, choosing High Quality or keeping Original dimensions with H.264 can allocate as much or more data than the original file. Switch Output Quality to Smaller Size, step Resolution down to 720p or 480p, or use VIP Target Size* / HEVC*."
       },
       {
-        "question": "Will choosing 1080p make a low-resolution video clearer?",
-        "answer": "Upscaling does not create source detail that was never present. Judge the actual viewing result."
+        "question": "Will picking 720p or 1080p* make a low-resolution video look sharper?",
+        "answer": "No. Upscaling a 640×338 or 480p clip only creates more pixels around the same blurry detail while increasing file size. Keep Original resolution (or step down when shrinking HD footage) and judge the actual playback preview."
       }
     ],
     "steps": [
       {
         "title": "Open Transcode Video in Process",
-        "text": "Open Process, then tap Transcode Video."
+        "text": "Switch to ClipDock’s Process tab at the bottom and tap Transcode Video. All conversion runs locally on your iPhone or iPad."
       },
       {
-        "title": "Choose the video to process",
-        "text": "In Select Video, tap Choose from Photos or Choose from Files and select your video. You can import a video even when the download list is empty."
+        "title": "Import a video from Photos or Files",
+        "text": "On Select Video, choose Choose from Photos or Choose from Files to pick your clip. Local clips work right away even if your ClipDock download list is empty."
       },
       {
-        "title": "Choose format, quality, and resolution",
-        "text": "Inspect Output Format, Output Quality, and Resolution, then decide whether to retain sound.",
+        "title": "Set Output Format, Output Quality, Resolution, and Sound",
+        "text": "Configure Output Format, Output Quality, Resolution, and Sound to match where the file is going—for example, MP4, Standard, Original, and Keep Sound.",
         "sections": [
           {
-            "title": "Output Format: MP4, MOV, and M4V",
-            "text": "These are file containers. Start with MP4 for everyday sharing, or use MOV or M4V if the receiving software requires it. The extension and the codec inside it are different concepts."
+            "title": "Output Format: MP4 vs. MOV vs. M4V",
+            "text": "Pick MP4 for everyday web uploads, messaging apps, and cross-platform sharing. Choose MOV or M4V only when a specific editor or Apple workflow asks for those containers."
           },
           {
-            "title": "Output Quality: detail versus size",
-            "text": "High Quality favors detail, Standard balances the choices, and Smaller Size favors a smaller file. Content and other settings still affect the result, so do not rely on the preset name alone."
+            "title": "Output Quality: High Quality, Standard, or Smaller Size",
+            "text": "High Quality prioritizes crisp text and fine textures, Standard balances clarity and size (used in the tested run), and Smaller Size pushes compression harder for email or chat limits. Final size still depends on motion and source complexity."
           },
           {
-            "title": "Resolution and Sound",
-            "text": "Options include Original, 720p, 480p, and 1080p*. Original keeps the source dimensions; this example is 640×338. Sound offers Keep Sound and Mute. Reducing resolution may reduce size; increasing it cannot recover missing detail."
+            "title": "Resolution (Original, 720p, 480p, 1080p*) and Sound",
+            "text": "Original preserves source dimensions—640×338 in the tested example—while 720p and 480p downscale larger footage to save space; 1080p* and original HD/4K export require VIP. Set Sound to Keep Sound or Mute if you want a silent clip."
           }
         ]
       },
       {
-        "title": "Understand codec and bitrate",
-        "text": "Scroll to Codec, Bitrate, and the output summary. Confirm it matches your choices before tapping Start Processing.",
+        "title": "Select Codec and Bitrate, then review the summary",
+        "text": "Scroll down to Codec, Bitrate, and the output summary card to verify every parameter before tapping Start Processing.",
         "sections": [
           {
-            "title": "Codec: H.264 and HEVC*",
-            "text": "H.264 is a starting option. HEVC requires VIP and can offer efficient compression, but check support in the app or device that will play the file. MP4 can contain different codecs."
+            "title": "Codec: H.264 (free) vs. HEVC* (VIP)",
+            "text": "Use H.264 when universal playback across Android, Windows, browsers, and older players matters most. HEVC* requires VIP and saves extra space at similar visual quality, though older apps may not accept HEVC MP4s."
           },
           {
-            "title": "Bitrate: Auto, Target Size*, and Custom Bitrate*",
-            "text": "Auto lets the tool choose. Target Size and Custom Bitrate require VIP. Under comparable conditions, a lower bitrate often makes a smaller file but can introduce more visible compression artifacts."
+            "title": "Bitrate: Auto vs. Target Size* and Custom Bitrate*",
+            "text": "Auto chooses a bitrate suited to your chosen resolution and quality preset. Target Size* and Custom Bitrate* are VIP controls for hitting strict file-size caps—note that forcing too low a bitrate introduces visible blocking."
           },
           {
-            "title": "VIP options in the illustrated version",
-            "text": "The page lists HEVC, 1080p, original high resolution, target size, and custom bitrate as VIP. This example exports low-resolution source media using Original, Standard, Keep Sound, and Auto."
+            "title": "What was tested in the illustrated version",
+            "text": "The tested run used free settings—MP4 container, H.264 codec, Original resolution (640×338), Standard quality, Keep Sound, and Auto bitrate—exporting a roughly six-second video. VIP options (HEVC*, 1080p*, original high resolution, Target Size*, and Custom Bitrate*) were not run."
           }
         ]
       },
       {
-        "title": "Check the result, then save or keep processing",
-        "text": "Preview the exported video and compare its size and quality with the original. Check text edges, dark areas, and fast movement before saving.",
+        "title": "Verify playback and save or chain another tool",
+        "text": "Compare the exported video’s file size and picture quality against your original—checking sharp text, dark shadows, and fast movement—before saving.",
         "sections": [
           {
-            "title": "Preview and save",
-            "text": "Play the result and check picture, duration, and sound, then tap Save to Photos. The first save may require permission to add photos and videos. After the success message, check the file in Photos."
+            "title": "Preview first, then Save to Photos",
+            "text": "Play the result from start to finish to confirm audio sync and duration, then tap Save to Photos (granting Photos permission on first save) and confirm the new copy appears in Apple Photos."
           },
           {
-            "title": "What the other buttons do",
-            "text": "Keep Processing takes the result into tool selection. Share File opens sharing options. Done closes the result page; it does not save to Photos."
+            "title": "Keep Processing, Share File, or Done",
+            "text": "Tap Keep Processing to feed the transcoded clip straight into Resize, Trim, or Video to GIF, or Share File to send the file to Files, AirDrop, or another app. Done closes the screen without saving to Photos."
           }
         ]
       }
@@ -359,120 +384,149 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "join-videos-iphone": {
     "title": "How to join several videos on iPhone and iPad",
-    "description": "Use Stitch Videos to combine travel clips, event footage, or recorded explanations in sequence. Choose the opening video, add the remaining clips, and arrange their order.",
-    "intro": "Use Stitch Videos to combine travel clips, event footage, or recorded explanations in sequence. Choose the opening video, add the remaining clips, and arrange their order.",
+    "description": "Apple Photos cannot merge multiple clips into one video. Combine videos sequentially on iPhone with ClipDock’s Stitch Videos—set clip order, check dimensions and audio, and save to Photos.",
+    "intro": "Apple’s Photos app lets you trim a single clip, but it has no built-in way to merge several recordings into one continuous video. ClipDock’s Stitch Videos combines clips from Photos, Files, or Downloads straight on your device—putting your chosen main video first and letting you reorder every clip appended after it.",
+    "overview": {
+      "title": "Before you stitch: clip order, aspect ratio, duration, and audio",
+      "sections": [
+        {
+          "title": "How Stitch Videos orders your clips (Main + appended list)",
+          "text": "Unlike multi-track timelines where every clip slides freely, Stitch Videos locks the first video you pick as the opening clip, then plays appended clips (Clip 2, Clip 3, and so on) in top-to-bottom order. Choosing your true opening scene first saves having to rebuild the list later."
+        },
+        {
+          "title": "Matching resolution and aspect ratio before joining",
+          "text": "Stitch Videos does not include crop, padding, or canvas-sizing controls—its main preview only displays the opening source’s pixel dimensions (640×338 in the tested example). If you are mixing vertical iPhone clips with horizontal footage, normalize their aspect ratio first so subjects aren’t mismatched.",
+          "link": {
+            "label": "Match aspect ratios first with Resize / Canvas",
+            "href": "/articles/resize-video-iphone/"
+          }
+        },
+        {
+          "title": "Audio handling, transitions, and rounded clip durations",
+          "text": "Clips join back-to-back with their existing audio tracks and no crossfade transitions or background music overlay. Each row in the appended list rounds clip length to whole seconds (for example, 02:26 + 05:11 + 04:10 produced an 11:46 total), so always scrub across the join points in the preview before saving."
+        },
+        {
+          "title": "Need to cut mistakes out of clips before merging?",
+          "text": "Stitch Videos joins whole files end-to-end. If any clip has dead lead-in or unwanted middle sections, trim the clean segments first and stitch only the keepers together.",
+          "link": {
+            "label": "Trim individual clips before joining",
+            "href": "/articles/trim-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "The sources have different orientations or dimensions",
-        "text": "This stitching page has no separate canvas, crop, or padding settings. Use Resize / Canvas or an appropriate tool to prepare sources when aspect ratio matters, then stitch and inspect the output."
+        "title": "Mixing portrait and landscape clips or mismatched sizes",
+        "text": "Because Stitch Videos has no built-in canvas, crop, or background-fill controls, run mismatched clips through Resize / Canvas beforehand so every clip shares the same framing, then inspect the stitched result across every cut."
       },
       {
-        "title": "Avoid leaving an already arranged setup",
-        "text": "The magic-wand control opens Quick Edit for the main video. Returning to Stitch Videos through it can reset the appended list. Start processing directly after arranging clips, or recheck the appended list after switching tools."
+        "title": "Do not tap Quick Edit after arranging appended clips",
+        "text": "The magic-wand icon next to the main clip opens Quick Edit. Returning to Stitch Videos from Quick Edit can clear your appended clip list—either make quick edits before adding clips, or recheck your appended list before tapping Start Processing."
       }
     ],
     "faq": [
       {
-        "question": "Why does 2 clips added produce three clips?",
-        "answer": "The count excludes the main opening video: one main clip plus two appended clips is three."
+        "question": "Why does 2 clips added produce three videos joined together?",
+        "answer": "The added counter only counts clips appended via Add Video, excluding your opening main video. One main clip plus two appended clips equals three clips in the final timeline."
       },
       {
-        "question": "Can I move an added clip before the main video?",
-        "answer": "The arrows only reorder the appended list, and its first up arrow is disabled. Reselect the main video to change the opening."
+        "question": "Why can’t I move Clip 2 above the main video?",
+        "answer": "The up and down arrows only reorder the appended list, so the first appended clip’s up arrow stays disabled. To put a different video at the very beginning, go back and reselect the main video first."
       },
       {
-        "question": "Can I set transitions, background music, or output quality here?",
-        "answer": "This stitching page does not offer those options. It previews the main video, adds clips, and changes their appended order. Use the corresponding tools for other effects."
+        "question": "Can I add fade transitions, background music, or pick output resolution here?",
+        "answer": "No. Stitch Videos focuses strictly on sequential joining and clip order, with no transition effects, music tracks, or independent resolution/quality pickers on that screen."
       },
       {
-        "question": "Why is the video missing from Photos after Done?",
-        "answer": "Done only closes the result. Use Save to Photos separately and confirm the success message and permissions."
+        "question": "Why wasn’t my joined video saved to Apple Photos after tapping Done?",
+        "answer": "Done closes the result screen without exporting. Tap Save to Photos separately, grant Photos permission on first use, and wait for the Saved to Photos confirmation."
       }
     ],
     "steps": [
       {
         "title": "Open Stitch Videos in Process",
-        "text": "Open Process, then tap Stitch Videos."
+        "text": "Switch to ClipDock’s Process tab at the bottom and tap Stitch Videos. Stitching runs locally on your iPhone or iPad."
       },
       {
-        "title": "Choose and preview the main video",
-        "text": "In Select Video, use Choose from Photos to select the first clip. This main video will be the opening of the result. Check the source when the settings page appears.",
+        "title": "Select and verify the opening main video",
+        "text": "In Select Video, tap Choose from Photos (or Choose from Files) to pick the clip that should open your merged video, then inspect the main clip card on the setup screen.",
         "sections": [
           {
-            "title": "Preview, filename, and timeline",
-            "text": "Play the main video with the center button. Its filename, current position, and duration help identify the correct version. The example shows 02:26, which is the main video’s duration, not the joined total."
+            "title": "Check filename, playback, and opening duration",
+            "text": "Tap the center play button to confirm you picked the right take. The 02:26 timestamp shown in the example is just this main clip’s duration—not the final stitched length."
           },
           {
-            "title": "What does 640×338 mean?",
-            "text": "It is the current source’s pixel dimensions, rather than an output-size selector. This stitching page shows no independent resolution, frame-rate, or quality settings."
+            "title": "Read the pixel readout (640×338)",
+            "text": "Dimensions such as 640×338 report the opening video’s resolution rather than a quality selector. Stitch Videos offers no separate resolution, frame-rate, or bitrate picker."
           },
           {
-            "title": "Why does it show 0 clips added?",
-            "text": "The count includes only clips appended with Add Video, excluding the main video above. Zero means none have been appended yet. Add at least one more to join videos."
+            "title": "Why the badge starts at 0 clips added",
+            "text": "0 clips added means you have only picked the opening main video so far. You need to append at least one additional clip under Processing Options to merge."
           }
         ]
       },
       {
-        "title": "Add the following clips",
-        "text": "Tap Add Video under Processing Options and choose a source in Select Videos to Stitch. This example continues with Choose from Photos.",
+        "title": "Append the rest of your clips with Add Video",
+        "text": "Tap Add Video under Processing Options to open Select Videos to Stitch, then pick the remaining clips—the tested example continues with Choose from Photos.",
         "sections": [
           {
-            "title": "Choose among three sources",
-            "text": "Choose from Downloads uses the app’s downloaded videos. Choose from Photos uses the system library. Choose from Files opens the file picker. Photos videos do not need to be downloaded again to be joined."
+            "title": "Combine clips from Downloads, Photos, or Files",
+            "text": "You can pull clips from Choose from Downloads (videos saved in ClipDock), Choose from Photos (your Camera Roll), or Choose from Files. Camera-roll clips do not need to be downloaded again."
           },
           {
-            "title": "Select multiple Photos videos and confirm",
-            "text": "Selected thumbnails show sequence numbers. Tap the blue checkmark at the upper right to import. Use Add Video again if needed. Check the list count afterward to avoid adding the main video twice."
+            "title": "Multi-select in Photos and avoid duplicates",
+            "text": "Tap multiple thumbnails in Photos—numbered badges show your selection order—then tap the top-right blue checkmark to import. Run Add Video again if you need clips from another source, and make sure you did not accidentally re-add the main video."
           }
         ]
       },
       {
-        "title": "Check counts and reorder the added clips",
-        "text": "The added count excludes the opening video: 2 clips added means three clips in total. The appended list starts with Clip 2 and plays from top to bottom after the main video.",
+        "title": "Verify the clip count and reorder appended clips",
+        "text": "Confirm the total—2 clips added means three clips overall—and arrange Clip 2, Clip 3, and beyond in top-to-bottom playback order.",
         "sections": [
           {
-            "title": "Up and down arrows reorder appended clips",
-            "text": "Use the up and down arrows to reorder appended clips. The first cannot move farther up and the last cannot move farther down. Both arrows are disabled when there is only one appended clip."
+            "title": "Reordering with the up and down arrows",
+            "text": "Tap the up and down arrows beside any appended clip to swap positions. The top appended clip cannot move higher and the bottom clip cannot move lower; both arrows stay disabled if only one clip is appended."
           },
           {
-            "title": "The main video stays at the beginning",
-            "text": "The main video is not part of the appended sorting list. To change the opening clip, go back and choose a different main video, then add the following clips."
+            "title": "Replacing the opening main video",
+            "text": "Because the main video sits outside the appended sorting list, changing which clip plays first requires going back to Select Video to pick a new main clip and re-adding the rest."
           },
           {
-            "title": "Thumbnails, duration, and removal",
-            "text": "Use each row’s thumbnail, filename, and duration to identify it. The red trash icon removes that appended clip. Check order and duplicates. This example runs main video 02:26 → Clip 2 05:11 → Clip 3 04:10."
+            "title": "Inspect thumbnails, durations, and remove extras",
+            "text": "Use each row’s thumbnail, filename, and duration to double-check sequence and remove duplicates with the red trash icon. The tested run chains Main 02:26 → Clip 2 05:11 → Clip 3 04:10."
           }
         ]
       },
       {
-        "title": "Start stitching and follow progress",
-        "text": "Tap Start Processing when the clips are ready. The dialog shows Processing video and a percentage. Wait for the result page.",
+        "title": "Start stitching and monitor progress",
+        "text": "Tap Start Processing once the order looks right, then wait for the Processing video percentage bar to finish and load the result screen.",
         "sections": [
           {
-            "title": "Completion notifications and background processing",
-            "text": "Longer jobs offer Notify me when complete. Enable it if needed and respond to system notification prompts. The dialog says you can switch to the background and the app will try to continue; it does not guarantee iOS will let it run indefinitely."
+            "title": "Completion alerts and switching away during long merges",
+            "text": "Longer exports show a Notify me when complete toggle—turn it on and allow notifications if prompted. While ClipDock attempts to keep running in the background, iOS can pause long background tasks, so stay in the app for large multi-minute merges when possible."
           },
           {
-            "title": "Cancel stops processing",
-            "text": "Cancel stops the current job, rather than merely hiding the progress window. Keep the job running if you still need the output."
+            "title": "Cancel aborts the merge",
+            "text": "Tapping Cancel terminates the export completely rather than hiding the progress sheet. Leave the dialog open until processing completes."
           }
         ]
       },
       {
-        "title": "Preview and save the joined video",
-        "text": "Preview the joined video and check the order of the clips. Use the output’s duration to check the total, since the input list rounds each clip’s duration to whole seconds.",
+        "title": "Scrub the join points and save to Apple Photos",
+        "text": "Play the finished export (11:46 in the example) to confirm clip sequence, framing, and audio transitions before exporting.",
         "sections": [
           {
-            "title": "What to check before saving",
-            "text": "Play the beginning, ending, and joins to check sequence, aspect ratio, and sound transitions. For this example, inspect around 02:26 and 07:37. Watch or listen through before deciding to keep the result."
+            "title": "Check each cut and final duration",
+            "text": "Because individual input rows round durations to whole seconds, verify the true length on the output player and scrub straight to the join timestamps (around 02:26 and 07:37 in the example) to inspect framing and sound."
           },
           {
-            "title": "Save to Photos",
-            "text": "Tap Save to Photos and allow access if prompted. Wait for Saved to Photos, then open Photos to view the finished video."
+            "title": "Tap Save to Photos and confirm Saved to Photos",
+            "text": "Tap Save to Photos, approve Photos access on first run, wait for the Saved to Photos confirmation banner, and verify the merged file in Apple Photos."
           },
           {
-            "title": "Keep processing, share, or finish",
-            "text": "Keep Processing opens further processing. Share File opens file sharing. Done closes the result. Save to Photos is the action that retains a system-library copy; Done is not a save button."
+            "title": "Keep Processing, Share File, or Done",
+            "text": "Use Keep Processing to send the merged video into Transcode, Resize, or Trim without exporting an intermediate copy, or Share File to send it elsewhere. Done dismisses the screen without saving to Photos."
           }
         ]
       }

@@ -102,7 +102,7 @@ export const tutorialStructure = [
     "screenshotsReady": true,
     "related": [
       "download-instagram-reels-iphone",
-      "download-douyin-video-iphone",
+      "download-x-twitter-video-iphone",
       "extract-audio-iphone"
     ],
     "steps": [
@@ -534,7 +534,7 @@ export const tutorialStructure = [
     "category": "batch",
     "screenshotsReady": true,
     "related": [
-      "batch-download-instagram-hashtag-iphone",
+      "copy-link-auto-download-iphone",
       "download-instagram-reels-iphone",
       "download-youtube-playlist-iphone",
       "join-videos-iphone"
@@ -601,9 +601,8 @@ export const tutorialStructure = [
     "category": "batch",
     "screenshotsReady": true,
     "related": [
-      "batch-download-tiktok-hashtag-iphone",
+      "copy-link-auto-download-iphone",
       "download-tiktok-video-iphone",
-      "batch-download-douyin-profile-iphone",
       "batch-download-instagram-profile-iphone"
     ],
     "steps": [
@@ -850,7 +849,7 @@ export const tutorialStructure = [
     "related": [
       "resize-video-iphone",
       "trim-video-iphone",
-      "edit-video-audio-iphone"
+      "extract-audio-iphone"
     ],
     "steps": [
       {

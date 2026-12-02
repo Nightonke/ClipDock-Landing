@@ -95,146 +95,200 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt die deutschen Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Das Beispiel exportiert mit „Benutzerdefiniert“, 8 fps und 360 Pixel Breite ein GIF von etwa 6 Sekunden. Die konkreten Werte der kostenpflichtigen Voreinstellungen wurden nicht geprüft."
   },
   "video-to-live-photo-iphone": {
-    "title": "Ein Video in ein Live Photo umwandeln",
-    "description": "Erstelle auf iPhone oder iPad ein Live Photo aus einem Video. Wähle Ausschnitt, Titelbild und Ton und speichere es in Fotos.",
-    "intro": "Wandle einen kurzen Videoausschnitt in ein Live Photo um. Du kannst ein Standbild als Titelbild wählen und den Ton behalten. Lege Bewegungsausschnitt und Titelbild fest und speichere das Ergebnis in Fotos.",
+    "title": "Video auf dem iPhone in ein Live Photo umwandeln",
+    "description": "Apple Fotos kann kein Video in ein Live Photo verwandeln. So erstellst du mit ClipDock aus bis zu 3 Sekunden Video ein Live Photo samt eigenem Titelbild und Ton für Fotos.",
+    "intro": "In der Apple Fotos-App lässt sich zwar ein Live Photo als Video sichern, aber nicht umgekehrt ein gewöhnliches Video in ein Live Photo umwandeln. Mit „Video in Live Photo“ in ClipDock erzeugst du direkt auf dem iPhone aus einem kurzen Clip ein echtes Live Photo – mit frei wählbarem Standbild als Titelbild und optionalem Ton.",
+    "overview": {
+      "title": "Vor dem Umwandeln: Dauer, Titelbild und Live Photo vs. GIF",
+      "sections": [
+        {
+          "title": "Live Photo vs. GIF vs. normales Video",
+          "text": "Ein Live Photo bewahrt volle Farben sowie auf Wunsch den Ton und bewegt sich in Fotos, iMessage oder auf dem Sperrbildschirm beim Gedrückthalten. Ein GIF funktioniert plattformübergreifend in WhatsApp, Discord oder Slack, verliert aber jeden Ton und reduziert Farben auf eine 256-Farben-Palette.",
+          "link": {
+            "label": "Stattdessen ein Video in ein teilbares GIF umwandeln",
+            "href": "/de/articles/video-to-gif-iphone/"
+          }
+        },
+        {
+          "title": "Kostenloses 3-Sekunden-Limit und Qualitätsstufen",
+          "text": "Live Photos halten von Natur aus nur wenige Sekunden rund um den Auslöser. Kostenlos wandelst du in ClipDock Ausschnitte bis 3 Sekunden in der Stufe „Ausgewogen“ (Balanced) um – wie im getesteten Beispiel mit 00:00–00:03 und erhaltenem Ton. Längere Passagen sowie „HD*“ und „Original*“ erfordern VIP; schneide längere Aufnahmen einfach vorab kurz zu.",
+          "link": {
+            "label": "Längeres Video zuerst auf 3 Sekunden zuschneiden",
+            "href": "/de/articles/trim-video-iphone/"
+          }
+        },
+        {
+          "title": "Bewegungsbereich und Titelbild unabhängig steuern",
+          "text": "Der „Clipbereich“ legt fest, welche Sekunden sich beim Gedrückthalten bewegen, während der „Abdeckrahmen“ das ruhige Standbild für dein Fotoalbum und den Sperrbildschirm wählt. Weil beide Regler getrennt arbeiten, landet kein verwackeltes Zwischenbild auf dem Vorschaubild."
+        },
+        {
+          "title": "Sperrbildschirm-Nutzung und verlustfreies Teilen",
+          "text": "Ob ein Live Photo als animiertes Sperrbildschirm-Hintergrundbild läuft, hängt vom iPhone-Modell und der iOS-Version ab. Zum Versenden an andere eignen sich AirDrop oder iMessage mit aktivem Live-Symbol – Messenger und soziale Netzwerke flachen Live Photos oft zu normalen Fotos ab."
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Titelbild und Bewegung getrennt prüfen",
-        "text": "Ein gutes Titelbild bedeutet nicht, dass der gesamte Bewegungsablauf passt. Prüfe nach dem Speichern Start, Ende, Ton und Titelbild. Verwende zum Teilen eine Methode, die Live Photos erhält."
+        "title": "Das Titelbild passt, aber Bewegung oder Ton wirken unrund",
+        "text": "Öffne das gesicherte Live Photo in Apple Fotos und halte den Finger mit aufgedrehter Lautstärke gedrückt. Da der „Abdeckrahmen“ nur das Standbild bestimmt, prüfe Anfang, Ende und Ton separat – und verschicke die Datei per AirDrop oder iMessage statt als Screenshot."
       }
     ],
     "faq": [
       {
-        "question": "Kann ich das Ergebnis als bewegtes Hintergrundbild verwenden?",
-        "answer": "Ob sich ein Live Photo als bewegtes Sperrbildschirm-Hintergrundbild verwenden lässt, hängt vom iPhone und der iOS-Version ab. Prüfe nach dem Speichern die verfügbaren Optionen in den Hintergrundbild-Einstellungen."
+        "question": "Kann ich das Live Photo als bewegtes Sperrbildschirm-Hintergrundbild festlegen?",
+        "answer": "Das hängt vom iPhone-Modell, der iOS-Version und davon ab, ob das System die Bewegung sauber für den Sperrbildschirm erkennt. Prüfe nach dem Sichern direkt unter „Einstellungen“ → „Hintergrundbild“, wie die Animation dort wirkt."
       },
       {
-        "question": "Was unterscheidet es von einem GIF?",
-        "answer": "Format und Freigabemöglichkeiten unterscheiden sich. Ein Live Photo kann Ton enthalten; ein GIF ist ein animiertes Bild ohne Ton."
+        "question": "Was ist bei „Video in Live Photo“ kostenlos und was erfordert VIP?",
+        "answer": "Bis zu 3 Sekunden Laufzeit mit „Ausgewogen“ (sowie wahlweise „Ton behalten“ oder „Sound entfernen“) sind kostenlos. Ausschnitte über 3 Sekunden sowie die Qualitätsstufen „HD*“ und „Original*“ sind VIP-Funktionen."
       }
     ],
     "steps": [
       {
-        "title": "„Video in Live Photo“ öffnen",
-        "text": "Tippe unten auf „Verarbeitung“ (Process) und öffne „Video in Live Photo“ (Video to Live Photo)."
+        "title": "„Video in Live Photo“ in Verarbeitung öffnen",
+        "text": "Wechsle in ClipDock unten zu „Verarbeitung“ (Process) und tippe auf „Video in Live Photo“ (Video to Live Photo). Die Umwandlung läuft komplett lokal auf deinem iPhone oder iPad."
       },
       {
-        "title": "Quellvideo auswählen",
-        "text": "Tippe unter „Video auswählen“ (Select Video) auf „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files), um ein Video zu importieren. Das funktioniert auch bei leerer Download-Liste."
+        "title": "Quellvideo aus Fotos oder Dateien importieren",
+        "text": "Wähle unter „Video auswählen“ (Select Video) entweder „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files). Eigene Aufnahmen bearbeitest du direkt, ohne dass vorher etwas heruntergeladen sein muss."
       },
       {
-        "title": "Ausschnitt und Titelbild festlegen",
-        "text": "Wähle nach dem Import unter „Clipbereich“ (Clip Range) die gewünschte Bewegung. Stelle dann unter „Abdeckrahmen“ (Cover Frame) das Titelbild ein. Das Beispiel verwendet 00:00–00:03.",
+        "title": "Clipbereich und scharfes Titelbild getrennt einstellen",
+        "text": "Grenze unter „Clipbereich“ (Clip Range) die gewünschte Bewegung ein und wähle direkt darunter unter „Abdeckrahmen“ (Cover Frame) das Titelbild. Im getesteten Beispiel steht der Bereich auf 00:00–00:03.",
         "sections": [
           {
-            "title": "Den Bewegungsabschnitt wählen",
-            "text": "Die runden Griffe bestimmen Start und Ende; darüber steht die ausgewählte Dauer. Wähle zunächst einen kurzen Ausschnitt um die Hauptbewegung. Laut aktueller Seite erfordern mehr als 3 Sekunden VIP."
+            "title": "Clipbereich eingrenzen (bis 3 Sekunden kostenlos)",
+            "text": "Ziehe die beiden runden Griffe genau um die Hauptaktion und kontrolliere die berechnete Dauer darüber. Für Ausschnitte länger als 3 Sekunden wird VIP verlangt."
           },
           {
-            "title": "Titelbild: das Standbild des Live Photos",
-            "text": "Ziehe den Schieberegler unter „Abdeckrahmen“ und orientiere dich am Vorschaubild links und der Zeitangabe. Wähle ein Bild mit erkennbarem Motiv und natürlichem Ausdruck, möglichst ohne geschlossene Augen oder starke Bewegungsunschärfe. Titelbild und Bewegungsausschnitt sind getrennte Einstellungen."
+            "title": "Abdeckrahmen: klares Standbild auswählen",
+            "text": "Schiebe den Regler bei „Abdeckrahmen“, bis Motiv oder Gesicht im Vorschaubild links sauber und ohne Bewegungsunschärfe stehen. Das Verschieben des Titelbilds ändert nicht deinen gewählten Bewegungsbereich."
           }
         ]
       },
       {
-        "title": "Ton und Qualität wählen",
-        "text": "Prüfe weiter unten „Sound“ und „Live Photo-Qualität“ (Live Photo Quality) und tippe auf „Start Verarbeitung“ (Start Processing). Im Beispiel bleibt der Ton erhalten und die Qualität steht auf „Ausgewogen“ (Balanced).",
+        "title": "Tonoption und Live-Photo-Qualität wählen",
+        "text": "Scrolle zu „Sound“ und „Live Photo-Qualität“ (Live Photo Quality) und tippe anschließend auf „Start Verarbeitung“ (Start Processing). Im Beispiel bleibt der Ton erhalten und die Qualität auf „Ausgewogen“ (Balanced).",
         "sections": [
           {
-            "title": "Ton entfernen oder behalten",
-            "text": "„Sound entfernen“ (Remove Sound) entfernt den Ton, „Ton behalten“ (Keep Sound) erhält ihn. Wähle ohne Ton für eine rein visuelle Bewegung oder behalte ihn für die Atmosphäre der Aufnahme."
+            "title": "„Ton behalten“ vs. „Sound entfernen“",
+            "text": "„Ton behalten“ (Keep Sound) spielt beim Gedrückthalten den Originalton mit ab; „Sound entfernen“ (Remove Sound) erzeugt ein stummes Live Photo ohne Nebengeräusche."
           },
           {
-            "title": "Ausgewogen, HD* und Original*",
-            "text": "Beginne bei Bedarf mit „Ausgewogen“. „HD“ und „Original“ sind als VIP markiert. Höhere Ausgabequalität kann keine Details ergänzen, die im Ausgangsvideo fehlen."
+            "title": "„Ausgewogen“, „HD*“ und „Original*“",
+            "text": "„Ausgewogen“ reicht für den Alltag ohne Abo völlig aus. „HD“ und „Original“ sind VIP-Optionen – können aber keine Details herzaubern, die im Ausgangsvideo gar nicht vorhanden waren."
           }
         ]
       },
       {
-        "title": "Das Live Photo in Fotos prüfen",
-        "text": "Warte auf „Live Photo in Fotos gesichert“ (Live Photo saved to Photos) und tippe auf „OK“. Halte das Live Photo in der Fotos-App gedrückt, um Bewegung, Titelbild und Ton zu prüfen.",
+        "title": "Live Photo direkt in Apple Fotos testen",
+        "text": "Warte auf die Meldung „Live Photo in Fotos gesichert“ (Live Photo saved to Photos), tippe auf „OK“ und halte das neue Bild in der Fotos-App gedrückt, um Bewegung, Titelbild und Ton zu prüfen.",
         "sections": []
       }
     ],
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Das Beispiel verwendet 3 Sekunden und „Ausgewogen“. Die App meldete erfolgreiches Speichern; die Wiedergabe durch langes Drücken in Fotos wurde nicht geprüft."
   },
   "transcode-video-iphone": {
-    "title": "Videoformat ändern und Dateien verkleinern",
-    "description": "Nutze auf iPhone oder iPad „Video transkodieren“, um das Format zu ändern oder die Datei zu verkleinern. Wähle Format, Auflösung und Qualität und prüfe den Export.",
-    "intro": "Mit „Video transkodieren“ kannst du das Format ändern oder die Dateigröße senken. Wähle Format, Auflösung und Qualität und sieh dir das Ergebnis nach dem Export an.",
+    "title": "Video auf dem iPhone umwandeln und Dateigröße verkleinern",
+    "description": "Wandle Videos auf iPhone oder iPad in MP4, MOV oder M4V um und reduziere die Dateigröße gezielt über Auflösung, Qualität, Codec und Bitrate mit ClipDock.",
+    "intro": "Ob ein heruntergeladenes Video im falschen Container steckt, WhatsApp die Datei wegen zu vieler Megabyte ablehnt oder ein älteres Gerät mit einem Format nicht klarkommt: Mit „Video transkodieren“ passt du Container, Auflösung, Qualität und Bitrate lokal auf dem iPhone an – und prüfst das Ergebnis vor dem Speichern.",
+    "overview": {
+      "title": "Vor dem Transkodieren: Format, Größe und Qualitätsgrenzen richtig einschätzen",
+      "sections": [
+        {
+          "title": "Container (MP4, MOV, M4V) vs. Codec (H.264, HEVC*)",
+          "text": "Die Dateiendung (.mp4, .mov, .m4v) beschreibt nur die Verpackung, während der Codec die eigentliche Bildkomprimierung übernimmt. „MP4“ mit „H.264“ läuft praktisch auf jedem Smartphone, Fernseher und Webportal; „MOV“ oder „M4V“ brauchst du meist nur für bestimmte Apple- oder Schnitt-Workflows, und „HEVC*“ spart als VIP-Codec bei gleicher Schärfe oft Platz (prüfe aber vorab, ob dein Zielgerät HEVC abspielt)."
+        },
+        {
+          "title": "Warum kleine Videos nicht noch kleiner werden – und 1080p nicht schärfer macht",
+          "text": "Die endgültige Dateigröße hängt von Laufzeit, Pixelzahl, Bildinhalt und Bitrate ab. Ist ein Clip bereits stark komprimiert oder klein (wie das 640×338-Beispiel), schrumpft er mit „Standard“ kaum weiter; umgekehrt bringt das Hochskalieren auf 1080p* niemals verlorene Bildschärfe zurück."
+        },
+        {
+          "title": "Kostenlose Einstellungen vs. VIP-Optionen",
+          "text": "Ohne Abo nutzt du MP4/MOV/M4V, H.264, „Original“ sowie 720p und 480p, alle drei Qualitätsstufen und Bitrate „Auto“ – genau so exportiert das getestete 6-Sekunden-Beispiel mit „Original“, „Standard“, „Ton behalten“ und „Auto“. HEVC*, 1080p*, Original-HD, Zielgröße* und benutzerdefinierte Bitrate* sind VIP vorbehalten."
+        },
+        {
+          "title": "Erst kürzen oder Format anpassen, dann komprimieren",
+          "text": "Jede Sekunde, die du vorher wegschneidest, spart deutlich mehr Speicherplatz als ein aggressives Herunterrechnen der Qualität. Kürze unnötige Pausen deshalb am besten zuerst.",
+          "link": {
+            "label": "Video vor dem Komprimieren erst zuschneiden",
+            "href": "/de/articles/trim-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Die Komprimierung überzeugt nicht",
-        "text": "Bewahre das Original auf und vergleiche Qualität und Auflösung zuerst an einem kurzen Ausschnitt. Vermeide es, bereits komprimierte Ergebnisse wiederholt zu komprimieren."
+        "title": "Die Datei bleibt zu groß oder verliert sichtbar an Schärfe",
+        "text": "Behalte immer das Original und teste zunächst einen Wechsel auf 720p oder „Kleinere Größe“ statt ein bereits stark komprimiertes Ergebnis mehrfach neu zu exportieren – jeder Durchgang kostet zusätzliche Bilddetails."
       }
     ],
     "faq": [
       {
-        "question": "Warum ist die Datei kaum kleiner geworden?",
-        "answer": "Die Quelldatei war möglicherweise schon klein oder die Ausgabe erhält viel Bildqualität. Die fertige Größe hängt unter anderem von Dauer, Bildgröße, Codec und Bitrate ab."
+        "question": "Warum ist das umgewandelte Video kaum kleiner als das Original?",
+        "answer": "War das Ausgangsvideo bereits stark komprimiert oder nutzt hohe Bewegung, reicht „Standard“ bei „Original“-Auflösung manchmal nicht für eine große Ersparnis. Senke für spürbar weniger Megabyte die Auflösung (z. B. 720p oder 480p) oder wähle „Kleinere Größe“."
       },
       {
-        "question": "Wird das Bild mit 1080p schärfer?",
-        "answer": "Das Hochskalieren einer niedrigen Auflösung erzeugt keine fehlenden Details. Beurteile das Ergebnis bei der tatsächlichen Wiedergabe."
+        "question": "Wird ein unscharfes Video durch die Wahl von 1080p* wieder scharf?",
+        "answer": "Nein. Beim Hochskalieren einer niedrigen Auflösung werden Pixel nur vergrößert – fehlende Details lassen sich damit nicht wiederherstellen, die Datei wird lediglich unnötig groß."
       }
     ],
     "steps": [
       {
-        "title": "„Video transkodieren“ öffnen",
-        "text": "Tippe unten auf „Verarbeitung“ (Process) und öffne „Video transkodieren“ (Transcode Video)."
+        "title": "„Video transkodieren“ in Verarbeitung öffnen",
+        "text": "Tippe in ClipDock unten auf „Verarbeitung“ (Process) und wähle „Video transkodieren“ (Transcode Video). Alle Einstellungen werden direkt auf deinem Gerät berechnet."
       },
       {
-        "title": "Quellvideo auswählen",
-        "text": "Tippe unter „Video auswählen“ (Select Video) auf „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files), um ein Video zu importieren. Das funktioniert auch bei leerer Download-Liste."
+        "title": "Quellvideo aus Fotos oder Dateien laden",
+        "text": "Wähle unter „Video auswählen“ (Select Video) „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files), um eine lokale Datei zu laden."
       },
       {
-        "title": "Format, Qualität und Auflösung festlegen",
-        "text": "Prüfe nach dem Import „Ausgabeformat“ (Output Format), „Ausgabequalität“ (Output Quality) und „Auflösung“ (Resolution). Entscheide anschließend, ob der Ton erhalten bleiben soll.",
+        "title": "Ausgabeformat, Qualität, Auflösung und Ton wählen",
+        "text": "Stelle oben „Ausgabeformat“ (Output Format), „Ausgabequalität“ (Output Quality) und „Auflösung“ (Resolution) passend zu deinem Ziel ein und lege fest, ob der Ton bleiben soll.",
         "sections": [
           {
-            "title": "Ausgabeformat: MP4, MOV und M4V",
-            "text": "Hier wählst du den Dateicontainer. Für gewöhnliches Teilen kannst du mit MP4 beginnen. Verlangt die Zielsoftware MOV oder M4V, wähle das entsprechende Format. Dateiendung und der intern verwendete Codec sind verschiedene Dinge."
+            "title": "Ausgabeformat: MP4, MOV oder M4V",
+            "text": "Für Messenger, Web und maximale Kompatibilität ist MP4 die sicherste Wahl. Greife nur zu MOV oder M4V, wenn eine bestimmte App oder ein Schnittprogramm genau dieses Containerformat verlangt."
           },
           {
-            "title": "Ausgabequalität: Details und Größe abwägen",
-            "text": "„Hohe Qualität“ (High Quality) bewahrt eher die Bildqualität, „Standard“ ist ein Mittelweg und „Kleinere Größe“ (Smaller Size) zielt auf kleinere Dateien. Die tatsächliche Größe hängt auch vom Bildinhalt und anderen Parametern ab; der Name der Voreinstellung allein sagt sie nicht voraus."
+            "title": "Ausgabequalität: Hohe Qualität, Standard oder Kleinere Größe",
+            "text": "„Hohe Qualität“ (High Quality) schont feine Details, „Standard“ bildet die ausgewogene Mitte, und „Kleinere Größe“ (Smaller Size) zielt auf kompakte Dateien für Upload-Limits. Wie stark sich das auswirkt, hängt auch von Bewegung und Auflösung ab."
           },
           {
-            "title": "Auflösung und Ton",
-            "text": "Zur Auswahl stehen „Original“, 720p, 480p und 1080p*. „Original“ behält die Quellgröße bei, hier 640×338. Unter „Sound“ kannst du „Ton behalten“ (Keep Sound) oder „Stummschalten“ (Mute) wählen. Weniger Auflösung kann die Datei verkleinern; mehr Auflösung stellt keine fehlenden Details wieder her."
+            "title": "Auflösung und „Sound“ abstimmen",
+            "text": "Zur Wahl stehen „Original“ (im Beispiel 640×338), 720p, 480p und 1080p*. Eine niedrigere Stufe spart bei hochauflösenden Kameraaufnahmen schnell viel Speicherplatz; über „Sound“ wählst du zwischen „Ton behalten“ (Keep Sound) und „Stummschalten“ (Mute)."
           }
         ]
       },
       {
-        "title": "Codec und Bitrate verstehen",
-        "text": "Prüfe weiter unten „Codec“, „Bitrate“ und die Zusammenfassung am Seitenende. Sie muss deiner Auswahl entsprechen. Tippe dann auf „Start Verarbeitung“ (Start Processing).",
+        "title": "Codec, Bitrate und Zusammenfassung prüfen",
+        "text": "Scrolle weiter nach unten zu „Codec“, „Bitrate“ und der Ausgaben-Zusammenfassung am Seitenende. Stimmen alle Werte, tippe auf „Start Verarbeitung“ (Start Processing).",
         "sections": [
           {
-            "title": "Codec: H.264 und HEVC*",
-            "text": "H.264 ist ein möglicher Ausgangspunkt. HEVC erfordert VIP und kann effizienter komprimieren; prüfe die Unterstützung auf dem Zielgerät oder in der Ziel-App. Ein MP4-Container kann verschiedene Codecs enthalten."
+            "title": "Codec: H.264 vs. HEVC*",
+            "text": "H.264 funktioniert zuverlässig auf fast allen Geräten und Plattformen. HEVC erfordert VIP und packt Videos oft kompakter – prüfe vor dem Teilen aber, ob Empfänger oder Ziel-App HEVC abspielen."
           },
           {
-            "title": "Bitrate: Auto, Zielgröße* oder eigener Wert*",
-            "text": "Bei „Auto“ wählt das Werkzeug die Bitrate. „Zielgröße“ (Target Size) öffnet die Einstellung einer gewünschten Dateigröße, „Benutzerdefinierte Bitrate“ (Custom Bitrate) die direkte Bitrateneingabe. Die letzten beiden Optionen erfordern VIP. Unter gleichen Bedingungen senkt eine kleinere Bitrate meist die Größe, kann aber sichtbare Kompressionsartefakte verursachen."
+            "title": "Bitrate: Auto, Zielgröße* oder Benutzerdefinierte Bitrate*",
+            "text": "Mit „Auto“ wählt ClipDock automatisch eine passende Datenrate. „Zielgröße“ (Target Size) und „Benutzerdefinierte Bitrate“ (Custom Bitrate) sind VIP-Optionen, wenn du eine harte MB-Grenze exakt treffen musst."
           },
           {
-            "title": "VIP-Grenzen dieser Version",
-            "text": "Laut Seite erfordern HEVC, 1080p, Original-HD, Zielgröße und eine eigene Bitrate VIP. Das Beispiel exportiert eine Quelle mit niedriger Auflösung unter „Original“, „Standard“, „Ton behalten“ und „Auto“."
+            "title": "VIP-Grenzen in dieser Version",
+            "text": "HEVC, 1080p, Original-HD, Zielgröße und eine eigene Bitrate sind als VIP markiert. Das getestete Beispiel nutzt kostenlos „Original“, „Standard“, „Ton behalten“, H.264 und „Auto“."
           }
         ]
       },
       {
-        "title": "Ergebnis prüfen, speichern oder weiterbearbeiten",
-        "text": "Sieh dir das exportierte Video an und vergleiche Größe und Qualität mit dem Original. Achte besonders auf Textkanten, dunkle Bereiche und schnelle Bewegungen, bevor du es speicherst.",
+        "title": "Export mit dem Original vergleichen und sichern",
+        "text": "Spiele das transkodierte Video direkt an und achte besonders auf feine Schrift, dunkle Flächen und schnelle Bewegungen, bevor du es speicherst.",
         "sections": [
           {
-            "title": "Ansehen und speichern",
-            "text": "Spiele das Ergebnis ab und prüfe Bild, Dauer und Ton. Tippe dann auf „In Fotos speichern“ (Save to Photos). Beim ersten Mal musst du der App möglicherweise erlauben, Fotos und Videos hinzuzufügen. Prüfe nach der Erfolgsmeldung die Datei in Fotos."
+            "title": "Ergebnis prüfen und in Fotos speichern",
+            "text": "Passen Schärfe, Laufzeit und Ton, tippe auf „In Fotos speichern“ (Save to Photos) und bestätige beim ersten Mal den Mediathek-Zugriff. Dein Original bleibt unangetastet daneben erhalten."
           },
           {
-            "title": "Die übrigen Tasten",
-            "text": "„Verarbeitung fortsetzen“ (Keep Processing) öffnet die Werkzeugauswahl mit dem Ergebnis, „Datei teilen“ (Share File) öffnet die Freigabe und „Fertig“ (Done) schließt die Ergebnisseite. „Fertig“ speichert nicht in Fotos."
+            "title": "Direkt weiterverarbeiten, teilen oder schließen",
+            "text": "Mit „Verarbeitung fortsetzen“ (Keep Processing) schickst du die neue Datei direkt in ein weiteres Werkzeug. „Datei teilen“ (Share File) öffnet sofort das Teilen-Menü, während „Fertig“ (Done) ohne Speichern schließt."
           }
         ]
       }
@@ -331,121 +385,150 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Über „Segment auswählen“ wurden die ersten 6 Sekunden einer Quelle von etwa 2 Minuten 26 Sekunden ausgeschnitten. „Gerade Aufteilung“ öffnete die VIP-Seite; ein geteilter Export wurde nicht ausgeführt."
   },
   "join-videos-iphone": {
-    "title": "Mehrere Videos der Reihe nach zusammenfügen",
-    "description": "Verbinde auf iPhone oder iPad mit „Videos zusammenfügen“ Reiseclips, Aufnahmen oder einzelne Erklärungen. Wähle zuerst das Anfangsvideo, füge weitere Clips hinzu und ordne sie an.",
-    "intro": "Verbinde mit „Videos zusammenfügen“ Reiseclips, Aufnahmen oder einzelne Erklärungen. Wähle zuerst das Anfangsvideo, füge weitere Clips hinzu und passe ihre Reihenfolge an.",
+    "title": "Mehrere Videos auf dem iPhone zu einem Clip zusammenfügen",
+    "description": "Verbinde auf iPhone oder iPad mehrere Clips der Reihe nach mit „Videos zusammenfügen“ in ClipDock: Hauptvideo wählen, weitere Clips anhängen, sortieren und nahtlos speichern.",
+    "intro": "Die Apple Fotos-App kann einzelne Clips zwar kürzen, verbindet aber keine mehreren Videos hintereinander zu einer einzigen Datei – dafür müsste man sonst extra iMovie einrichten. Mit „Videos zusammenfügen“ (Stitch Videos) in ClipDock fügst du Reiseaufnahmen, einzelne Erklärungen oder getrennt zugeschnittene Abschnitte direkt auf dem Gerät aneinander.",
+    "overview": {
+      "title": "Vor dem Zusammenfügen: Reihenfolge, Seitenverhältnis und bekannte Grenzen",
+      "sections": [
+        {
+          "title": "Hauptvideo vs. angehängte Liste – warum „2 Clips hinzugefügt“ drei Videos ergibt",
+          "text": "Du wählst zuerst ein Hauptvideo, das fest am Anfang steht, und hängst dann weitere Clips an. Der Zähler „2 Clips hinzugefügt“ zählt nur die angehängten Videos – zusammen mit dem Hauptvideo werden es drei (im getesteten Beispiel 02:26 + 05:11 + 04:10 = 11:46). Die Pfeiltasten sortieren nur die angehängte Liste; für einen anderen Anfang wählst du das Hauptvideo neu."
+        },
+        {
+          "title": "Hoch- und Querformat vorab auf eine gemeinsame Größe bringen",
+          "text": "Die Zusammenfügen-Seite bietet keinen eigenen Beschnitt und keine Leinwand-Anpassung. Wenn du Hochkant- und Querformat-Clips kombinieren möchtest, vereinheitliche das Seitenverhältnis besser vorab, damit keine unerwarteten Bildsprünge entstehen.",
+          "link": {
+            "label": "Seitenverhältnis der Clips vorher angleichen",
+            "href": "/de/articles/resize-video-iphone/"
+          }
+        },
+        {
+          "title": "Mittelteil entfernen oder Clips erst sauber schneiden",
+          "text": "„Videos zusammenfügen“ hängt Clips direkt ohne Übergänge oder eigene Tonmischung hintereinander. Möchtest du einen Versprecher aus der Mitte eines Videos loswerden, schneide erst den vorderen und den hinteren Teil aus und verbinde beide anschließend hier.",
+          "link": {
+            "label": "Einzelne Abschnitte zuerst genau zuschneiden",
+            "href": "/de/articles/trim-video-iphone/"
+          }
+        },
+        {
+          "title": "Während der Zusammenstellung nicht über „Schnellbearbeitung“ abbiegen",
+          "text": "Der Zauberstab oben rechts öffnet die „Schnellbearbeitung“ für das Hauptvideo. Im Test wurde beim Zurückkehren über dieses Menü die Liste der angehängten Clips zurückgesetzt – ordne deine Clips also fertig an und tippe direkt auf „Start Verarbeitung“."
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Was tun bei unterschiedlichen Formaten oder Ausrichtungen?",
-        "text": "Auf der Zusammenfügen-Seite gibt es keine eigene Einstellung für Leinwand, Bildzuschnitt oder Ränder. Bereite die Quellen bei Bedarf zuerst mit „Größe/Leinwand ändern“ oder einem passenden Werkzeug vor. Füge sie anschließend zusammen und prüfe die Ausgabe."
+        "title": "Gemischte Formate oder Ausrichtungen vor dem Start vorbereiten",
+        "text": "Da auf dieser Seite keine Optionen für Ränder, Zuschneiden oder Leinwand vorhanden sind, bereite stark abweichende Clips vorher mit „Größe/Leinwand ändern“ oder „Video drehen“ vor und prüfe nach dem Export alle Schnittstellen."
       },
       {
-        "title": "Auf der aktuellen Einstellungsseite bleiben",
-        "text": "Der Zauberstab oben rechts öffnet „Schnellbearbeitung“ mit dem Hauptvideo. Wenn du darüber zu „Videos zusammenfügen“ zurückkehrst, kann die Liste angehängter Clips zurückgesetzt werden. Starte nach dem Sortieren direkt die Verarbeitung. Prüfe nach einem Werkzeugwechsel die Liste erneut."
+        "title": "Angehängte Liste nicht durch Werkzeugwechsel verlieren",
+        "text": "Wechselst du über den Zauberstab („Schnellbearbeitung“) in ein anderes Werkzeug, kann beim Rücksprung deine bereits sortierte Clip-Liste geleert werden. Kontrolliere bei einem Wechsel auf jeden Fall die Anzahl, bevor du startest."
       }
     ],
     "faq": [
       {
-        "question": "Warum ergeben „2 Clips hinzugefügt“ insgesamt drei Clips?",
-        "answer": "Die Zahl zählt nur angehängte Videos. Das Hauptvideo am Anfang plus zwei weitere Clips ergibt drei Clips."
+        "question": "Warum entstehen bei „2 Clips hinzugefügt“ insgesamt drei Videos im Ergebnis?",
+        "answer": "Der Zähler erfasst ausschließlich die zusätzlich über „Video hinzufügen“ angehängten Clips. Dein zuerst gewähltes Hauptvideo zählt extra – eins plus zwei ergibt drei zusammenhängende Clips."
       },
       {
-        "question": "Kann ich einen angehängten Clip vor das Hauptvideo schieben?",
-        "answer": "Die Pfeile ändern nur die Reihenfolge innerhalb der angehängten Liste. Beim ersten angehängten Clip ist der Aufwärtspfeil ausgegraut. Für einen anderen Anfang musst du das Hauptvideo neu wählen."
+        "question": "Kann ich einen angehängten Clip ganz an den Anfang vor das Hauptvideo schieben?",
+        "answer": "Nein. Die Pfeile sortieren nur die angehängten Clips ab „Clip 2“ – beim ersten angehängten Eintrag ist der Aufwärtspfeil daher gesperrt. Für einen anderen Einstieg kehre zurück und wähle ein neues Hauptvideo."
       },
       {
-        "question": "Kann ich hier Übergänge, Hintergrundmusik oder Qualität einstellen?",
-        "answer": "Diese Optionen gibt es auf der Zusammenfügen-Seite nicht. Hier siehst du das Hauptvideo, fügst Clips hinzu und ordnest sie an. Verwende für weitere Effekte die passenden Werkzeuge."
+        "question": "Lassen sich hier Übergänge, Hintergrundmusik oder Auflösung einstellen?",
+        "answer": "Nein, diese Seite verbindet die Clips direkt hintereinander ohne Effekte, Audiospur-Mischung oder eigene Qualitätsregler. Nutze für Musik, Tempo oder Formatwechsel vorher oder nachher die jeweiligen Einzelwerkzeuge."
       },
       {
-        "question": "Warum fehlt das Video nach „Fertig“ in Fotos?",
-        "answer": "„Fertig“ schließt nur die Ergebnisseite. Tippe separat auf „In Fotos speichern“ und prüfe die Berechtigung und die Erfolgsmeldung."
+        "question": "Warum fehlt das fertige Video nach dem Tippen auf „Fertig“ in Fotos?",
+        "answer": "„Fertig“ schließt lediglich die Vorschau ohne zu speichern. Tippe vorher unbedingt auf „In Fotos speichern“ und prüfe, ob die Erfolgsmeldung erscheint."
       }
     ],
     "steps": [
       {
-        "title": "Das Werkzeug zum Zusammenfügen öffnen",
-        "text": "Tippe unten auf „Verarbeitung“ (Process) und öffne „Videos zusammenfügen“ (Stitch Videos)."
+        "title": "„Videos zusammenfügen“ in Verarbeitung öffnen",
+        "text": "Öffne in ClipDock unten den Tab „Verarbeitung“ (Process) und tippe auf „Videos zusammenfügen“ (Stitch Videos). Die Zusammenführung erfolgt lokal auf deinem Gerät."
       },
       {
-        "title": "Hauptvideo wählen und Vorschau prüfen",
-        "text": "Öffne „Video auswählen“ (Select Video) und wähle über „Aus Fotos auswählen“ (Choose from Photos) den ersten Clip. Dieses Hauptvideo steht am Anfang des Ergebnisses. Prüfe die Quelle nach dem Öffnen der Einstellungen.",
+        "title": "Hauptvideo laden und Vorschau prüfen",
+        "text": "Wähle unter „Video auswählen“ (Select Video) über „Aus Fotos auswählen“ (Choose from Photos) den Clip für den Anfang aus und kontrolliere die Angaben auf der Einstellungsseite.",
         "sections": [
           {
-            "title": "Vorschau, Dateiname und Zeitleiste",
-            "text": "Tippe in der Bildmitte auf Abspielen. Darunter stehen Dateiname, Wiedergabeposition und Dauer des Hauptvideos. So prüfst du die richtige Fassung. Die Beispielquelle dauert 02:26; das ist noch nicht die Gesamtdauer des fertigen Videos."
+            "title": "Vorschau, Dateiname und Laufzeit des Einstiegsclips",
+            "text": "Mit der Wiedergabetaste prüfst du, ob wirklich die richtige Fassung geladen ist. Die angezeigte Dauer (im Beispiel 02:26) gehört allein zum Hauptvideo, noch nicht zum fertigen Gesamtclip."
           },
           {
-            "title": "Was bedeutet 640×338?",
-            "text": "Das ist die Bildgröße des aktuellen Hauptvideos in Pixeln. Es handelt sich um Quellinformationen, keine Einstellung der Ausgabegröße. Die Zusammenfügen-Seite bietet keine eigene Wahl von Auflösung, Bildrate oder Qualität."
+            "title": "Was die Pixelangabe wie 640×338 bedeutet",
+            "text": "Dieser Wert zeigt lediglich die Auflösung des aktuellen Hauptvideos als Info an – auf dieser Seite gibt es keine eigene Auswahl für Ausgabegröße, Bildrate oder Bitrate."
           },
           {
-            "title": "Warum zählt das Hauptvideo nicht als hinzugefügt?",
-            "text": "Die Zahl erfasst nur Clips, die über „Video hinzufügen“ (Add Video) angehängt wurden. Das Hauptvideo darüber zählt nicht mit. 0 bedeutet, dass noch nichts angehängt wurde. Füge mindestens einen weiteren Clip hinzu, um mehrere Videos zu verbinden."
+            "title": "Warum zunächst „0 hinzugefügt“ angezeigt wird",
+            "text": "Solange du noch keinen weiteren Clip angehängt hast, steht der Zähler auf 0 – das Hauptvideo zählt nicht mit. Erst ab mindestens einem weiteren Clip verbindet das Werkzeug mehrere Dateien."
           }
         ]
       },
       {
-        "title": "Weitere Clips hinzufügen",
-        "text": "Tippe unter „Verarbeitungsoptionen“ (Processing Options) auf „Video hinzufügen“. Wähle im Dialog „Videos zum Zusammenfügen auswählen“ (Select Videos to Stitch) die Quelle. Das Beispiel nutzt erneut „Aus Fotos auswählen“.",
+        "title": "Weitere Clips aus Fotos, Downloads oder Dateien anhängen",
+        "text": "Tippe unter „Verarbeitungsoptionen“ (Processing Options) auf „Video hinzufügen“ (Add Video) und wähle im Dialog „Videos zum Zusammenfügen auswählen“ (Select Videos to Stitch) die nächsten Aufnahmen.",
         "sections": [
           {
-            "title": "Die drei Importquellen",
-            "text": "„Aus Downloads auswählen“ (Choose from Downloads) öffnet Videos in ClipDock, „Aus Fotos auswählen“ deine Fotomediathek und „Aus Dateien auswählen“ (Choose from Files) den Dateiauswahldialog. Wähle passend zum Speicherort. Videos aus Fotos müssen für diesen Vorgang nicht erneut heruntergeladen werden."
+            "title": "Zwischen drei Quellen wählen",
+            "text": "„Aus Downloads auswählen“ (Choose from Downloads) greift auf in ClipDock geladene Videos zu, „Aus Fotos auswählen“ auf deine Mediathek und „Aus Dateien auswählen“ (Choose from Files) auf die Dateien-App."
           },
           {
-            "title": "Mehrere Videos in Fotos auswählen",
-            "text": "Tippe auf die Clips zum Anhängen; auf den Vorschaubildern erscheinen Auswahlzahlen. Bestätige mit dem blauen Haken oben rechts. Über „Video hinzufügen“ kannst du weitere Clips ergänzen. Prüfe danach die Anzahl, damit das Hauptvideo nicht versehentlich doppelt vorkommt."
+            "title": "Mehrere Clips in Fotos auf einmal markieren",
+            "text": "Tippe mehrere Clips der Reihe nach an – kleine Zahlen zeigen deine Markierung – und bestätige rechts oben mit dem blauen Haken. Kontrolliere anschließend, ob das Hauptvideo nicht versehentlich doppelt drinsteht."
           }
         ]
       },
       {
-        "title": "Anzahl und Reihenfolge prüfen",
-        "text": "Die Anzahl angehängter Clips enthält nicht das Hauptvideo: „2 Clips hinzugefügt“ (2 clips added) bedeutet insgesamt drei Clips. Die angehängte Liste beginnt mit „Clip 2“ und folgt von oben nach unten auf das Hauptvideo.",
+        "title": "Reihenfolge und Anzahl vor dem Start kontrollieren",
+        "text": "Prüfe, ob alle gewünschten Clips hinter dem Hauptvideo in der richtigen Reihenfolge von „Clip 2“ abwärts stehen – im Beispiel folgt auf 02:26 zuerst Clip 2 (05:11) und dann Clip 3 (04:10).",
         "sections": [
           {
-            "title": "Angehängte Clips mit den Pfeilen sortieren",
-            "text": "Verschiebe die angehängten Clips mit den Auf- und Abwärtspfeilen. Der erste kann nicht weiter nach oben, der letzte nicht weiter nach unten. Bei nur einem angehängten Clip sind beide Pfeile deaktiviert."
+            "title": "Angehängte Clips mit den Pfeilen umsortieren",
+            "text": "Mit den Auf- und Abwärtspfeilen verschiebst du jeden angehängten Clip in der Liste. Gibt es nur einen angehängten Clip, bleiben beide Pfeile inaktiv."
           },
           {
-            "title": "Hauptvideo und angehängte Liste unterscheiden",
-            "text": "Das Hauptvideo oben bleibt der Anfang und gehört nicht zur sortierbaren Liste. Für einen anderen Start kehre zurück, wähle ein neues Hauptvideo und füge die folgenden Clips erneut hinzu."
+            "title": "Fester Platz des Hauptvideos",
+            "text": "Das Hauptvideo ganz oben nimmt nicht an der Pfeil-Sortierung teil. Soll später ein anderer Clip eröffnen, gehe zurück und wähle ihn neu als Hauptvideo."
           },
           {
-            "title": "Vorschaubilder, Dauer und Entfernen",
-            "text": "Vorschaubild, Dateiname und Dauer helfen bei der Zuordnung. Der rote Papierkorb entfernt den jeweiligen angehängten Clip. Prüfe vor dem Start Reihenfolge, doppelte Quellen und Gesamtinhalt. Im Beispiel: Hauptvideo 02:26 → Clip 2 mit 05:11 → Clip 3 mit 04:10."
+            "title": "Vorschaubild, Dauer und Papierkorb",
+            "text": "Anhand von Vorschaubild, Dateiname und gerundeter Dauer erkennst du jeden Eintrag leicht; der rote Papierkorb entfernt versehentlich hinzugefügte oder doppelte Clips."
           }
         ]
       },
       {
-        "title": "Zusammenfügen starten und Fortschritt prüfen",
-        "text": "Prüfe die Clips und tippe auf „Start Verarbeitung“ (Start Processing). Der Dialog zeigt „Video wird verarbeitet“ (Processing video) und den Fortschritt in Prozent. Warte auf die Ergebnisseite, bevor du das Video prüfst.",
+        "title": "Verarbeitung starten und Fortschritt abwarten",
+        "text": "Tippe auf „Start Verarbeitung“ (Start Processing) und verfolge die Prozentanzeige unter „Video wird verarbeitet“ (Processing video), bis sich die Ergebnisseite öffnet.",
         "sections": [
           {
-            "title": "Mitteilungen und Verarbeitung im Hintergrund",
-            "text": "Bei längeren Vorgängen erscheint „Nach Abschluss benachrichtigen“ (Notify me when complete). Aktiviere die Option bei Bedarf und erteile die Mitteilungsberechtigung. Laut Dialog kannst du in den Hintergrund wechseln und die App versucht weiterzuarbeiten. Das garantiert keine unbegrenzte Hintergrundlaufzeit durch das System."
+            "title": "Benachrichtigung bei längeren Videos",
+            "text": "Bei größeren Projekten erscheint „Nach Abschluss benachrichtigen“ (Notify me when complete). Aktiviere den Schalter bei Bedarf – wechsle aber möglichst nicht für lange Zeit in andere Apps, da iOS Hintergrundprozesse beenden kann."
           },
           {
-            "title": "Die Verarbeitung abbrechen",
-            "text": "„Abbrechen“ (Cancel) unten beendet die aktuelle Aufgabe; es blendet nicht nur das Fenster aus. Lass den Vorgang weiterlaufen, wenn du das Ergebnis benötigst."
+            "title": "Wirkung von „Abbrechen“",
+            "text": "Ein Tippen auf „Abbrechen“ (Cancel) bricht das Zusammenfügen komplett ab und blendet das Fenster nicht nur aus."
           }
         ]
       },
       {
-        "title": "Das fertige Video ansehen und in Fotos speichern",
-        "text": "Spiele das zusammengesetzte Video ab und prüfe die Reihenfolge. Die Eingabeliste zeigt ganze Sekunden. Für die Gesamtdauer ist deshalb die Ausgabedatei maßgeblich.",
+        "title": "Übergänge prüfen und verbundenes Video sichern",
+        "text": "Spiele das fertige Video an und orientiere dich an der tatsächlichen Gesamtdauer (im Beispiel 11:46), da die Eingabeliste nur gerundete Sekunden anzeigt.",
         "sections": [
           {
-            "title": "Vor dem Speichern kontrollieren",
-            "text": "Prüfe bei der Wiedergabe besonders Anfang, Ende und die Übergänge zwischen Clips: Stimmen Reihenfolge, Seitenverhältnis und Ton? Im Beispiel sind die Stellen um 02:26 und 07:37 interessant. Sieh und höre dir das Ergebnis vollständig an, bevor du es behältst."
+            "title": "Anfang, Schnittstellen und Tonübergänge testen",
+            "text": "Springe gezielt an die Nahtstellen – im Beispiel rund um 02:26 und 07:37 – und kontrolliere Reihenfolge, Bildformat und Tonlautstärke, bevor du dich zum Speichern entscheidest."
           },
           {
             "title": "In Fotos speichern",
-            "text": "Tippe auf „In Fotos speichern“ (Save to Photos) und erlaube den Fotozugriff. Warte auf „In Fotos gespeichert“ (Saved to Photos) und prüfe das fertige Video anschließend in der Fotos-App."
+            "text": "Tippe auf „In Fotos speichern“ (Save to Photos), bestätige beim ersten Mal die Fotoberechtigung und warte auf „In Fotos gespeichert“ (Saved to Photos)."
           },
           {
-            "title": "Weiterbearbeiten, teilen und schließen",
-            "text": "„Verarbeitung fortsetzen“ (Keep Processing) führt zu weiteren Werkzeugen, „Datei teilen“ (Share File) zur Freigabe und „Fertig“ (Done) schließt die Ergebnisseite. Tippe zuerst auf „In Fotos speichern“, wenn das Ergebnis dort bleiben soll. „Fertig“ ist keine Speichertaste."
+            "title": "Weiterverarbeiten, teilen oder schließen",
+            "text": "Über „Verarbeitung fortsetzen“ (Keep Processing) schickst du das Gesamtvideo direkt weiter an andere Werkzeuge, „Datei teilen“ (Share File) öffnet AirDrop oder Messenger, und „Fertig“ (Done) verlässt die Ansicht ohne Speicherung."
           }
         ]
       }
@@ -1254,49 +1337,78 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Der Modus „Einzelne“ exportierte ein JPEG mit 640×338 Pixeln. Einstellungen und Ausgaben von „Batch“, „Intelligent“ und „Kontaktabzug“ wurden nicht geprüft."
   },
   "extract-audio-iphone": {
-    "title": "Die Tonspur eines Videos extrahieren",
-    "description": "Speichere auf iPhone oder iPad mit „Audio extrahieren“ den Ton eines Videos separat. Wähle ein Video aus Fotos oder Dateien und speichere oder teile die Audiodatei.",
-    "intro": "Mit „Audio extrahieren“ speicherst du Videoton separat. Wähle ein Video aus Fotos oder Dateien und speichere oder teile die extrahierte Audiodatei.",
+    "title": "Tonspur aus einem iPhone-Video als M4A extrahieren",
+    "description": "Apple Fotos kann keinen Ton als separate Audiodatei exportieren. Ziehe mit ClipDock direkt auf iPhone oder iPad die Tonspur als .m4a aus jedem Video und sichere sie in Dateien.",
+    "intro": "In der Apple Fotos-App lässt sich ein Video zwar stummschalten, aber nicht als reine Audiodatei für Sprachmemos, GarageBand, Lernnotizen oder Podcasts herausziehen. Mit „Audio extrahieren“ in ClipDock löst du die Tonspur jedes Videos aus Fotos oder „Dateien“ mit einem Fingertipp als saubere .m4a-Datei heraus.",
+    "overview": {
+      "title": "Vor der Extraktion: .m4a-Format, Speicherort und Ausschnitte",
+      "sections": [
+        {
+          "title": "Warum Fotos keinen Ton exportiert – und ClipDock direkt .m4a liefert",
+          "text": "Die iOS-Fotos-App verwaltet ausschließlich Bilder und Videos und bietet deshalb keinen reinen Audio-Export. Sobald du in „Audio extrahieren“ ein Video auswählst, startet der Export automatisch ohne Formatmenü und erstellt eine .m4a-Datei – Apples natives AAC-Format für Sprachmemos, GarageBand, iMovie und den Finder."
+        },
+        {
+          "title": "In „Dateien“ sichern statt in der Fotos-App suchen",
+          "text": "Weil eine .m4a-Datei kein Videobild enthält, kann Apple Fotos sie nicht aufnehmen – nach Abschluss erscheint deshalb „Datei teilen“ statt „In Fotos speichern“. Tippe dort auf „In Dateien sichern“, um die Audiodatei dauerhaft in iCloud Drive oder „Auf meinem iPhone“ abzulegen."
+        },
+        {
+          "title": "Nur ein kurzes Zitat oder ein Liedstück herausholen?",
+          "text": "„Audio extrahieren“ verarbeitet sofort das komplette Video ohne eigene Zeitleiste. Brauchst du nur wenige Sekunden aus einem längeren Clip, schneide die Aufnahme vorher kurz zurecht.",
+          "link": {
+            "label": "Video zuerst auf den gewünschten Abschnitt zuschneiden",
+            "href": "/de/articles/trim-video-iphone/"
+          }
+        },
+        {
+          "title": "Ton direkt aus einem Online-Video sichern",
+          "text": "Das Werkzeug greift auf Videos zu, die bereits lokal auf deinem iPhone liegen. Stammt die gesuchte Tonspur aus einem YouTube-Video, lade den Clip zuerst herunter und extrahiere danach den Ton.",
+          "link": {
+            "label": "Zuerst das YouTube-Video herunterladen",
+            "href": "/de/articles/download-youtube-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Was tun, wenn die Audiodatei stumm ist?",
-        "text": "Spiele zuerst das Originalvideo ab und prüfe, ob der Player stummgeschaltet ist. Ohne Tonspur in der Quelle kann das Werkzeug keinen Ton wiederherstellen. Die Extraktion verbessert auch nicht automatisch die Klangqualität."
+        "title": "Die exportierte Audiodatei bleibt stumm",
+        "text": "Prüfe zuerst am Originalvideo bei aufgedrehter Lautstärke, ob überhaupt Ton vorhanden ist. Enthält die Quelle keine hörbare Tonspur, kann auch das Werkzeug keinen Ton herbeizaubern – ebenso wenig verbessert die Extraktion eine bereits übersteuerte Aufnahme."
       },
       {
-        "title": "Auch ohne Downloads fortfahren",
-        "text": "„Keine heruntergeladenen Videos zur Verarbeitung verfügbar“ bedeutet nur, dass in ClipDock keine passenden Downloads liegen. Das Beispiel nutzt „Aus Fotos auswählen“, um direkt aus der Fotomediathek zu importieren."
+        "title": "Auch bei leerer Download-Liste fortfahren",
+        "text": "Der Hinweis „Keine heruntergeladenen Videos zur Verarbeitung verfügbar“ zeigt nur an, dass in ClipDock selbst noch keine Downloads liegen. Tippe einfach auf „Aus Fotos auswählen“ oder „Aus Dateien auswählen“, um jede lokale Aufnahme direkt zu verarbeiten."
       }
     ],
     "faq": [
       {
-        "question": "Kann ich MP3 oder andere Formate wählen?",
-        "answer": "Dieser Ablauf erzeugt direkt M4A und bietet kein Formatmenü. Eine MP3-Umwandlung wird hier nicht beschrieben."
+        "question": "Kann ich beim Extrahieren zwischen MP3 und M4A wählen?",
+        "answer": "Nein. „Audio extrahieren“ exportiert automatisch eine .m4a-Datei ohne vorgeschaltetes Formatmenü – auf iPhone, Mac, in Sprachmemos und in GarageBand läuft M4A direkt ohne Zusatz-App."
       },
       {
-        "question": "Warum finde ich das Ergebnis nicht in Fotos?",
-        "answer": "Die Ausgabe ist eine Audiodatei, kein Video oder Foto. Öffne „Datei teilen“ und nutze etwa „In Dateien sichern“, um sie abzulegen."
+        "question": "Warum erscheint die extrahierte Audiodatei nicht in Apple Fotos?",
+        "answer": "Apple Fotos speichert keine reinen Audiodateien. Tippe nach der Extraktion auf „Datei teilen“ und wähle „In Dateien sichern“, um die .m4a-Spur in der Dateien-App abzulegen."
       },
       {
-        "question": "Kann ich den Ton direkt aus einem Freigabelink extrahieren?",
-        "answer": "Diese Anleitung bearbeitet ein bereits vorhandenes Video aus Fotos. Hast du nur einen Freigabelink, lade zunächst das Video anhand der Plattformanleitung und extrahiere anschließend den Ton."
+        "question": "Lässt sich der Ton direkt aus einem YouTube- oder Social-Link ziehen?",
+        "answer": "„Audio extrahieren“ arbeitet immer mit lokalen Videodateien aus Fotos oder „Dateien“. Lade ein freigegebenes Online-Video zunächst über die passende Plattform-Anleitung herunter und extrahiere anschließend seine Tonspur."
       }
     ],
     "steps": [
       {
-        "title": "„Audio extrahieren“ öffnen",
-        "text": "Tippe unten auf „Verarbeitung“ (Process) und öffne „Audio extrahieren“ (Extract Audio)."
+        "title": "„Audio extrahieren“ in Verarbeitung öffnen",
+        "text": "Tippe in ClipDock unten auf „Verarbeitung“ (Process) und wähle „Audio extrahieren“ (Extract Audio). Die Umwandlung erfolgt lokal auf deinem iPhone oder iPad."
       },
       {
-        "title": "Video aus Fotos auswählen",
-        "text": "Tippe auf der Seite „Video auswählen“ (Select Video) auf „Aus Fotos auswählen“ (Choose from Photos) und wähle im Systemdialog das Video. Eine leere Download-Liste verhindert den Fotoimport nicht. Liegt das Video in der Dateien-App, verwende „Aus Dateien auswählen“ (Choose from Files)."
+        "title": "Quellvideo aus Fotos oder Dateien auswählen",
+        "text": "Wähle auf „Video auswählen“ (Select Video) „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files) – auch wenn in ClipDock noch keine Downloads gespeichert sind."
       },
       {
-        "title": "Auf die Audioextraktion warten",
-        "text": "Die Extraktion beginnt direkt nach der Videoauswahl, ohne zusätzliche Starttaste. Sobald „Verarbeitung abgeschlossen“ (Processing Complete) und die .m4a-Datei erscheinen, tippe zum Speichern oder Teilen auf „Datei teilen“ (Share File). „Fertig“ (Done) schließt den Hinweis."
+        "title": "Sofortige Extraktion bis zur .m4a-Datei abwarten",
+        "text": "Nach der Auswahl startet der Export direkt ohne weitere Starttaste. Sobald „Verarbeitung abgeschlossen“ (Processing Complete) samt .m4a-Datei erscheint, tippe auf „Datei teilen“ (Share File) – „Fertig“ (Done) schließt die Ansicht ohne Sicherung."
       },
       {
-        "title": "Freigabe und Speicheroptionen öffnen",
-        "text": "Wähle im Dialog von „Datei teilen“ die Option „In Dateien sichern“ für eine Kopie oder eine andere App zum Teilen. Öffne die gespeicherte Audiodatei und prüfe Ton und Dauer."
+        "title": "Über „In Dateien sichern“ dauerhaft ablegen",
+        "text": "Wähle im Teilen-Menü „In Dateien sichern“ für iCloud Drive oder „Auf meinem iPhone“ (alternativ direkt eine Ziel-App wie Sprachmemos) und spiele die gespeicherte M4A-Datei zur Kontrolle kurz an."
       }
     ],
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Nach der Auswahl wurde direkt M4A erzeugt, ohne Formatmenü. Die Bilder reichen bis zum Teilen-Dialog; abgeschlossenes Speichern in Dateien wird nicht gezeigt. Systemtasten können der Gerätesprache folgen."

@@ -1,71 +1,96 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "extract-youtube-subtitles-iphone": {
-    "title": "Vorhandene YouTube-Untertitel extrahieren",
-    "description": "Extrahiere vorhandene YouTube-Untertitel mit ClipDock auf iPhone oder iPad. Wähle Sprache und Format und speichere sie in „Dateien“ oder teile sie.",
-    "intro": "Speichere vorhandene Untertitel eines YouTube-Videos zum Lesen oder Bearbeiten. Füge den Link ein, wähle Untertitelspuren und Format und speichere oder teile die Dateien.",
+    "title": "YouTube-Untertitel auf dem iPhone als SRT oder VTT herunterladen",
+    "description": "Lade vorhandene YouTube-Untertitel (inklusive automatisch erzeugter Spuren) mit ClipDock auf iPhone oder iPad herunter – wähle SRT, VTT oder weitere Formate und speichere in Dateien.",
+    "intro": "YouTube zeigt Untertitel zwar direkt im Player an, bietet in der App und im Browser aber keine Möglichkeit, die Textspuren als Datei zu speichern. Wenn du ein Zitat nachschlagen, Notizen sichern oder eigene Videos weiterbearbeiten möchtest, extrahiert ClipDock alle bereits auf YouTube hinterlegten Untertitelspuren direkt aus dem Videolink.",
+    "overview": {
+      "title": "Vor dem Export: Was extrahiert wird und welches Format passt",
+      "sections": [
+        {
+          "title": "Nur vorhandene YouTube-Untertitel – keine automatische Transkription",
+          "text": "ClipDock liest ausschließlich Untertitelspuren aus, die bereits auf YouTube existieren – entweder vom Kanal hochgeladen oder von YouTube automatisch erstellt („auto-generated“). Hat ein Video gar keine Untertitel hinterlegt, kann das Werkzeug keinen neuen Text aus der Audiospur erzeugen und übersetzt auch nicht automatisch in andere Sprachen."
+        },
+        {
+          "title": "SRT, VTT oder TTML – welches Format solltest du wählen?",
+          "text": "Für die meisten Schnittprogramme, Videoplayer und Text-Tools ist „SRT“ der unkomplizierteste Standard. Wenn du die Datei in einen Webplayer einbindest, eignet sich meist „VTT“; speziell für bestimmte Plattformen oder Skripte stehen zusätzlich „TTML“, „JSON3“, „SRV1“, „SRV2“ und „SRV3“ bereit. Prüfe nach der Spurenwahl, welche Formate für deinen Track tatsächlich verfügbar sind."
+        },
+        {
+          "title": "Warum Untertitel in „Dateien“ und nicht in Fotos landen",
+          "text": "Untertitel sind reine Textdateien und erscheinen deshalb nicht in der Apple Fotos-App. Nach dem Export sicherst du sie über „In Dateien sichern“ in iCloud Drive oder „Auf meinem iPhone“ – oder schickst sie per „Teilen“ direkt an Notizen, Mail oder einen Editor."
+        },
+        {
+          "title": "Du brauchst zusätzlich das Video selbst?",
+          "text": "Wenn dir die Textspur allein nicht reicht und du das Video für eigene Zwecke oder mit Erlaubnis komplett offline ablegen möchtest, lade den Clip separat über den Video-Downloader.",
+          "link": {
+            "label": "Stattdessen das YouTube-Video herunterladen",
+            "href": "/de/articles/download-youtube-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Was tun, wenn keine Untertitel gefunden werden?",
-        "text": "Prüfe, ob sich das verlinkte Video regulär öffnen lässt und auf YouTube Untertitel anbietet. Ohne vorhandene Untertitel kann die Funktion keine erzeugen. Gibt es Untertitel, prüfe Link und Netzwerk und versuche es erneut."
+        "title": "Es werden keine Untertitel gefunden",
+        "text": "Öffne das Video zuerst normal in YouTube und prüfe über das Zahnrad- bzw. CC-Symbol, ob dort überhaupt Untertitel auswählbar sind. Ohne hinterlegte Spur liefert auch ClipDock kein Ergebnis; sind welche vorhanden, kontrolliere Link und Internetverbindung."
       },
       {
-        "title": "Was tun bei Fehlern im Untertiteltext?",
-        "text": "Automatisch erzeugte Untertitel stammen von YouTube und können Erkennungsfehler enthalten. Vergleiche nach dem Export Namen, Fachbegriffe und Zeitangaben mit dem Video, bevor du sie weiterverwendest."
+        "title": "Namen oder Fachbegriffe im Text sind falsch geschrieben",
+        "text": "Mit „auto-generated“ markierte Spuren stammen aus der automatischen Spracherkennung von YouTube. Gleiche vor allem Eigennamen, Fachwörter und Zeitstempel nach dem Export kurz mit dem Video ab, bevor du den Text übernimmst."
       }
     ],
     "faq": [
       {
-        "question": "Kann ich automatisch erzeugte Untertitel extrahieren?",
-        "answer": "Ja, wenn das Video solche Untertitel anbietet. Suche im Ergebnis nach Spuren mit dem Hinweis „auto-generated“ für automatisch erzeugte Untertitel."
+        "question": "Kann ich auch automatisch erzeugte YouTube-Untertitel speichern?",
+        "answer": "Ja, sofern YouTube sie für das Video bereitstellt. In der Spurenliste erkennst du solche Spuren direkt am Zusatz „auto-generated“."
       },
       {
-        "question": "Kann ich mehrere Sprachen gleichzeitig exportieren?",
-        "answer": "Wähle mehrere Untertitelspuren oder tippe auf „Alle auswählen“ und anschließend auf „Untertitel exportieren“. Verfügbar sind die Sprachen, für die das Video bereits Untertitel enthält."
+        "question": "Lassen sich mehrere Sprachen gleichzeitig exportieren?",
+        "answer": "Ja. Markiere einfach alle gewünschten Sprachen einzeln oder tippe auf „Alle auswählen“ und exportiere sie gemeinsam über „Untertitel exportieren“. Zur Wahl stehen alle Spuren, die beim Video hinterlegt sind."
       },
       {
-        "question": "Kann ClipDock übersetzen oder Untertitel aus Audio erstellen?",
+        "question": "Kann ClipDock Videos transkribieren oder Untertitel automatisch übersetzen?",
         "answer": "Nein. Die Funktion extrahiert nur bereits vorhandene YouTube-Untertitel. Sie übersetzt nicht automatisch und erzeugt keine Untertitel für Videos ohne Untertitel."
       },
       {
-        "question": "Werden Untertitel in Fotos gespeichert?",
-        "answer": "Untertitel werden als Dateien gespeichert und erscheinen nicht in Fotos. Speichere sie in „Dateien“ oder sende sie über „Teilen“ an eine andere App."
+        "question": "Warum tauchen die exportierten Untertitel nicht in Apple Fotos auf?",
+        "answer": "Weil SRT, VTT und die übrigen Formate Textdateien sind. Wähle beim Export „In Dateien sichern“, um sie in der Dateien-App abzulegen, oder nutze „Teilen“ für den direkten Versand an eine andere App."
       }
     ],
     "steps": [
       {
-        "title": "YouTube-Videolink einfügen",
-        "text": "Kopiere zuerst den Freigabelink des gewünschten YouTube-Videos. Öffne in ClipDock unten „Extraktion“ (Extract) und oben den Tab „Untertitel“ (Subtitles). Tippe auf „Einfügen“ (Paste) oder gib den Link manuell ein. Verwende den Link zu einem einzelnen Video."
+        "title": "YouTube-Videolink kopieren und in „Untertitel“ einfügen",
+        "text": "Kopiere in YouTube den Freigabelink eines einzelnen Videos. Öffne in ClipDock unten „Extraktion“ (Extract), wechsle oben zum Reiter „Untertitel“ (Subtitles) und tippe auf „Einfügen“ (Paste), um die Adresse einzusetzen."
       },
       {
-        "title": "Extraktion starten und auf die Liste warten",
-        "text": "Prüfe den Link und tippe auf „Extrahieren“ (Extract). Warte, solange „Untertitel werden extrahiert…“ (Extracting captions…) angezeigt wird. Die Funktion lädt nur Untertitel, die bereits auf YouTube existieren. Sie transkribiert kein Audio für Videos ohne Untertitel."
+        "title": "Verfügbare Untertitelspuren abrufen",
+        "text": "Kontrolliere den Link und tippe auf „Extrahieren“ (Extract). Während die Anzeige „Untertitel werden extrahiert…“ (Extracting captions…) läuft, liest ClipDock alle auf YouTube vorhandenen Textspuren dieses Videos aus."
       },
       {
-        "title": "Gewünschte Untertitelsprachen auswählen",
-        "text": "Tippe auf den Kreis links neben den gewünschten Spuren oder auf „Alle auswählen“ (Select all). Prüfe Sprache und Kennzeichnung automatisch erzeugter Untertitel. Verfügbare Sprachen und Spuren hängen vom Video ab."
+        "title": "Gewünschte Sprachen und Spuren markieren",
+        "text": "Tippe links auf die Kreise neben den benötigten Sprachen – oder nutze „Alle auswählen“ (Select all). Achte auf den Hinweis „auto-generated“, falls dir wichtig ist, ob es sich um manuelle oder automatische Untertitel handelt."
       },
       {
-        "title": "Dateiformat für Untertitel wählen",
-        "text": "Tippe auf „Format: SRT“, um „Untertitelformat“ (Caption format) zu öffnen. Wähle passend zur Zielsoftware SRT, VTT, TTML, JSON3, SRV1, SRV2 oder SRV3. Prüfe unter jeder gewählten Spur, welche Formate verfügbar sind.",
+        "title": "Exportformat wie SRT oder VTT festlegen",
+        "text": "Tippe auf „Format: SRT“, um das Menü „Untertitelformat“ (Caption format) zu öffnen. Wähle SRT, VTT, TTML, JSON3, SRV1, SRV2 oder SRV3 und prüfe unter den markierten Spuren, ob das gewählte Format unterstützt wird.",
         "sections": [
           {
-            "title": "Welches Format passt?",
-            "text": "SRT ist ein guter Ausgangspunkt. Für Webplayer kann VTT passend sein, je nach Anforderung des Players. Gibt die Zielsoftware ein Format vor, verwende dieses."
+            "title": "Welches Format in der Praxis passt",
+            "text": "Mit SRT liegst du für Schnittprogramme, Player und das reine Mitlesen fast immer richtig. Für HTML5-Webplayer ist oft VTT gefragt – richte dich im Zweifel nach den Vorgaben deiner Ziel-App."
           }
         ]
       },
       {
-        "title": "Exportieren und speichern oder teilen",
-        "text": "Wähle Spuren und Format und tippe auf „Untertitel exportieren“ (Export captions). Die Zahl in Klammern gibt die gewählten Spuren an. Wähle unter „Exportieren nach“ (Export to) die Option „In Dateien sichern“ (Save to Files) oder „Teilen“ (Share).",
+        "title": "Untertitel exportieren und in „Dateien“ sichern",
+        "text": "Tippe auf „Untertitel exportieren“ (Export captions) – die Zahl in Klammern zeigt, wie viele Spuren du gewählt hast. Im Menü „Exportieren nach“ (Export to) entscheidest du dich für „In Dateien sichern“ (Save to Files) oder „Teilen“ (Share).",
         "sections": [
           {
-            "title": "In „Dateien“ speichern",
-            "text": "Wähle „In Dateien sichern“, lege einen Speicherort fest und bestätige. Öffne anschließend die Dateien-App und prüfe die Untertiteldatei."
+            "title": "Dauerhaft in der Dateien-App ablegen",
+            "text": "Über „In Dateien sichern“ wählst du einen Ordner in iCloud Drive oder lokal auf dem iPhone und bestätigst den Speicherort. Öffne anschließend die Dateien-App, um die fertigen Dateien direkt aufzurufen."
           },
           {
-            "title": "Mit einer anderen App teilen",
-            "text": "Wähle „Teilen“ und folge dem Systemdialog, um eine Ziel-App oder Freigabeart auszuwählen. Exportiert werden Untertiteldateien. Speichere und nutze nur Inhalte, die dir gehören oder für die du eine Erlaubnis hast."
+            "title": "Direkt an eine App oder per AirDrop teilen",
+            "text": "Mit „Teilen“ öffnet sich das iOS-Teilen-Menü für Messenger, Notizen-Apps oder AirDrop. Nutze die exportierten Untertitel nur für Inhalte, die dir gehören oder für die du eine Nutzungsberechtigung besitzt."
           }
         ]
       }

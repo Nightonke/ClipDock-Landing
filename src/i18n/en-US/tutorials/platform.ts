@@ -112,66 +112,95 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "download-facebook-video-iphone": {
     "title": "How to download Facebook videos and Reels on iPhone and iPad",
-    "description": "Download a Facebook video with ClipDock on iPhone or iPad: copy its link, choose available media, and save it to Photos.",
-    "intro": "Copy the link to a Facebook video you have permission to save. Paste it into ClipDock, download the media you want, then save or share it.",
+    "description": "Save public Facebook videos and Reels you own or have permission to keep onto iPhone or iPad with ClipDock. Compare 1080p WEBM vs. 720p MP4 for Apple Photos, then export.",
+    "intro": "Facebook’s built-in Save button only bookmarks posts inside your account, leaving no playable file in Apple Photos when a Reel is deleted or you go offline. Paste a public Facebook video or Reel link into ClipDock to inspect the returned resolutions and formats—including whether an HD stream is WEBM or Photos-ready MP4—before downloading locally.",
+    "overview": {
+      "title": "Before you download: Facebook Reels access, WEBM vs. MP4, and Photos export",
+      "sections": [
+        {
+          "title": "Public Reels and videos vs. private groups and friends-only posts",
+          "text": "ClipDock extracts media from public Facebook video and Reel share URLs without bypassing login walls. Posts restricted to friends, private groups, or signed-in viewers will not return a downloadable stream even if they play inside your logged-in Facebook app."
+        },
+        {
+          "title": "1080p WEBM vs. 720p/360p MP4 compatibility with Apple Photos",
+          "text": "On Facebook Reels, the highest resolution is not always packaged as MP4. In the tested example below, 1080p (~9.6 MB) arrives as .webm, whereas 720p (~6.8 MB) and 360p (~909 KB) arrive as .mp4. Because Apple Photos natively imports MP4 rather than WEBM, pick 720p MP4 when you want a one-tap Save to Photos—or download 1080p WEBM and convert it locally afterward.",
+          "link": {
+            "label": "Convert WEBM or resize MP4 locally with Transcode Video",
+            "href": "/articles/transcode-video-iphone/"
+          }
+        },
+        {
+          "title": "Should you enable Set this quality as default?",
+          "text": "When a platform mixes containers like .webm and .mp4 across resolutions, leaving Set this quality as default and don’t ask again turned off lets you verify the file extension and estimated size on every link before committing to the download."
+        },
+        {
+          "title": "Downloading to Manager vs. saving to Photos (or keeping audio only)",
+          "text": "Every finished download lands in ClipDock’s local Manager first so you can check playback and sound before exporting to Apple Photos or Files. If you only want the soundtrack from a downloaded clip, you can extract an M4A track right inside ClipDock.",
+          "link": {
+            "label": "Extract M4A audio from a saved video",
+            "href": "/articles/extract-audio-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "No downloadable result?",
-        "text": "Check that you copied the current video’s link and that the source is still accessible. If it has been deleted or access is restricted, check the source before retrying."
+        "title": "Extraction returns no downloadable video",
+        "text": "Verify that the Facebook video or Reel is set to Public and plays in a logged-out browser, and make sure you tapped Share → Copy link on the post itself rather than copying a page or profile URL. Private-group, friends-only, and deleted posts cannot be fetched by retrying."
       }
     ],
     "faq": [
       {
-        "question": "Does this example use Facebook Reels?",
-        "answer": "Yes, the example uses a Facebook Reel. For other videos, copy the specific video’s link and check the returned media."
+        "question": "Does this workflow work for both Facebook Reels and regular videos?",
+        "answer": "Yes. The example screenshots show a Facebook Reel, and the same Share → Copy link flow works for standard public Facebook Watch and feed video posts. Available resolutions and file formats depend on each post."
       },
       {
-        "question": "Can every video be downloaded in 1080p?",
-        "answer": "No. The 1080p, 720p, and 360p options belong to this example. Other videos can return different resolutions, formats, and sizes."
+        "question": "Should I choose 1080p WEBM or 720p MP4 for iPhone Photos?",
+        "answer": "Pick 720p MP4 (or 360p MP4 for lightweight sharing) when you want direct compatibility with Apple Photos, iMessage, and iOS editors. Pick 1080p WEBM only if you plan to play it in Files/a compatible player or convert it to MP4 afterward—and note that 1080p/720p/360p choices vary by video."
       },
       {
-        "question": "Why is a completed download missing from Photos?",
-        "answer": "Done means the file has downloaded into ClipDock. Enable Auto-Save Completed Downloads to Photos in Download Settings for automatic saving, or tap Save to Photos yourself. If it is missing from Photos, check permissions and any save errors."
+        "question": "Why is my completed Facebook download missing from Apple Photos?",
+        "answer": "Reaching Done only means the file finished downloading inside ClipDock’s Manager. Preview the clip and tap Save to Photos (or turn on Auto-Save Completed Downloads to Photos in Download Settings), confirm iOS Photos permission is granted, and verify you chose an MP4 stream supported by Photos."
       }
     ],
     "steps": [
       {
-        "title": "Copy the Facebook video link",
-        "text": "Open the Facebook video or Reel, tap Share, then Copy link."
+        "title": "Copy the public Facebook video or Reel link",
+        "text": "Open the Facebook video or Reel you are authorized to save, tap Share, and choose Copy link. Make sure you are sharing the individual post rather than the creator’s page URL."
       },
       {
-        "title": "Paste the link and extract the video",
-        "text": "Open Extract → Video in ClipDock. Tap Paste under Extract from Link, or check the link if it was filled from the clipboard. Confirm that it points to your Facebook video, then tap Extract."
+        "title": "Paste the URL into Extract → Video",
+        "text": "Open ClipDock to Extract → Video, tap Paste under Extract from Link (or inspect the clipboard-filled URL), confirm it points to your Facebook post, and tap Extract."
       },
       {
-        "title": "Choose the quality and file format",
-        "text": "In Select Quality, check the thumbnail, resolution, format, and estimated size. This example offers 1080p WEBM at about 9.6 MB, 720p MP4 at about 6.8 MB, and 360p MP4 at about 909 KB. Select an option and tap Download. Available options depend on the result.",
+        "title": "Compare resolution, format, and size in Select Quality",
+        "text": "Review the thumbnail alongside each returned stream—for instance, the Reel example offers 1080p WEBM (~9.6 MB), 720p MP4 (~6.8 MB), and 360p MP4 (~909 KB)—select your option, and tap Download.",
         "sections": [
           {
-            "title": "Compare quality and size together",
-            "text": "Higher resolutions can retain more detail; smaller versions can reduce transfer time and storage use. The listed size is an estimate, rather than the final file size."
+            "title": "Weigh detail against estimated file size",
+            "text": "Higher resolutions keep finer detail for full-screen viewing or editing, while smaller options download faster and take less storage. Listed file sizes are estimates rather than exact final byte counts."
           },
           {
-            "title": "Check MP4 versus WEBM",
-            "text": "The 1080p option in this example is .webm; the 720p and 360p options are .mp4. Resolution and file format are separate choices. Check actual compatibility when saving or opening the file in another app."
+            "title": "Choose MP4 for Photos vs. WEBM for max source resolution",
+            "text": "In this example, 1080p is .webm while 720p and 360p are .mp4. Because resolution and container format are independent, choose an MP4 option when saving directly to Apple Photos or sharing in apps that reject WEBM."
           },
           {
-            "title": "Set a default quality only if you want to",
-            "text": "Set this quality as default and don’t ask again saves your preference. Leave it off if you want to compare quality and format each time."
+            "title": "Keep the default-quality toggle off for mixed formats",
+            "text": "Enabling Set this quality as default and don’t ask again skips Select Quality on future downloads. Leave it switched off if you want to check whether a stream is MP4 or WEBM each time."
           }
         ]
       },
       {
-        "title": "Follow the download",
-        "text": "Tap View Task or open Manager to check download progress, speed, and time remaining. Wait for the task to finish before opening the file."
+        "title": "Monitor transfer progress in Manager",
+        "text": "Tap View Task or open Manager’s Active tab to watch download percentage, speed, and remaining time until the task moves to Done."
       },
       {
-        "title": "Preview the result and save to Photos",
-        "text": "Open the video in Manager’s Done list and check its picture and sound. If it has not been saved automatically, tap Save to Photos and allow access if prompted. Open Photos to check the saved copy.",
+        "title": "Preview playback and export to Apple Photos",
+        "text": "Open the finished file under Manager’s Done tab to verify picture and audio, then tap Save to Photos (granting Photos access on first run) and confirm it appears in your library.",
         "sections": [
           {
-            "title": "Downloading and saving to Photos are separate steps",
-            "text": "Done means the file has downloaded into ClipDock. Enable Auto-Save Completed Downloads to Photos in Download Settings for automatic saving, or tap Save to Photos yourself. If it is missing from Photos, check permissions and any save errors."
+            "title": "Downloading into ClipDock vs. saving to Photos",
+            "text": "Done confirms the file is stored locally inside ClipDock, not automatically in your Camera Roll unless Auto-Save Completed Downloads to Photos is turned on in Download Settings. If a saved MP4 does not show up in Photos, check iOS Photos permissions and any export error prompt."
           }
         ]
       }

@@ -353,74 +353,103 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "batch-download-instagram-profile-iphone": {
     "title": "How to batch download Instagram profile videos and images on iPhone and iPad",
-    "description": "Download several posts from one Instagram creator. Copy the profile link, load it in Batch, and choose the media you want to save.",
-    "intro": "Download several posts from one Instagram creator. Copy the profile link, load it in Batch, and choose the media you want to save.",
+    "description": "Load a public Instagram profile in ClipDock Batch on iPhone or iPad. Filter videos or images, understand posts vs. media items and the free 2-page cap, and queue downloads cleanly.",
+    "intro": "Archiving your own Instagram grid or saving several authorized Reels and carousel posts from one creator is slow when you copy links one post at a time. Paste a public profile URL into ClipDock’s Batch tab to preview loaded posts, filter down to videos or images, and queue only the media items you actually want.",
+    "overview": {
+      "title": "Before you load a profile: post counts, page limits, and scope",
+      "sections": [
+        {
+          "title": "Profile URL vs. single Reel links and 24-hour Stories",
+          "text": "Batch starts from a creator’s profile link (via the top-right three-dot menu) and pulls public grid posts and Reels. It does not access private profiles or temporary 24-hour Stories. If you only need one Reel, skip Batch and use the single-video guide instead.",
+          "link": {
+            "label": "Download a single Instagram Reel instead",
+            "href": "/articles/download-instagram-reels-iphone/"
+          }
+        },
+        {
+          "title": "Why 12 posts can return 16 selectable media items",
+          "text": "Instagram carousel posts bundle several photos or clips inside one grid post. ClipDock counts posts separately from individual media items—so 12 loaded posts can expand into 16 items. Use the All, Video, and Image filters before tapping Add to queue so you do not download unwanted slides."
+        },
+        {
+          "title": "Free 2-page loading limit and what Load list actually does",
+          "text": "Tapping Load list only fetches selectable previews onto your screen; nothing enters your download queue until you tap Add to queue. The free version loads up to the first 2 pages of a profile (additional pages require VIP), and Select loaded only checks items already fetched in this view."
+        },
+        {
+          "title": "Collecting Reels from several creators or stitching them afterward",
+          "text": "If you are browsing your feed and copying links from multiple different creators rather than one profile, turn on clipboard auto-download. Once profile Reels finish downloading into Manager, you can also combine clips sequentially with Stitch Videos.",
+          "link": {
+            "label": "Auto-download copied links across multiple creators",
+            "href": "/articles/copy-link-auto-download-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Check the loaded range first",
-        "text": "Use the actual returned list. It does not establish that Stories, private or deleted posts, or all historical content are included. Confirm creator, media type, and selection count before submitting."
+        "title": "The loaded profile list is missing posts or Stories",
+        "text": "Confirm you copied a public creator’s profile URL, then check the loaded page count against the free two-page limit and your account’s download allowance. Private posts, deleted items, and Stories do not appear in public batch results—avoid resubmitting the same profile repeatedly so you do not create duplicate queue tasks."
       }
     ],
     "faq": [
       {
-        "question": "Can I download only videos?",
-        "answer": "Use the Video filter, then check selected items and the Add to queue count before submitting."
+        "question": "How can I batch download only videos or Reels from an Instagram profile?",
+        "answer": "After Load list finishes, tap the Video filter tab at the top of the list instead of All, adjust your checkmarks, and confirm the count on Add to queue before submitting."
       },
       {
-        "question": "Does loading a profile start downloading?",
-        "answer": "No. Select resources, check quality and count, then tap Add to queue."
+        "question": "Does tapping Load list start downloading the profile immediately?",
+        "answer": "No. Load list only retrieves the selectable posts and media items for preview. Downloads start only after you confirm your selections, check Batch quality, and tap Add to queue."
       },
       {
-        "question": "Why are there 12 posts but 16 items?",
-        "answer": "Posts and media resources use different units. A multi-image post can supply several items. The selected count and queue button determine how many are submitted."
+        "question": "Why does ClipDock show 12 posts but 16 items on the selection screen?",
+        "answer": "Posts and media items are counted in different units. Because a single carousel post can contain multiple photos or clips, total items often exceed the post count. Always verify the selected count on Add to queue."
       },
       {
-        "question": "Does Unlimited mean all users have no limits?",
-        "answer": "No. Check the download allowance and limits shown for your own account."
+        "question": "How many pages load for free, and does Unlimited apply to every user?",
+        "answer": "The free tier loads the first 2 pages of a profile; loading more pages requires paid VIP. An Unlimited label in an example screenshot reflects that specific account’s state—always check the remaining allowance shown for your own account."
       }
     ],
     "steps": [
       {
-        "title": "Copy the Instagram profile URL",
-        "text": "Open the creator’s profile in Instagram, tap the three-dot menu at the upper right, and choose Copy profile URL. You need the profile address. For one Reel, use the single-video guide."
+        "title": "Copy the creator’s public Instagram profile URL",
+        "text": "Open the creator’s profile page in Instagram, tap the three-dot menu in the upper-right corner, and tap Copy profile URL. Make sure you are copying the profile address rather than a single post’s link."
       },
       {
-        "title": "Paste the URL in Batch",
-        "text": "Open Extract → Batch in ClipDock, tap Paste, and check that the link points to the Instagram profile you want."
+        "title": "Paste the profile link into Extract → Batch",
+        "text": "Open ClipDock, switch to Extract → Batch, tap Paste, and verify the URL points to the Instagram profile you intend to load."
       },
       {
-        "title": "Load the list and wait for results",
-        "text": "Tap Load list and wait for Loading list to finish. This only retrieves selectable resources; it does not start downloading. You still need to select items and tap Add to queue."
+        "title": "Load the profile list (first 2 pages free)",
+        "text": "Tap Load list and wait while Loading list fetches selectable media from the profile. Free accounts can load up to the first 2 pages; loading previews alone never starts any downloads."
       },
       {
-        "title": "Filter resources and add them to the queue",
-        "text": "Check the source and select the videos or images you want. Use the type filters and Select loaded as needed. Choose Batch quality, confirm the selected count, then tap Add to queue.",
+        "title": "Filter by media type, pick Batch quality, and queue items",
+        "text": "Confirm the creator name at the top, narrow down with the media type tabs or Select loaded, verify Batch quality and your selected count, then tap Add to queue.",
         "sections": [
           {
-            "title": "Filter and select media",
-            "text": "All shows every media type, Video filters videos, and Image filters images. Blue checkmarks show selected items. Adjust them as needed and check the total selection and Add to queue count before submitting, even when using the Video filter."
+            "title": "Switch between All, Video, and Image filters",
+            "text": "All lists every returned file, Video isolates video clips and Reels, and Image isolates still photos. Blue checkmarks mark selected items—always verify the total selection and Add to queue count after switching filters."
           },
           {
-            "title": "Why do posts and items have different counts?",
-            "text": "One post can contain several media files. For example, a multi-image post can make the item count higher than the post count. Check the selected count before downloading."
+            "title": "Check post counts vs. individual media items",
+            "text": "Carousel posts hold multiple photos or videos in one post, which is why the example displays 12 posts alongside 16 media items. Inspect thumbnails before queuing if you only want specific slides."
           },
           {
-            "title": "Individual selection and Select loaded",
-            "text": "Blue checkmarks on the right mark selected items. Adjust them, or use Select loaded to select currently loaded resources. Check the on-screen count. Change link lets you replace the profile URL."
+            "title": "Select loaded scope and replacing the profile link",
+            "text": "Tap blue checkmarks on the right to toggle individual items, or tap Select loaded to check everything currently loaded on screen (it does not grab unloaded historical pages). Tap Change link if you loaded the wrong profile."
           },
           {
-            "title": "Batch quality",
-            "text": "Follow download settings uses your saved quality preference. Tap Batch quality to see available options, then confirm your selection before adding the items to the queue."
+            "title": "Choose Batch quality and check your account allowance",
+            "text": "Leave Batch quality on Follow download settings to reuse your default preference, or tap it to pick another available option for this queue. Confirm your remaining download allowance and the number inside Add to queue before submitting."
           }
         ]
       },
       {
-        "title": "Check the tasks in Manager",
-        "text": "Open Manager to follow your downloads. Active contains queued and running tasks, Done contains completed files, and Failed contains tasks that need attention. Open a task to check its status.",
+        "title": "Track Active, Done, and Failed tasks in Manager",
+        "text": "Open Manager to follow the batch: Active lists queued and transferring items, Done holds finished downloads ready for preview, and Failed flags items that hit an error.",
         "sections": [
           {
-            "title": "Queued does not mean completed",
-            "text": "Queued means waiting. Open completed files in Done to preview them, and check individual errors in Failed. If a file was not saved automatically, use Save to Photos to keep a copy in Photos."
+            "title": "Queued tasks vs. completed files saved to Photos",
+            "text": "Items marked Queued have not finished downloading yet. Open completed items under Done to verify playback, tap Save to Photos if Auto-Save is off, and open any Failed entry individually to inspect its error instead of re-queuing the entire profile."
           }
         ]
       }

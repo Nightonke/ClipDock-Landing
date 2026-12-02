@@ -110,3 +110,21 @@
 - **英文保留页最短篇幅**：由改写前 308 词提升至 **538 词**；21 篇英文保留页最高 5-gram Jaccard 相似度由 0.909 降至 **0.254**。
 - **简中保留页最短篇幅**：由改写前 1,049 字符提升至 **1,597 字符**。
 - **全量校验通过**：`npm run check:i18n`（18/18）、`tests/sitemapLastmod.test.mjs`（14/14）、`tests/test_seo_verification.py`（7/7）、`videoRecovery` + `publishedMediaDownload`（10/10）、`npm run build`（430 页 / 134 `lastmod`）、`verify-site.py`（134 可索引页、24,148 引用检查零错）、`verify-locales.py`（零错）、`verify-platforms.py`（通过）。
+
+---
+
+## 六、剩余 33 篇补齐：实现全部 79/79 公开教程 100% 升级（2026-12-02）
+
+进一步完成最后 **33 个未升级的公开教程条目** 改写，并清理 [tutorial-structure.ts](file:///Users/viktorhuang/Desktop/iOS/ClipDock-Landing/src/content/tutorial-structure.ts) 中剩余 4 篇的相关推荐链接：
+
+- `en-US`（补齐最后 5 篇，达到 **21/21**）：`extract-youtube-subtitles-iphone`、`download-facebook-video-iphone`、`batch-download-instagram-profile-iphone`、`transcode-video-iphone`、`join-videos-iphone`
+- `zh-Hans`（补齐最后 5 篇，达到 **22/22**）：`extract-youtube-subtitles-iphone`、`batch-download-tiktok-profile-iphone`、`batch-download-instagram-profile-iphone`、`transcode-video-iphone`、`join-videos-iphone`
+- `de`（补齐最后 12 篇，达到 **18/18**）：`extract-youtube-subtitles-iphone`、`download-youtube-video-iphone`、`download-tiktok-video-iphone`、`download-instagram-reels-iphone`、`download-x-twitter-video-iphone`、`download-facebook-video-iphone`、`copy-link-auto-download-iphone`、`download-youtube-playlist-iphone`、`video-to-live-photo-iphone`、`transcode-video-iphone`、`join-videos-iphone`、`extract-audio-iphone`
+- `ja`（补齐最后 11 篇，达到 **18/18**）：`extract-youtube-subtitles-iphone`、`download-youtube-video-iphone`、`download-tiktok-video-iphone`、`download-instagram-reels-iphone`、`download-x-twitter-video-iphone`、`copy-link-auto-download-iphone`、`download-youtube-playlist-iphone`、`video-to-live-photo-iphone`、`transcode-video-iphone`、`join-videos-iphone`、`extract-audio-iphone`
+
+### 79/79 覆盖与最终验证结果
+
+- **全站 `overview` 覆盖率**：**79 / 79（100%）**（`en-US` 21/21、`zh-Hans` 22/22、`de` 18/18、`ja` 18/18）。
+- **最短篇幅**：`en-US` **574 词**、`de` **529 词**、`zh-Hans` **1,673 字符**、`ja` **1,957 字符**。
+- **英文保留页最高 5-gram Jaccard 相似度**：已降至 **0.163**。
+- **全量校验通过**：`npm run check:i18n`（18/18）、`tests/sitemapLastmod.test.mjs`（14/14）、`tests/test_seo_verification.py`（7/7）、`videoRecovery` + `publishedMediaDownload`（10/10）、`npm run build`（430 页 / 134 `lastmod`）、`verify-site.py`（134 可索引页、24,220 引用检查零错）、`verify-locales.py`（零错）、`verify-platforms.py`（通过）。

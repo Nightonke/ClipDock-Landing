@@ -1,41 +1,70 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "copy-link-auto-download-iphone": {
-    "title": "Downloads automatisch durch Kopieren starten",
-    "description": "Aktiviere in ClipDock auf iPhone oder iPad automatische Downloads und lasse Bild im Bild laufen. Kopierte Freigabelinks erstellen dann Download-Aufgaben.",
-    "intro": "Downloads durch Kopieren eignen sich, wenn du Videos aus verschiedenen Beiträgen einzeln auswählst. Nach dem Aktivieren der Funktionen erkennt ClipDock die in der Quell-App kopierten Links und erstellt Downloads. Das unterscheidet sich vom Laden mehrerer Beiträge über einen Profil- oder Listenlink.",
+    "title": "Videos auf dem iPhone allein durch Link-Kopieren automatisch herunterladen",
+    "description": "Speichere Videos aus TikTok, Instagram, X oder YouTube ohne App-Wechsel: Mit „Bild im Bild“ und Hintergrunderkennung lädt ClipDock kopierte Freigabelinks automatisch herunter.",
+    "intro": "Wer beim Stöbern gleich mehrere Videos speichern möchte, verliert durch ständiges Hin-und-Her-Wechseln zwischen App und Downloader schnell die Geduld. Sobald in ClipDock die Hintergrunderkennung samt „Bild im Bild“ läuft, reicht in unterstützten Apps ein Tippen auf „Link kopieren“ – der Download wandert direkt im Hintergrund in deine Warteschlange.",
+    "overview": {
+      "title": "Warum „Bild im Bild“ nötig ist und wann sich Auto-Download lohnt",
+      "sections": [
+        {
+          "title": "Warum iOS für die Zwischenablage „Bild im Bild“ verlangt",
+          "text": "Aus Datenschutzgründen erlaubt iOS Apps im Hintergrund keinen stillen Zugriff auf deine Zwischenablage. Das schwebende „Bild im Bild“-Fenster mit dem Hinweis „Copy a link to download“ hält ClipDock aktiv genug, um unterstützte Videolinks sofort beim Kopieren zu erkennen."
+        },
+        {
+          "title": "Diese drei Schalter gehören zusammen",
+          "text": "Unter „Extraktion“ → „Video“ aktivierst du gemeinsam „Aus Zwischenablage füllen“, „Links automatisch herunterladen“ und „Im Hintergrund erkennen“. Schaltest du in den „Download-Einstellungen“ zusätzlich die Hintergrund-Mitteilungen ein, siehst du per Banner, sobald ein kopierter Link fertig geladen oder fehlgeschlagen ist."
+        },
+        {
+          "title": "Einzelne Clips im Feed vs. komplette YouTube-Playlist",
+          "text": "Das Kopieren im Hintergrund ist ideal, wenn du quer durch deinen Feed einzelne Videos verschiedener Creator sammelst. Geht es um eine zusammenhängende Reihe wie eine YouTube-Playlist, lädst du deren Liste deutlich schneller auf einen Schlag im Stapel-Tab.",
+          "link": {
+            "label": "Eine ganze YouTube-Playlist im Stapel laden",
+            "href": "/de/articles/download-youtube-playlist-iphone/"
+          }
+        },
+        {
+          "title": "Wann manuelles Einfügen besser passt",
+          "text": "Beim automatischen Download greift deine gespeicherte Standardqualität, ohne dass jedes Mal ein Auswahlfenster aufpoppt. Möchtest du Auflösungen gezielt vergleichen oder scheitert ein einzelner Beitrag, füge den Link manuell unter „Extraktion“ → „Video“ ein.",
+          "link": {
+            "label": "Einen TikTok-Link manuell einfügen und prüfen",
+            "href": "/de/articles/download-tiktok-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "Link kopiert, aber kein automatischer Download",
-        "text": "Prüfe nacheinander die aktivierten Funktionen, die Linkunterstützung, die Verbindung und Systemmeldungen. Scheitert auch das manuelle Einfügen, liegt es eher am Quelllink. Funktioniert es manuell, prüfe zuerst die Voraussetzungen für automatische Downloads."
+        "title": "Nach dem Kopieren startet kein Download",
+        "text": "Prüfe zuerst, ob das „Bild im Bild“-Fenster noch sichtbar (oder an den Bildschirmrand geschoben) ist und „Copy a link to download“ anzeigt. Läuft es und passiert trotzdem nichts, füge die Adresse testweise manuell in ClipDock ein – scheitert sie auch dort, ist der Beitrag privat oder nicht unterstützt."
       }
     ],
     "faq": [
       {
-        "question": "Läuft die Erkennung bei gesperrtem Bildschirm oder geschlossener App weiter?",
-        "answer": "Lass für die Hintergrunderkennung Bild im Bild geöffnet. Sperren, erzwungenes Beenden oder die Ressourcenverwaltung des Systems können die Erkennung unterbrechen. Reagiert ClipDock nicht auf einen kopierten Link, öffne die App und prüfe den Status."
+        "question": "Läuft die Erkennung weiter, wenn ich das iPhone sperre oder ClipDock schließe?",
+        "answer": "Nein. Sperrst du den Bildschirm, schließt „Bild im Bild“ über das X oder beendest ClipDock komplett, bricht die Hintergrunderkennung ab. Öffne ClipDock wieder und prüfe vor weiteren Links, ob „Im Hintergrund erkennen“ und „Bild im Bild“ aktiv sind."
       },
       {
-        "question": "Ist das dasselbe wie mehrere Videos eines Profils zu laden?",
-        "answer": "Nein. Beim Kopieren übergibst du einzelne Freigabelinks. Beim Laden eines Profils oder einer Liste werden mehrere Beiträge über einen gemeinsamen Link abgerufen."
+        "question": "Worin liegt der Unterschied zum Laden über einen Profil- oder Playlist-Link?",
+        "answer": "Beim Link-Kopieren greifst du gezielt einzelne Beiträge verschiedener Konten ab, während du weiterscrollst. Ein Profil- oder Playlist-Link lädt dagegen viele Videos einer einzigen Quelle gesammelt in einer Liste."
       }
     ],
     "steps": [
       {
-        "title": "Automatische Downloads und Hintergrunderkennung aktivieren",
-        "text": "Öffne in ClipDock „Extraktion“ (Extract) → „Video“. Aktiviere „Aus Zwischenablage füllen“ (Fill from Clipboard), „Links automatisch herunterladen“ (Auto-download Links) und „Im Hintergrund erkennen“ (Detect in Background). Für Download-Mitteilungen aktiviere in den „Download-Einstellungen“ die Option „Benachrichtigen Sie, wenn Hintergrund-Downloads abgeschlossen sind oder fehlschlagen“ und erteile die Mitteilungsberechtigung."
+        "title": "Zwischenablage- und Hintergrund-Schalter aktivieren",
+        "text": "Öffne in ClipDock „Extraktion“ (Extract) → „Video“ und schalte „Aus Zwischenablage füllen“ (Fill from Clipboard), „Links automatisch herunterladen“ (Auto-download Links) sowie „Im Hintergrund erkennen“ (Detect in Background) ein. Für Status-Banner aktivierst du in den „Download-Einstellungen“ noch „Benachrichtigen Sie, wenn Hintergrund-Downloads abgeschlossen sind oder fehlschlagen“."
       },
       {
-        "title": "Zur Video-App wechseln und Bild im Bild geöffnet lassen",
-        "text": "Wechsle zur Video-App und lasse das Bild-im-Bild-Fenster von ClipDock geöffnet. Sobald der Hinweis zum Kopieren eines Links erscheint (Copy a link to download), kannst du Links kopieren. Schiebe das Fenster bei Bedarf an den Bildschirmrand, ohne es zu schließen."
+        "title": "Zur Video-App wechseln und „Bild im Bild“ offen lassen",
+        "text": "Wechsle zu TikTok, Instagram, X oder YouTube, während das kleine „Bild im Bild“-Fenster von ClipDock weiterläuft. Sobald darin „Copy a link to download“ steht, ist die Erkennung scharf – stört das Fenster beim Schauen, wische es einfach an den linken oder rechten Bildschirmrand, statt es zu schließen."
       },
       {
-        "title": "Link zum gewünschten Video kopieren",
-        "text": "Öffne bei einem gewünschten Video das Teilen-Menü und tippe auf „Link kopieren“ (Copy link). Du musst nicht zu ClipDock zurückkehren, um ihn einzufügen. Das Hinweisfenster kann an den Bildschirmrand geschoben werden; Bild im Bild muss geöffnet bleiben."
+        "title": "Freigabelink des gewünschten Videos kopieren",
+        "text": "Öffne beim passenden Clip das Teilen-Menü und tippe auf „Link kopieren“ (Copy link). Du bleibst einfach in deinem Feed – ClipDock übernimmt die URL automatisch im Hintergrund und legt den Download an."
       },
       {
-        "title": "Weitersurfen und Ergebnisse prüfen",
-        "text": "Kopiere zunächst einen Link und vergewissere dich, dass ClipDock ihn empfangen hat. Lass beim Weitersurfen Bild im Bild laufen. Prüfe anschließend unter „Verwaltung“ (Manager) abgeschlossene und fehlgeschlagene Aufgaben und speichere die gewünschten Dateien in Fotos."
+        "title": "Aufgaben nach dem Stöbern in „Verwaltung“ prüfen",
+        "text": "Gib jedem Link nach dem Kopieren einen kurzen Moment Zeit, bis er erkannt wurde. Bist du mit dem Stöbern fertig, kontrolliere in ClipDock unter „Verwaltung“ (Manager) die Reiter für laufende, abgeschlossene und fehlgeschlagene Aufgaben und sichere die fertigen Clips in Fotos."
       }
     ],
     "exampleNote": "Die Aufnahme zeigt, wie kopierte Links im Hintergrund erkannt und Download-Aufgaben erstellt werden. Eine Mitteilung bedeutet nicht, dass jede Datei bereits vollständig heruntergeladen oder in Fotos gespeichert wurde."
