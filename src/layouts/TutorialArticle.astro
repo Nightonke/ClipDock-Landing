@@ -3,7 +3,7 @@ import HeadingText from "@/components/HeadingText.astro";
 import TutorialLayout from "@layouts/TutorialLayout.astro";
 import TutorialScreenshot from "@/components/TutorialScreenshot.astro";
 import type { Tutorial } from "@/content/tutorials";
-import { getPublishedTutorials, getCategories, getPlatformNote } from "@/content/localized-tutorials";
+import { getPublishedTutorials, getCategories, getPlatformNote, hasTutorial } from "@/content/localized-tutorials";
 import { isPublishedTutorial } from "@/content/publication";
 import { localizedPath, localeMeta, type Locale } from "@/i18n/locales";
 import { siteUI } from "@/i18n/site-ui";
@@ -23,6 +23,10 @@ const site = Astro.site ?? new URL("https://clipdock.video");
 const canonical = new URL(articleHref(article.slug), site).href;
 const related = article.related.flatMap(slug => { const item = tutorials.find(item => item.slug === slug); return item ? [item] : []; });
 const storeURL = content.storeLinks.apple;
+const isVisibleOverviewLink = (href: string) => {
+	const match = href.match(/^(?:\/[^/]+)?\/articles\/([^/]+)\/?$/);
+	return match ? hasTutorial(locale, match[1]) : true;
+};
 const structuredData = [
 	{ "@context": "https://schema.org", "@type": "Article", headline: article.title, description: article.description, inLanguage: localeMeta[locale].htmlLang, mainEntityOfPage: canonical, author: { "@type": "Organization", name: content.shortName, url: site.href } },
 	{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -32,7 +36,7 @@ const structuredData = [
 	] },
 ];
 ---
-<TutorialLayout locale={locale} slug={article.slug} title={`${article.title} | ${content.shortName}`} description={article.description} structuredData={structuredData} noindex={!isPublishedTutorial(article)}>
+<TutorialLayout locale={locale} slug={article.slug} title={`${article.title} | ${content.shortName}`} description={article.description} structuredData={structuredData} noindex={!isPublishedTutorial(article, locale)}>
 	<main id="main-content" class="tutorial-page site-shell">
 		<nav class="tutorial-breadcrumb" aria-label={ui.breadcrumb}><a href={homeHref}>{ui.home}</a><span aria-hidden="true">/</span><a href={indexHref}>{ui.tutorials}</a><span aria-hidden="true">/</span><a href={`${indexHref}#${category.id}`}>{category.name}</a></nav>
 		<header class="tutorial-hero">
@@ -47,7 +51,7 @@ const structuredData = [
 					<h2 id="overview-title"><HeadingText text={article.overview.title} locale={locale} /></h2>
 					{article.overview.sections.map(section => <div>
 						<h3><HeadingText text={section.title} locale={locale} /></h3><p>{section.text}</p>
-						{section.link && <p><a href={section.link.href}>{section.link.label}</a></p>}
+						{section.link && isVisibleOverviewLink(section.link.href) && <p><a href={section.link.href}>{section.link.label}</a></p>}
 					</div>)}
 				</section>}
 				{article.steps.map((step, index) => (

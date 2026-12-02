@@ -189,6 +189,24 @@ test('local content previews use the edit time, including staged changes', t => 
  assert.equal(buildLastmodMap({ root }).get('/articles/beta/'), first);
 });
 
+test('locale-aware publication restricts tutorial and index lastmod entries to published locales', t => {
+ const root = fixture(t);
+ cpSync(path.join(root, 'src/i18n/en-US'), path.join(root, 'src/i18n/zh-Hans'), { recursive: true });
+ cpSync(path.join(root, 'src/i18n/en-US'), path.join(root, 'src/i18n/fr'), { recursive: true });
+ write(root, 'src/i18n/locales.ts', "export const publishedLocales=['en-US','zh-Hans','fr']; export const localeMeta={'en-US':{htmlLang:'en'},'zh-Hans':{htmlLang:'zh-Hans'},'fr':{htmlLang:'fr'}};");
+ write(root, 'src/content/publication.ts', "export const isPublishedTutorial = (article, locale) => Boolean(article.screenshotsReady && ((locale === 'en-US' && article.slug === 'alpha') || (locale === 'zh-Hans' && (article.slug === 'alpha' || article.slug === 'beta'))));");
+ commit(root, first);
+ const dates = buildLastmodMap({ root });
+ assert.equal(dates.get('/articles/alpha/'), first);
+ assert.equal(dates.get('/articles/beta/'), undefined);
+ assert.equal(dates.get('/articles/'), first);
+ assert.equal(dates.get('/zh-Hans/articles/alpha/'), first);
+ assert.equal(dates.get('/zh-Hans/articles/beta/'), first);
+ assert.equal(dates.get('/zh-Hans/articles/'), first);
+ assert.equal(dates.get('/fr/articles/'), undefined);
+ assert.equal(dates.get('/fr/articles/alpha/'), undefined);
+});
+
 test('shallow checkouts fail instead of inventing modification dates', t => {
  const root = fixture(t); commit(root, first);
  const clone = path.join(root, 'shallow');

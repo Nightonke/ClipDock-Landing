@@ -7,6 +7,14 @@ require.extensions['.ts'] = (module, filename) => module._compile(ts.transpileMo
 }).outputText, filename);
 const { locales, publishedLocales, defaultLocale, localeMeta } = require('../src/i18n/locales.ts');
 const { tutorialStructure } = require('../src/content/tutorial-structure.ts');
+const { isPublishedTutorial, isPublishedTutorialIndex } = require('../src/content/publication.ts');
 process.stdout.write(JSON.stringify({ locales, publishedLocales, defaultLocale, localeMeta,
+ publishedTutorialIndexLocales: publishedLocales.filter(isPublishedTutorialIndex),
+ publishedTutorialsByLocale: Object.fromEntries(
+  publishedLocales.map(locale => [
+   locale,
+   tutorialStructure.filter(article => isPublishedTutorial(article, locale)).map(article => article.slug),
+  ]),
+ ),
  articles: tutorialStructure.map(({ slug, screenshotsReady }) => ({ slug, screenshotsReady })),
 }));

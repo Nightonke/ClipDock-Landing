@@ -20,6 +20,7 @@ const { publishedLocales, localeMeta, getLanguageLinks } = require('../src/i18n/
 const { headingParts } = require('../src/lib/heading-parts.ts');
 const { legalContent } = require('../src/i18n/legal.ts');
 const { getTutorials, getPublishedTutorials, hasTutorial, tutorialLanguageLinks } = require('../src/content/localized-tutorials.ts');
+const { isPublishedTutorial, isPublishedTutorialIndex } = require('../src/content/publication.ts');
 
 test('withdrawing a tutorial removes download entrances and language alternates', () => {
  const slug = downloadGuideSlugs[0];
@@ -71,9 +72,36 @@ test('download entrances point to published guides with complete copy in every l
  for (const locale of publishedLocales) {
   validateCopy(downloadGuideCopy['en-US'], downloadGuideCopy[locale], `${locale}/download-guides`);
   const guides = getDownloadGuides(locale);
-  assert.deepEqual(guides.map(article => article.slug), [...downloadGuideSlugs]);
-  assert.ok(guides.every(article => article.screenshotsReady && article.category === 'platform'));
+  assert.deepEqual(guides.map(article => article.slug), downloadGuideSlugs.filter(slug => hasTutorial(locale, slug)));
+  assert.ok(guides.every(article => isPublishedTutorial(article, locale) && article.category === 'platform'));
  }
+});
+
+test('locale-aware publication manifest limits indexed tutorials and language alternates', () => {
+ assert.equal(getPublishedTutorials('en-US').length, 21);
+ assert.equal(getPublishedTutorials('zh-Hans').length, 22);
+ assert.equal(getPublishedTutorials('de').length, 18);
+ assert.equal(getPublishedTutorials('ja').length, 18);
+ for (const locale of ['zh-Hant', 'ko', 'es', 'pt-BR', 'fr']) {
+  assert.equal(getPublishedTutorials(locale).length, 0, locale);
+  assert.equal(isPublishedTutorialIndex(locale), false, locale);
+ }
+ for (const locale of ['en-US', 'zh-Hans', 'de', 'ja']) {
+  assert.equal(isPublishedTutorialIndex(locale), true, locale);
+ }
+ assert.equal(hasTutorial('zh-Hans', 'download-bilibili-video-iphone'), true);
+ assert.equal(hasTutorial('en-US', 'download-bilibili-video-iphone'), false);
+ assert.equal(hasTutorial('en-US', 'download-xiaohongshu-video-iphone'), true);
+ assert.equal(hasTutorial('zh-Hans', 'download-xiaohongshu-video-iphone'), true);
+ assert.equal(hasTutorial('de', 'download-xiaohongshu-video-iphone'), false);
+ assert.equal(hasTutorial('ja', 'batch-download-youtube-shorts-iphone'), true);
+ assert.equal(hasTutorial('en-US', 'batch-download-youtube-shorts-iphone'), false);
+ for (const locale of publishedLocales) {
+  assert.equal(hasTutorial(locale, 'download-douyin-video-iphone'), false);
+  assert.equal(hasTutorial(locale, 'change-video-md5-iphone'), false);
+ }
+ assert.deepEqual(tutorialLanguageLinks('zh-Hans', 'download-bilibili-video-iphone').map(l => l.locale), ['zh-Hans']);
+ assert.deepEqual(tutorialLanguageLinks('en-US', 'video-to-gif-iphone').map(l => l.locale), ['en-US', 'zh-Hans', 'ja', 'de']);
 });
 
 test('missing translation, verification limit, or screenshot title blocks assembly', () => {

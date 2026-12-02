@@ -112,12 +112,19 @@ for locale in PUBLISHED:
             errors.append(f'{route}: incorrect lang, dir or OG locale')
         if urlparse(page.canonical).path != route or not page.canonical.startswith('https://'):
             errors.append(f'{route}: canonical must point to itself with an absolute URL')
-        article = next((item for item in REGISTRY['articles'] if suffix == 'articles/' + item['slug']), None)
-        draft = article is not None and not article['screenshotsReady']
+        if suffix == 'articles':
+            draft = locale not in REGISTRY['publishedTutorialIndexLocales']
+            published_locs = [item for item in PUBLISHED if item in REGISTRY['publishedTutorialIndexLocales']]
+        else:
+            article = next((item for item in REGISTRY['articles'] if suffix == 'articles/' + item['slug']), None)
+            draft = article is not None and article['slug'] not in REGISTRY['publishedTutorialsByLocale'][locale]
+            published_locs = [item for item in PUBLISHED if article['slug'] in REGISTRY['publishedTutorialsByLocale'][item]] if article is not None else PUBLISHED
         if page.noindex != draft:
             errors.append(f'{route}: robots does not match publication status')
-        expected_alternates = {} if draft else {META[other]['hrefLang']: localized(other, suffix) for other in PUBLISHED}
-        if not draft: expected_alternates['x-default'] = localized(DEFAULT, suffix)
+        expected_alternates = {} if draft else {META[other]['hrefLang']: localized(other, suffix) for other in published_locs}
+        if not draft:
+            x_default_locale = DEFAULT if DEFAULT in published_locs else published_locs[0]
+            expected_alternates['x-default'] = localized(x_default_locale, suffix)
         if {lang: urlparse(href).path for lang, href in page.alternates.items()} != expected_alternates:
             errors.append(f'{route}: incomplete or incorrect hreflang set')
         if any(not href.startswith('https://') for href in page.alternates.values()):
@@ -179,12 +186,14 @@ for locale in ['en-US', 'zh-Hans']:
         if sum(len(text.strip()) for text in page.text) < 500:
             errors.append(f'{route}: Android legal document is incomplete')
 for locale in PUBLISHED:
+    if (localized(locale, 'articles') in sitemap_urls) != (locale in REGISTRY['publishedTutorialIndexLocales']):
+        errors.append(f'{locale}: sitemap tutorial index published/draft mismatch')
     for legal in ['privacy', 'terms']:
         if localized(locale, legal) not in sitemap_urls:
             errors.append(f'{locale}: legal page missing from sitemap: {legal}')
     for article in REGISTRY['articles']:
         route = localized(locale, 'articles/' + article['slug'])
-        if (route in sitemap_urls) != article['screenshotsReady']:
+        if (route in sitemap_urls) != (article['slug'] in REGISTRY['publishedTutorialsByLocale'][locale]):
             errors.append(f'{route}: sitemap published/draft mismatch')
 
 print(json.dumps({'localized_pages': sum(bool(p.lang) for p in pages.values()), 'tutorials_by_locale': counts, 'errors': errors}, indent=2))

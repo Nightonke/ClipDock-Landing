@@ -5,17 +5,19 @@ import { landingContent } from '../i18n/content';
 import { platformCopy } from '../i18n/platforms';
 import { siteUI } from '../i18n/site-ui';
 import { getLanguageLinks, localizedPath, localeMeta, type Locale } from '../i18n/locales';
+import { hasPublishedTutorials } from '../content/localized-tutorials';
 import { androidPath, androidLegalLocale } from '../config/platforms';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const app = landingContent[locale];
 const copy = platformCopy[locale];
+const showTutorialsLink = hasPublishedTutorials(locale);
 ---
 <Layout title={`${copy.downloadTitle} | ClipDock`} description={copy.downloadIntro} lang={localeMeta[locale].htmlLang} appData={app} alternates={getLanguageLinks(locale, 'download')} homeHref={localizedPath(locale)} labels={app.labels}>
  <main id="main-content" class="platform-page site-shell">
   <header><p class="eyebrow">App Store · Google Play</p><h1>{copy.downloadTitle}</h1><p>{copy.downloadIntro}</p></header>
   <div class="platform-grid">
-   <section><h2>iPhone / iPad</h2><p>iOS 15+ · iPadOS 15+</p><p>{copy.iosSummary}</p><StoreButtons locale={locale} platform="ios" /><a href={localizedPath(locale, 'articles')}>{siteUI(locale).tutorials} · iPhone / iPad</a></section>
+   <section><h2>iPhone / iPad</h2><p>iOS 15+ · iPadOS 15+</p><p>{copy.iosSummary}</p><StoreButtons locale={locale} platform="ios" />{showTutorialsLink && <a href={localizedPath(locale, 'articles')}>{siteUI(locale).tutorials} · iPhone / iPad</a>}</section>
    <section><h2>Android</h2><p>Android 8.0+</p><p>{copy.androidSummary}</p><StoreButtons locale={locale} platform="android" /><a href={androidPath(locale)} hreflang={localeMeta[locale].hrefLang}>{copy.androidDetails}</a><p>{copy.androidAllowance}</p></section>
   </div>
   <section class="privacy-summary"><h2>{copy.privacyTitle}</h2><p>{copy.privacyText}</p><nav>

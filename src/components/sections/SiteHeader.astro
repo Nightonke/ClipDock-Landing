@@ -2,6 +2,7 @@
 import { siteUI } from "@/i18n/site-ui";
 import LanguagePicker from "../LanguagePicker.astro";
 import { localizedPath, type Locale } from "@/i18n/locales";
+import { hasPublishedTutorials } from "@/content/localized-tutorials";
 import type { LanguageLink } from "@/types/content";
 
 interface Props {
@@ -25,6 +26,7 @@ const homeAnchor = (anchor: string) =>
 	homeHref === "/" ? `/${anchor}` : `${homeHref}${anchor}`;
 const locale = Astro.props.locale ?? (homeHref === "/" ? "en-US" : "zh-Hans");
 const ui = siteUI(locale);
+const showTutorialsLink = hasPublishedTutorials(locale);
 
 ---
 
@@ -39,7 +41,7 @@ const ui = siteUI(locale);
 			<a href={homeAnchor("#features")}>{nav.features}</a>
 			<a href={homeAnchor("#use-cases")}>{nav.useCases}</a>
 			<a href={homeAnchor("#faq")}>{nav.faq}</a>
-			<a href={localizedPath(locale, "articles")}>{ui.tutorials}</a>
+			{showTutorialsLink && <a href={localizedPath(locale, "articles")}>{ui.tutorials}</a>}
 		</nav>
 
 		<div class="header-actions">
@@ -60,7 +62,7 @@ const ui = siteUI(locale);
 					<a href={homeAnchor("#features")}>{nav.features}</a>
 					<a href={homeAnchor("#use-cases")}>{nav.useCases}</a>
 					<a href={homeAnchor("#faq")}>{nav.faq}</a>
-					<a href={localizedPath(locale, "articles")}>{ui.tutorials}</a>
+					{showTutorialsLink && <a href={localizedPath(locale, "articles")}>{ui.tutorials}</a>}
 					<a href={storeHref} target={storeHref.startsWith('https:') ? '_blank' : undefined} rel={storeHref.startsWith('https:') ? 'noopener noreferrer' : undefined}>{nav.getApp}</a>
 				</nav>
 			</details>

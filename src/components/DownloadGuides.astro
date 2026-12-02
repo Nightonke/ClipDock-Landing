@@ -8,6 +8,7 @@ const { locale, showAll = false } = Astro.props;
 const copy = downloadGuideCopy[locale];
 const guides = getDownloadGuides(locale);
 ---
+{guides.length > 0 && (
 <section id="download-guides" class="download-guides" aria-labelledby="download-guides-title">
  <div class="download-guides-heading">
   <div><h2 id="download-guides-title"><HeadingText text={copy.heading} locale={locale} /></h2><p>{copy.intro}</p></div>
@@ -19,6 +20,7 @@ const guides = getDownloadGuides(locale);
   </a>)}
  </div>
 </section>
+)}
 <style>
  .download-guides { padding-block: 40px 48px; scroll-margin-top: 100px; }
  .download-guides-heading { display: flex; align-items: start; justify-content: space-between; gap: 24px; margin-bottom: 24px; }

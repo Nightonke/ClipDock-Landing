@@ -2,40 +2,69 @@ import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "copy-link-auto-download-iphone": {
     "title": "Download videos by copying links on iPhone, without switching apps",
-    "description": "Set up automatic downloads from copied links in ClipDock, keep Picture in Picture active, and browse without repeatedly switching apps.",
-    "intro": "Copy-to-download is useful when selecting individual videos from different posts. Once the feature is ready, ClipDock detects the share links you copy and creates tasks. This differs from loading a whole profile in one batch.",
+    "description": "Save videos on iPhone simply by tapping Copy link inside TikTok, Instagram, X, or YouTube. Keep ClipDock’s Picture in Picture window active so downloads queue automatically.",
+    "intro": "Switching back and forth between a social feed and a downloader slows everything down when you are saving several clips in one sitting. With ClipDock’s background clipboard detection and Picture in Picture window turned on, tapping Copy link inside any supported app queues the download right away without leaving your feed.",
+    "overview": {
+      "title": "Why Picture in Picture is required and when to use Copy-to-Download",
+      "sections": [
+        {
+          "title": "Why iOS needs Picture in Picture for background clipboard detection",
+          "text": "Apple’s iOS privacy rules prevent background apps from silently reading your clipboard on their own. Keeping ClipDock’s small Picture in Picture floating window on screen—showing Copy a link to download—keeps the app active enough to spot supported URLs the moment you copy them."
+        },
+        {
+          "title": "Three toggles that must be turned on together",
+          "text": "Inside Extract → Video, turn on Fill from Clipboard, Auto-download Links, and Detect in Background before switching away. Turning on notifications is optional, but it lets you see a banner each time a copied link starts downloading without opening ClipDock."
+        },
+        {
+          "title": "Copy-to-Download vs. Batch downloading a whole creator page",
+          "text": "Use Copy-to-Download when you are cherry-picking individual clips from different creators across your feed. When you want dozens of videos from one creator’s page or a single YouTube playlist, loading that page URL in Batch is faster than copying links one by one.",
+          "link": {
+            "label": "Batch download a YouTube playlist",
+            "href": "/articles/download-youtube-playlist-iphone/"
+          }
+        },
+        {
+          "title": "When to switch back to manual pasting",
+          "text": "Auto-download uses your saved download preferences without opening Select Quality for every link. If a specific post fails to queue or you want to inspect multiple resolutions first, paste that link manually in Extract → Video.",
+          "link": {
+            "label": "Paste and pick quality manually for a TikTok link",
+            "href": "/articles/download-tiktok-video-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "A copied link does not start a download",
-        "text": "Check the feature’s state, whether the link is supported, your connection, and system prompts. If manual pasting also fails, the source link may be the problem. If manual extraction works but copying does nothing, check the automatic workflow’s operating conditions first."
+        "title": "Copying a link in another app does not trigger a download",
+        "text": "First confirm that the Picture in Picture window is still visible (or tucked at the screen edge) and displays Copy a link to download. If PiP is still running, try pasting the same URL manually inside ClipDock—if manual extraction also fails, the source post itself is restricted or unsupported."
       }
     ],
     "faq": [
       {
-        "question": "Will detection always continue after locking the screen or closing the app?",
-        "answer": "Keep Picture in Picture active while using background detection. Locking the screen, force-quitting the app, or system resource changes can interrupt it. Return to ClipDock and check its status if links stop being detected."
+        "question": "Does clipboard detection keep working if I lock my iPhone or swipe ClipDock closed?",
+        "answer": "No. Locking the screen, closing the Picture in Picture window, or force-quitting ClipDock interrupts background detection. Reopen ClipDock and confirm Detect in Background and PiP are active before copying more links."
       },
       {
-        "question": "Is this the same as profile batch downloading?",
-        "answer": "No. This receives the individual share links you copy. Batch downloading extracts multiple posts from one profile or list link."
+        "question": "Should I use Copy-to-Download or Batch for saving a creator’s videos?",
+        "answer": "Use Copy-to-Download when picking isolated posts across your feed from different accounts. Use Batch when you want to load and queue multiple uploads from one specific creator profile or playlist URL."
       }
     ],
     "steps": [
       {
-        "title": "Enable automatic downloads and background detection",
-        "text": "Open Extract → Video in ClipDock. Enable Fill from Clipboard, Auto-download Links, and Detect in Background. Allow notifications if you want download updates."
+        "title": "Turn on clipboard and background toggles in ClipDock",
+        "text": "Go to Extract → Video in ClipDock and enable Fill from Clipboard, Auto-download Links, and Detect in Background. Grant notification permission if you want banner alerts whenever a copied link enters the queue."
       },
       {
-        "title": "Switch to a video app and keep the floating window open",
-        "text": "Switch to a video app and keep ClipDock’s Picture in Picture window active. When it says Copy a link to download, you can start copying links. Slide it to the screen edge if it gets in the way, without closing it."
+        "title": "Keep the Picture in Picture window active as you switch apps",
+        "text": "Leave ClipDock for TikTok, Instagram, X, or another supported app and make sure the floating Picture in Picture box reads Copy a link to download. If it covers part of the video, swipe it to the left or right screen edge—do not tap its close button."
       },
       {
-        "title": "Copy the video’s link",
-        "text": "Open the video’s share panel and tap Copy link. You do not need to return to ClipDock to paste. If the floating window gets in the way, slide it to the screen edge while keeping picture-in-picture active."
+        "title": "Tap Copy link on any post you want to save",
+        "text": "Open the video’s Share sheet and choose Copy link. ClipDock detects the URL automatically and starts the task in the background while you stay in your feed."
       },
       {
-        "title": "Keep browsing and check your downloads",
-        "text": "Copy a link and check that ClipDock receives it before copying more. Keep Picture in Picture active while browsing. When you finish, open Manager to check completed and failed tasks, and save files to Photos if needed."
+        "title": "Verify queued, finished, and failed tasks in Manager",
+        "text": "Give each copied link a moment to register before copying the next one. When your browsing session is done, return to ClipDock’s Manager tab to review Active, Done, and Failed tasks and export any finished videos to Photos."
       }
     ],
     "exampleNote": "The recording shows copied links being detected and download tasks being created in the background. Notifications do not confirm that every file finished downloading or was saved to Photos."

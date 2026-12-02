@@ -46,7 +46,8 @@ export function assembleTutorials(locale: string): Tutorial[] {
 }
 const articles = new Map<string, Tutorial[]>(publishedLocales.map(locale => [locale, assembleTutorials(locale)]));
 export const getTutorials = (locale: Locale) => articles.get(locale) ?? [];
-export const getPublishedTutorials = (locale: Locale) => getTutorials(locale).filter(isPublishedTutorial);
+export const getPublishedTutorials = (locale: Locale) => getTutorials(locale).filter(article => isPublishedTutorial(article, locale));
+export const hasPublishedTutorials = (locale: Locale) => getPublishedTutorials(locale).length > 0;
 export const getCategories = (locale: Locale) => getCatalog(locale).categories;
 export const getPlatformNote = (locale: Locale, category: string) => getCatalog(locale).platformNotes[category];
 export const getScreenshot = (locale: string, id: string) => {

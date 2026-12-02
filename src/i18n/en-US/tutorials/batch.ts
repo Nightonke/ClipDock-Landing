@@ -1,7 +1,7 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "batch-download-bilibili-collection-iphone": {
-    "title": "How to batch download Bilibili collection videos on iPhone and iPad in 2026",
+    "title": "How to batch download Bilibili collection videos on iPhone and iPad",
     "description": "Copy a Bilibili collection share link into ClipDock, load videos, choose quality and add a batch to the queue. Includes a b23.tv link example.",
     "intro": "A Bilibili collection download starts with the collection’s share link. It can help back up your own series or authorized videos without copying each episode’s link separately.",
     "tips": [
@@ -75,7 +75,7 @@ export const copy: Record<string, TutorialCopy> = {
     }
   },
   "batch-download-tiktok-hashtag-iphone": {
-    "title": "How to batch download TikTok hashtag videos on iPhone and iPad in 2026",
+    "title": "How to batch download TikTok hashtag videos on iPhone and iPad",
     "description": "Use a TikTok hashtag URL in ClipDock, load videos, choose quality and add a batch to the queue. Includes a beauty hashtag link format example.",
     "intro": "A TikTok hashtag download starts with a topic page. It can help save your own or authorized videos under the same tag without copying each video link separately. This guide uses the beauty hashtag as an example.",
     "tips": [
@@ -116,7 +116,7 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "batch-download-instagram-hashtag-iphone": {
-    "title": "How to batch download Instagram hashtag photos on iPhone and iPad in 2026",
+    "title": "How to batch download Instagram hashtag photos on iPhone and iPad",
     "description": "Use an Instagram hashtag URL in ClipDock, load images, filter resources and add a batch to the queue. Includes a model hashtag link format example.",
     "intro": "An Instagram hashtag download starts with a topic page. It can help save your own or authorized photos under the same tag without copying each post link separately. This guide uses the model hashtag as an example.",
     "tips": [
@@ -157,7 +157,7 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show selection of items labeled Image and a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "batch-download-youtube-shorts-iphone": {
-    "title": "How to batch download YouTube Shorts on iPhone and iPad in 2026",
+    "title": "How to batch download YouTube Shorts on iPhone and iPad",
     "description": "Use a YouTube channel’s Shorts page in ClipDock, load short videos, choose quality and add a batch to the queue. Includes a full URL example.",
     "intro": "A Shorts batch download starts with a channel’s Shorts page. It can help save your own or authorized short videos from one creator without copying each video link separately.",
     "tips": [
@@ -198,7 +198,7 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "batch-download-youtube-hashtag-iphone": {
-    "title": "How to batch download YouTube hashtag videos on iPhone and iPad in 2026",
+    "title": "How to batch download YouTube hashtag videos on iPhone and iPad",
     "description": "Use a YouTube hashtag URL in ClipDock, load videos, select quality and add a batch to the queue. Includes a carmusic link format example.",
     "intro": "A hashtag download starts with a YouTube topic page. It can help save your own or authorized videos from the same topic without copying each video link separately.",
     "tips": [
@@ -239,7 +239,7 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "batch-download-youtube-channel-iphone": {
-    "title": "How to batch download YouTube channel videos on iPhone and iPad in 2026",
+    "title": "How to batch download YouTube channel videos on iPhone and iPad",
     "description": "Load a YouTube channel in ClipDock, select videos and quality, add tasks to the queue, and check missing items or download failures.",
     "intro": "A channel download starts with the creator’s channel page, rather than one video inside it. It can help back up your own uploads or authorized videos without copying each video link separately.",
     "tips": [
@@ -283,41 +283,70 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "download-youtube-playlist-iphone": {
-    "title": "How to batch download YouTube playlists on iPhone and iPad in 2026",
-    "description": "Load a YouTube playlist in ClipDock, select videos and quality, add tasks to the queue, and check missing items or download failures.",
-    "intro": "A playlist download starts with the list itself, rather than one video inside it. It can help back up your own series or authorized course clips without copying each video link separately.",
+    "title": "How to batch download YouTube playlists on iPhone and iPad",
+    "description": "Load a YouTube playlist in ClipDock Batch on iPhone or iPad, pick specific episodes and batch quality, and queue the videos you own or have permission to save.",
+    "intro": "Copying and pasting links one by one gets tedious fast when you are backing up your own YouTube series, saving authorized course modules, or archiving a multi-part playlist. Paste the playlist URL into ClipDock’s Batch tab to pull a selectable list of episodes, set one quality rule, and queue them together.",
+    "overview": {
+      "title": "Playlist URLs, page limits, and queue expectations before you start",
+      "sections": [
+        {
+          "title": "Copy the playlist URL—not a single watch link",
+          "text": "Share directly from the playlist page header so the link points to the playlist itself (youtube.com/playlist?list=...). If you only want one video out of a series, skip Batch and use the single-video extractor so you can inspect formats per clip.",
+          "link": {
+            "label": "Download a single YouTube video instead",
+            "href": "/articles/download-youtube-video-iphone/"
+          }
+        },
+        {
+          "title": "Free vs. VIP page loading and what Load list actually does",
+          "text": "Tapping Load list only fetches the playlist’s titles and thumbnails—it never starts downloading automatically. Free accounts can load the first 2 pages of a list, while loading additional pages requires VIP. Select loaded checks only the items already fetched onto your screen."
+        },
+        {
+          "title": "Why the loaded total can be smaller than YouTube’s playlist counter",
+          "text": "YouTube’s playlist counter still counts hidden, deleted, private, or members-only entries that cannot be fetched publicly. Compare the returned titles and count before tapping Add to queue, and avoid submitting the same playlist repeatedly when a few restricted items are missing."
+        },
+        {
+          "title": "Joining episodes or pulling subtitles afterward",
+          "text": "Once your selected episodes finish downloading into Manager, you can export them to Photos, combine sequential clips into one continuous video with Stitch Videos, or fetch SRT/VTT captions for individual lessons separately.",
+          "link": {
+            "label": "Join downloaded episodes in sequence",
+            "href": "/articles/join-videos-iphone/"
+          }
+        }
+      ]
+    },
     "tips": [
       {
-        "title": "The extracted count differs from the playlist count",
-        "text": "Check for inaccessible videos and confirm the playlist URL. A source’s displayed count is not necessarily the number currently downloadable. Avoid repeatedly submitting the whole list without checking."
+        "title": "Fewer videos appear than the playlist shows on YouTube",
+        "text": "Verify the pasted URL is a public playlist link rather than an unlisted watch-later list or a single video URL, then check your loaded page count against the free two-page cap. Private or deleted videos inside a playlist will be omitted from downloadable items."
       }
     ],
     "faq": [
       {
-        "question": "Is a playlist download identical to a channel download?",
-        "answer": "Both are batch workflows, but the source page and range of included posts differ. Inspect the actual results for the URL you use."
+        "question": "Does tapping Load list start downloading the entire playlist right away?",
+        "answer": "No. Load list only retrieves the selectable items from the playlist URL. Nothing enters your download queue until you pick your clips, confirm Batch quality, and tap Add to queue."
       },
       {
-        "question": "Will completed batch downloads automatically appear in Photos?",
-        "answer": "Enable Auto-Save Completed Downloads to Photos in Download Settings to save supported downloads automatically. Otherwise, use Save to Photos after downloading. Saving requires photo access and a supported format."
+        "question": "Will finished playlist downloads automatically show up in Apple Photos?",
+        "answer": "Only if Auto-Save Completed Downloads to Photos is enabled in Download Settings and the saved format is supported by Photos. Otherwise, preview each finished video in Manager’s Done tab and tap Save to Photos manually."
       }
     ],
     "steps": [
       {
-        "title": "Paste the playlist link in Batch",
-        "text": "Copy the YouTube playlist’s share link. Open Extract in ClipDock, switch to Batch, and tap Paste. Confirm that it is a playlist URL, rather than a single-video address."
+        "title": "Copy the playlist link and paste it into Batch",
+        "text": "Open the playlist page in YouTube, tap Share, and copy the playlist link. In ClipDock, switch to Extract → Batch and tap Paste—double-check that the URL targets the playlist rather than an individual video."
       },
       {
-        "title": "Load the list and wait for results",
-        "text": "Tap Load list and wait for Loading list to finish. This only retrieves selectable resources; it does not start downloading. You still need to select items and tap Add to queue."
+        "title": "Load the playlist’s available items",
+        "text": "Tap Load list and wait while Loading list gathers the playable entries. Free accounts load up to the first 2 pages; wait for the list screen to appear before selecting anything."
       },
       {
-        "title": "Select videos and add them to the queue",
-        "text": "Check the source and select the videos or images you want. Use the type filters and Select loaded as needed. Choose Batch quality, confirm the selected count, then tap Add to queue."
+        "title": "Select clips, set Batch quality, and queue",
+        "text": "Review the playlist title and returned clips, check specific items individually or tap Select loaded, choose your Batch quality preference (or Follow download settings), confirm the count on Add to queue, and submit."
       },
       {
-        "title": "Check queue status and download progress",
-        "text": "Open Manager to follow your downloads. Active contains queued and running tasks, Done contains completed files, and Failed contains tasks that need attention. Open a task to check its status."
+        "title": "Track Active, Done, and Failed tasks in Manager",
+        "text": "Switch to Manager to monitor queued and running transfers under Active, preview completed videos under Done before saving to Photos, and inspect any individual errors under Failed rather than re-queuing the whole playlist."
       }
     ],
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
@@ -496,8 +525,8 @@ export const copy: Record<string, TutorialCopy> = {
           "title": "For links from different creators",
           "text": "A profile batch groups one creator’s posts. If you are browsing different creators and copying individual links, use the clipboard workflow instead. Its background mode has its own setup requirements.",
           "link": {
-            "label": "Download copied TikTok links while browsing",
-            "href": "/articles/copy-tiktok-links-background/"
+            "label": "Auto-download copied links while browsing",
+            "href": "/articles/copy-link-auto-download-iphone/"
           }
         }
       ]

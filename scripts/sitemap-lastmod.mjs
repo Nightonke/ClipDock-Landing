@@ -78,6 +78,10 @@ export function collectPageSnapshots(reader) {
  const result = new Map();
  if (!reader.has('src/content/tutorial-structure.ts')) return result;
  const { tutorialStructure: structure, screenshotAssets } = reader.load('src/content/tutorial-structure.ts');
+ const publication = reader.has('src/content/publication.ts') ? reader.load('src/content/publication.ts') : undefined;
+ const articleBySlug = new Map(structure.map(article => [article.slug, article]));
+ const isPublished = (article, locale) => Boolean(article && (publication ? publication.isPublishedTutorial(article, locale) : article.screenshotsReady === true));
+ const hasTutorials = locale => structure.some(article => isPublished(article, locale));
  const registry = reader.load('src/i18n/locales.ts');
  const languages = (registry.publishedLocales ?? locales).map(locale => [locale, registry.localeMeta?.[locale]]);
  const template = filename => reader.has(filename) ? publicTemplate(reader.read(filename)) : '';
@@ -118,12 +122,12 @@ export function collectPageSnapshots(reader) {
    if (!files.some(file => template(file).includes('<DownloadGuides '))) return undefined;
    const { downloadGuideSlugs } = reader.load('src/content/download-guides.ts');
    const copy = reader.load('src/i18n/download-guides.ts').downloadGuideCopy[locale];
-   return { copy, templates: templates(guideFiles), guides: downloadGuideSlugs.map(slug => ({ slug, ...pick(tutorialCopy[slug], ['title']) })) };
+   return { copy, templates: templates(guideFiles), guides: downloadGuideSlugs.filter(slug => isPublished(articleBySlug.get(slug), locale)).map(slug => ({ slug, ...pick(tutorialCopy[slug], ['title']) })) };
   };
   const tasksFor = files => {
    if (!files.some(file => template(file).includes('<TaskGuides '))) return undefined;
    const copy = reader.load('src/i18n/task-guides.ts').taskGuideCopy[locale];
-   return copy ? { copy, template: template('src/components/TaskGuides.astro'), published: structure.filter(article => article.screenshotsReady).map(article => article.slug) } : undefined;
+   return copy ? { copy, template: template('src/components/TaskGuides.astro'), published: structure.filter(article => isPublished(article, locale)).map(article => article.slug) } : undefined;
   };
   const add = (page, content) => result.set(route(locale, page), digest(stable(content)));
   const home = reader.load(`${directory}/home.ts`);
@@ -132,12 +136,14 @@ export function collectPageSnapshots(reader) {
   const homeMedia = [...media([homeCopy, templates(homeTemplates)]), ...home.featureSections.filter(feature => feature.video).flatMap(feature =>
    ['mp4', 'jpg'].map(extension => { const src = `/assets/demos/${feature.video}.${extension}`; return [src, reader.asset(src)]; }))];
   add('', { shared, storeDownloads, templates: templates(homeTemplates), home: homeCopy, captions, guides: guidesFor(homeTemplates), tasks: tasksFor(homeTemplates),
+   hasTutorials: hasTutorials(locale),
    platforms: platforms?.appPlatforms, platformCopy: platformCopy ? pick(platformCopy[locale], ['androidDetails', 'androidSummary', 'androidAllowance', 'iosSummary', 'iosScope', 'privacyTitle', 'privacyText', 'androidLanguage']) : undefined,
    downloadQr: reader.has('public/download-qr.svg') ? reader.asset('/download-qr.svg') : undefined,
    app: pick(landing, ['seoTitle', 'metaDescription', 'description', 'version', 'rating']),
    ui: usedUI(ui, homeTemplates), media: homeMedia });
   if (platformCopy?.[locale] && reader.has('src/layouts/DownloadPage.astro')) add('download', {
    shared, storeDownloads, copy: platformCopy[locale], platforms: platforms?.appPlatforms,
+   hasTutorials: hasTutorials(locale),
    templates: templates(['src/layouts/Layout.astro', 'src/layouts/DownloadPage.astro', 'src/components/StoreButtons.astro']),
   });
   if (androidProduct?.[locale] && reader.has('src/layouts/AndroidLanding.astro')) add('android', {
@@ -145,11 +151,15 @@ export function collectPageSnapshots(reader) {
    storeDownloads, copy: androidProduct[locale], platformCopy: pick(platformCopy[locale], ['deletion', 'androidLanguage']), platforms: platforms.appPlatforms.android,
    templates: templates(['src/layouts/Layout.astro', 'src/layouts/AndroidLanding.astro', 'src/components/StoreButtons.astro']),
   });
-  add('articles', { shared, templates: templates(indexTemplates), ui: usedUI(ui, indexTemplates), categories,
-   guides: guidesFor(indexTemplates), tasks: tasksFor(indexTemplates), articles: structure.map(article => ({ ...pick(article, ['slug', 'category', 'screenshotsReady']), ...pick(tutorialCopy[article.slug], ['title', 'description']) })) });
+  if (hasTutorials(locale)) {
+   add('articles', { shared, templates: templates(indexTemplates), ui: usedUI(ui, indexTemplates), categories,
+    guides: guidesFor(indexTemplates), tasks: tasksFor(indexTemplates),
+    alternates: languages.map(([loc]) => loc).filter(hasTutorials),
+    articles: structure.filter(article => isPublished(article, locale)).map(article => ({ ...pick(article, ['slug', 'category', 'screenshotsReady']), ...pick(tutorialCopy[article.slug], ['title', 'description']) })) });
+  }
   for (const article of structure) {
    const raw = tutorialCopy[article.slug];
-   if (!raw || !article.screenshotsReady) continue;
+   if (!raw || !isPublished(article, locale)) continue;
    const copy = pick(raw, ['title', 'description', 'intro', 'steps', 'tips', 'faq', 'overview', 'screenshotNotice']);
    const markup = template('src/layouts/TutorialArticle.astro');
    if (markup.includes('article.exampleNote')) copy.exampleNote = raw.exampleNote;
@@ -159,7 +169,9 @@ export function collectPageSnapshots(reader) {
    }));
    add(`articles/${article.slug}`, { shared, templates: templates(articleTemplates), copy, images, media: media(images),
     category: categories.find(category => category.id === article.category)?.name, platformNote: platformNotes[article.category],
-    ui: usedUI(ui, articleTemplates), related: article.related.map(slug => ({ slug, ...pick(tutorialCopy[slug], ['title', 'description']) })) });
+    ui: usedUI(ui, articleTemplates),
+    alternates: languages.map(([loc]) => loc).filter(loc => isPublished(article, loc)),
+    related: article.related.filter(slug => isPublished(articleBySlug.get(slug), locale)).map(slug => ({ slug, ...pick(tutorialCopy[slug], ['title', 'description']) })) });
   }
   if (reader.has(`${directory}/legal.ts`)) {
    const { legal } = reader.load(`${directory}/legal.ts`);

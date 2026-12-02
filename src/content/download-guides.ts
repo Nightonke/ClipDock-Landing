@@ -19,5 +19,5 @@ export function getDownloadGuides(locale: Locale) {
   const article = tutorials.find(article => article.slug === slug);
   if (!article) throw new Error(`Missing download guide: ${locale}/${slug}`);
   return article;
- }).filter(isPublishedTutorial);
+ }).filter(article => isPublishedTutorial(article, locale));
 }

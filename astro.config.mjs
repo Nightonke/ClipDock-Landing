@@ -2,12 +2,21 @@ import sitemap from "@astrojs/sitemap";
 import tailwind from "@astrojs/tailwind";
 import { defineConfig } from "astro/config";
 import { tutorialStructure } from "./src/content/tutorial-structure";
-import { isPublishedTutorial } from "./src/content/publication";
+import { isPublishedTutorial, isPublishedTutorialIndex } from "./src/content/publication";
 import { localizedPath, publishedLocales } from "./src/i18n/locales";
 import { fileURLToPath } from "node:url";
 import { sitemapLastmod } from "./scripts/sitemap-lastmod.mjs";
 
-const draftPaths = new Set(publishedLocales.flatMap(locale => tutorialStructure.filter(article => !isPublishedTutorial(article)).map(article => localizedPath(locale, `articles/${article.slug}`))));
+const draftPaths = new Set([
+  ...publishedLocales.flatMap(locale =>
+    tutorialStructure
+      .filter(article => !isPublishedTutorial(article, locale))
+      .map(article => localizedPath(locale, `articles/${article.slug}`)),
+  ),
+  ...publishedLocales
+    .filter(locale => !isPublishedTutorialIndex(locale))
+    .map(locale => localizedPath(locale, "articles")),
+]);
 const lastmod = sitemapLastmod(fileURLToPath(new URL('.', import.meta.url)));
 
 export default defineConfig({

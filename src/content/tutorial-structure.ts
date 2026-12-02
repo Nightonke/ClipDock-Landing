@@ -39,7 +39,7 @@ export const tutorialStructure = [
     "category": "platform",
     "screenshotsReady": true,
     "related": [
-      "copy-tiktok-links-background",
+      "copy-link-auto-download-iphone",
       "batch-download-tiktok-profile-iphone",
       "video-to-live-photo-iphone"
     ],
@@ -136,8 +136,9 @@ export const tutorialStructure = [
     "category": "platform",
     "screenshotsReady": true,
     "related": [
-      "download-douyin-video-iphone",
-      "download-facebook-video-iphone",
+      "copy-link-auto-download-iphone",
+      "download-bilibili-video-iphone",
+      "download-tiktok-video-iphone",
       "extract-audio-iphone"
     ],
     "steps": [
@@ -305,7 +306,7 @@ export const tutorialStructure = [
     "category": "clipboard",
     "screenshotsReady": true,
     "related": [
-      "copy-tiktok-links-background",
+      "download-tiktok-video-iphone",
       "download-youtube-playlist-iphone",
       "download-x-twitter-video-iphone"
     ],
@@ -367,9 +368,9 @@ export const tutorialStructure = [
     "category": "batch",
     "screenshotsReady": true,
     "related": [
-      "batch-download-youtube-channel-iphone",
-      "batch-download-youtube-hashtag-iphone",
-      "download-youtube-playlist-iphone"
+      "download-youtube-playlist-iphone",
+      "download-youtube-video-iphone",
+      "copy-link-auto-download-iphone"
     ],
     "steps": [
       {
@@ -706,9 +707,9 @@ export const tutorialStructure = [
     "category": "batch",
     "screenshotsReady": true,
     "related": [
-      "batch-download-bilibili-profile-iphone",
       "download-bilibili-video-iphone",
-      "download-youtube-playlist-iphone"
+      "download-youtube-playlist-iphone",
+      "copy-link-auto-download-iphone"
     ],
     "steps": [
       {
@@ -779,7 +780,7 @@ export const tutorialStructure = [
     "related": [
       "trim-video-iphone",
       "video-to-live-photo-iphone",
-      "capture-video-frames-iphone"
+      "transcode-video-iphone"
     ],
     "steps": [
       {
@@ -814,7 +815,7 @@ export const tutorialStructure = [
     "related": [
       "video-to-gif-iphone",
       "trim-video-iphone",
-      "capture-video-frames-iphone"
+      "extract-audio-iphone"
     ],
     "steps": [
       {
@@ -1024,7 +1025,7 @@ export const tutorialStructure = [
     "related": [
       "transcode-video-iphone",
       "rotate-video-iphone",
-      "segment-grid-video-iphone"
+      "mirror-video-iphone"
     ],
     "steps": [
       {
@@ -1124,7 +1125,7 @@ export const tutorialStructure = [
     "screenshotsReady": true,
     "related": [
       "trim-video-iphone",
-      "change-video-speed-iphone",
+      "mirror-video-iphone",
       "rotate-video-iphone"
     ],
     "steps": [

@@ -15,7 +15,7 @@ const categories = getCategories(locale).filter(category => tutorials.some(artic
 const articleHref = (slug: string) => localizedPath(locale, `articles/${slug}`);
 const toolCount = tutorials.filter(article => article.category === "tools").length;
 ---
-<TutorialLayout locale={locale} title={ui.indexTitle} description={ui.indexDescription}>
+<TutorialLayout locale={locale} title={ui.indexTitle} description={ui.indexDescription} noindex={tutorials.length === 0}>
 	<main id="main-content" class="tutorial-index site-shell">
 		<header class="tutorial-index-hero">
 			<p class="eyebrow">{landingContent[locale].shortName} · {ui.tutorials}</p>
