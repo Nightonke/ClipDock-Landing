@@ -3,13 +3,14 @@ import assert from 'node:assert/strict';
 import { canWarmNext, observeDemo } from '../src/lib/demoPlayback.mjs';
 import { attachVideoRecovery } from '../src/lib/videoRecovery.mjs';
 
-function fixture() {
+function fixture(initial = {}) {
   const tasks = new Map(); let id = 0;
   const timers = { setTimeout(fn) { tasks.set(++id, fn); return id; }, clearTimeout(id) { tasks.delete(id); } };
   const video = new EventTarget();
   Object.assign(video, { currentTime: 12, duration: 34.5, paused: false, error: null, loads: 0,
     getAttribute: () => '/demo.mp4', play() { this.paused = false; return Promise.resolve(); }, pause() { this.paused = true; },
     load() { this.loads++; this.currentTime = 0; this.error = null; },
+    ...initial,
   });
   let state;
   const recovery = attachVideoRecovery(video, value => state = value, timers);
@@ -117,4 +118,35 @@ test('offscreen failures defer retries and scrolling does not exhaust the retry 
   f.tick();
   assert.equal(f.video.loads, 1);
   assert.equal(f.video.paused, false);
+});
+
+test('a demo can switch to the local file once when the CDN fails before metadata', () => {
+  const f = fixture();
+  const local = '/demos/share-link.mp4';
+  Object.assign(f.video, {
+    src: 'https://assets.clipdock.video/releases/test/assets' + local,
+    getAttribute(name) { return name === 'data-local-src' ? local : this.src; },
+  });
+  f.emit('timeupdate');
+  f.video.error = { code: 4 };
+  f.emit('error');
+  f.tick();
+  assert.equal(f.video.src, local);
+  f.emit('loadedmetadata');
+  assert.equal(f.video.currentTime, 12);
+  f.video.error = { code: 4 };
+  f.emit('error');
+  assert.equal(f.state(), 'failed');
+  assert.equal(f.tasks.size, 0);
+});
+
+test('a failed parser request is recovered even when the error predates initialization', () => {
+  const f = fixture({
+    error: { code: 4 }, paused: true, src: 'https://assets.clipdock.video/releases/test/assets/demos/share-link.mp4',
+    getAttribute(name) { return name === 'data-local-src' ? '/demos/share-link.mp4' : this.src; },
+  });
+  f.tick();
+  assert.equal(f.video.src, '/demos/share-link.mp4');
+  assert.equal(f.video.paused, false);
+  assert.equal(f.video.loads, 1);
 });

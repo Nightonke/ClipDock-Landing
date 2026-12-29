@@ -2,6 +2,7 @@
 import { commonCopy } from "@/i18n/common";
 import SiteFooter from "@/sections/SiteFooter.astro";
 import SiteHeader from "@/sections/SiteHeader.astro";
+import { demoOrigin } from "@config/media";
 import { siteConfig } from "@config/site";
 import { landingContent } from "@/i18n/content";
 import { siteUI } from "@/i18n/site-ui";
@@ -71,6 +72,7 @@ const jsonLd = structuredData
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		{demoOrigin && Astro.url.pathname === homeHref && <link rel="preconnect" href={demoOrigin} crossorigin="anonymous" />}
 		<meta name="generator" content={Astro.generator} />
 		<meta
 			name="robots"

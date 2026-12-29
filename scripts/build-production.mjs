@@ -38,38 +38,51 @@ await Promise.all(Array.from({ length: 8 }, async () => {
   }
 }));
 execFileSync('npm', ['run', 'media:prepare'], { stdio: 'inherit' });
+execFileSync('node', ['scripts/prepare-media.mjs', '--demos'], { stdio: 'inherit' });
 const staged = JSON.parse(await readFile(new URL('../.deploy/media-manifest.json', import.meta.url), 'utf8'));
-if (!config.mediaBaseUrl.endsWith(`/releases/${staged.release}`)) {
-  throw new Error(`Media changed to release ${staged.release}. Publish and verify the new media release, then update deployment.json before publishing pages.`);
-}
-let mediaBase = config.mediaBaseUrl;
-const origins = [config.mediaBaseUrl];
-if (config.tencentOrigin) origins.push(`${config.tencentOrigin}/releases/${staged.release}`);
-for (const base of origins) {
-  const url = `${base}/manifest.json`;
-  const data = base === config.mediaBaseUrl ? await downloadPublishedMedia(url) : await loadMirrorManifest(url);
-  if (!data) {
-    // Regional redirects happen at the CDN, so even the primary URL can reach the broken mirror.
-    // Publish only same-origin URLs and verify the entire deployed copy below.
-    mediaBase = '';
-    break;
-  }
-  const published = JSON.parse(data);
-  if (published.release !== staged.release || published.files.length !== staged.files.length) throw new Error(`Media manifest mismatch at ${base}`);
+const demos = JSON.parse(await readFile(new URL('../.deploy/demo-manifest.json', import.meta.url), 'utf8'));
+
+function checkManifest(base, expected, published) {
+  if (published.release !== expected.release || published.files.length !== expected.files.length) throw new Error(`Media manifest mismatch at ${base}`);
   const byPath = new Map(published.files.map(file => [file.path, file]));
-  for (const file of staged.files) {
-    if (byPath.get(file.path)?.sha256 !== file.sha256) throw new Error(`Published asset differs: ${base}/assets/${file.path}`);
+  for (const file of expected.files) {
+    const actual = byPath.get(file.path);
+    if (actual?.sha256 !== file.sha256 || actual.bytes !== file.bytes) throw new Error(`Published asset differs: ${base}/assets/${file.path}`);
   }
   console.log(`Confirmed ${published.files.length} published assets at ${base}`);
 }
-execFileSync('npm', ['run', 'build'], { stdio: 'inherit', env: { ...process.env, PUBLIC_MEDIA_BASE_URL: mediaBase } });
-if (!mediaBase) {
-  for (const file of staged.files) {
-    if (sha256(await readFile(path.join('dist/assets', file.path))) !== file.sha256) {
+
+// Both releases share the same regional redirect. A broken regional certificate
+// must switch both to the byte-verified site copies, including the demo buttons.
+const releases = [
+  { base: config.mediaBaseUrl, expected: staged, published: publishedMedia, local: 'dist/assets' },
+  { base: config.demoBaseUrl, expected: demos, published: JSON.parse(await downloadPublishedMedia(`${config.demoBaseUrl}/manifest.json`)), local: 'dist' },
+];
+let useCDN = true;
+for (const { base, expected, published } of releases) {
+  if (!base.endsWith(`/releases/${expected.release}`)) {
+    throw new Error(`Media changed to release ${expected.release}. Publish and verify the new release, then update deployment.json.`);
+  }
+  checkManifest(base, expected, published);
+  if (config.tencentOrigin && useCDN) {
+    const mirror = `${config.tencentOrigin}/releases/${expected.release}`;
+    const data = await loadMirrorManifest(`${mirror}/manifest.json`);
+    if (data) checkManifest(mirror, expected, JSON.parse(data));
+    else useCDN = false;
+  }
+}
+execFileSync('npm', ['run', 'build'], { stdio: 'inherit', env: {
+  ...process.env,
+  PUBLIC_MEDIA_BASE_URL: useCDN ? config.mediaBaseUrl : '',
+  PUBLIC_DEMO_BASE_URL: useCDN ? config.demoBaseUrl : '',
+} });
+for (const { local, expected } of releases) {
+  for (const file of expected.files) {
+    if (sha256(await readFile(path.join(local, file.path))) !== file.sha256) {
       throw new Error('Same-origin asset mismatch: ' + file.path);
     }
   }
-  console.log(`Verified ${staged.files.length} same-origin assets in dist/assets`);
+  console.log(`Verified ${expected.files.length} same-origin assets in ${local}`);
 }
 execFileSync('python3', ['scripts/verify-site.py'], { stdio: 'inherit' });
 

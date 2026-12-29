@@ -10,6 +10,7 @@ from urllib.robotparser import RobotFileParser
 import argparse
 
 ROOT = Path(__file__).resolve().parents[1]
+demo_prefix = urlparse(json.loads((ROOT / 'deployment.json').read_text())['demoBaseUrl']).path + '/assets/'
 arguments = argparse.ArgumentParser(description=__doc__)
 arguments.add_argument('--dist', type=Path, default=ROOT / 'dist')
 DIST = arguments.parse_args().dist.resolve()
@@ -38,7 +39,9 @@ class Page(HTMLParser):
             if offset < 0:
                 errors.append(f'{self.path}: invalid media URL {value}')
                 return
-            target = DIST / unquote(url.path[offset:]).lstrip('/')
+            # The compact release uses the same object names as the larger tutorial recordings.
+            relative = url.path.removeprefix(demo_prefix) if url.path.startswith(demo_prefix) else url.path[offset+1:]
+            target = DIST / unquote(relative)
         elif url.hostname == 'clipdock.video':
             target = DIST / unquote(url.path).lstrip('/')
         else:
@@ -53,6 +56,8 @@ class Page(HTMLParser):
         attrs = dict(attrs)
         if tag == "video" and attrs.get("crossorigin") != "anonymous":
             errors.append(f"{self.path}: video must use anonymous CORS for CDN range redirects")
+        if tag == 'link' and attrs.get('rel') == 'preconnect':
+            return
         if tag == 'link' and attrs.get('rel') == 'canonical':
             self.canonical = attrs.get('href')
             self.canonicals.append(self.canonical)
@@ -67,7 +72,7 @@ class Page(HTMLParser):
             self.redirect = True
         if tag == 'meta' and attrs.get('name', '').lower() in ('robots', 'googlebot'):
             self.robots += ',' + attrs.get('content', '').lower()
-        for attr in ('src', 'poster', 'href', 'data-src', 'data-poster'):
+        for attr in ('src', 'poster', 'href', 'data-src', 'data-poster', 'data-local-src'):
             if attr in attrs:
                 self.check_url(attrs[attr])
         for entry in attrs.get('srcset', '').split(','):

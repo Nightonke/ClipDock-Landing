@@ -1,6 +1,10 @@
 /** Empty in local development; production builds use an immutable media release. */
 const mediaBase = (import.meta.env.PUBLIC_MEDIA_BASE_URL ?? "").replace(/\/$/, "");
+const demoBase = (import.meta.env.PUBLIC_DEMO_BASE_URL ?? "").replace(/\/$/, "");
+
+export const demoOrigin = demoBase && new URL(demoBase).origin;
 
 export function mediaUrl(src: string): string {
+  if (demoBase && src.startsWith("/demos/")) return `${demoBase}/assets${src}`;
   return mediaBase && src.startsWith("/assets/") ? `${mediaBase}${src}` : src;
 }

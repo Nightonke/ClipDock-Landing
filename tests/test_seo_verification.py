@@ -49,6 +49,15 @@ class SeoVerification(unittest.TestCase):
     def test_valid_site_allows_unlinked_noindex_draft(self):
         self.assertEqual(self.result()['errors'], [])
 
+    def test_home_demo_requires_its_compact_fallback_even_if_tutorial_original_exists(self):
+        base = json.loads((CHECK.parents[1] / 'deployment.json').read_text())['demoBaseUrl']
+        self.put('assets/demos/example.mp4', 'tutorial')
+        self.put('index.html', self.page('/', '<a href="/fr/">Français</a>'
+                 f'<video crossorigin="anonymous" data-src="{base}/assets/demos/example.mp4"></video>'))
+        self.assert_error('missing ' + base)
+        self.put('demos/example.mp4', 'compact')
+        self.assertEqual(self.result()['errors'], [])
+
     def test_same_count_does_not_hide_wrong_sitemap_membership(self):
         self.sitemap(['/', '/'])
         self.assert_error('Duplicate sitemap URL')

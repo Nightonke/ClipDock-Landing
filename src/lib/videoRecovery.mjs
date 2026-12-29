@@ -17,10 +17,18 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
       if (!video.error) failed(); // Autoplay denial needs a user gesture, not more requests.
     });
   };
+  // Only homepage demos declare a byte-identical local copy. A failed TLS
+  // handshake can look like an unsupported source before any bytes arrive.
+  const localCopy = () => {
+    const local = video.getAttribute('data-local-src');
+    return local && local !== video.getAttribute('src') ? local : null;
+  };
   const reload = () => {
     clear();
     restoring = true;
     show('retrying');
+    const local = localCopy();
+    if (local) video.src = local;
     video.load();
     // Also bound a request that never produces metadata, an error, or a waiting event.
     timer = timers.setTimeout(retry, 15000);
@@ -37,11 +45,14 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
       reload();
     }, (attempts + 1) * 1000);
   }
-  video.addEventListener('error', () => {
-    // Network/read and decode errors may recover after reloading. Unsupported media won't.
-    if (video.error && ![2, 3].includes(video.error.code)) { failed(); return; }
+  const onError = () => {
+    const code = video.error?.code;
+    if (code && ![2, 3].includes(code) && !(code === 4 && localCopy())) { failed(); return; }
     retry();
-  });
+  };
+  video.addEventListener('error', onError);
+  // The parser can start and fail the hero request before the module runs.
+  if (video.error) onError();
   video.addEventListener('loadedmetadata', () => {
     if (!restoring) return;
     if (position > 0 && Number.isFinite(video.duration)) {

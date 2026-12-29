@@ -7,7 +7,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const config = JSON.parse(await readFile(new URL('../infrastructure/media-cdn/r2.json', import.meta.url)));
-const staging = path.join(root, 'infrastructure/media-cdn/public');
+const demos = process.argv.includes('--demos');
+const staging = path.join(root, demos ? '.deploy/demos' : 'infrastructure/media-cdn/public');
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const files = [];
 async function visit(directory) {
@@ -74,5 +75,5 @@ await Promise.all(Array.from({ length: 4 }, async () => {
   }
 }));
 await mkdir(path.join(root, '.deploy'), { recursive: true });
-await writeFile(path.join(root, '.deploy/r2-verified.json'), JSON.stringify({ bucket: config.bucket, verifiedAt: new Date().toISOString(), files: verified }, null, 2) + '\n');
+await writeFile(path.join(root, demos ? '.deploy/r2-demos-verified.json' : '.deploy/r2-verified.json'), JSON.stringify({ bucket: config.bucket, verifiedAt: new Date().toISOString(), files: verified }, null, 2) + '\n');
 console.log(`Verified all ${verified.length} R2 objects. Publish pages only after the Tencent mirror passes the same checks.`);

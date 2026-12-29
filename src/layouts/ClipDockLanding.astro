@@ -152,7 +152,7 @@ const structuredData = [
 						<div class:list={["cd-screenshot-stage", `is-${feature.tone}`, { "cd-feature-video-stage": Boolean(feature.video), "cd-feature-image-stage": Boolean(feature.carousel) }]} data-reveal>
 							{feature.video ? (
 								<>
-								<video crossorigin="anonymous" class="cd-feature-video" data-src={`/demos/${feature.video}.mp4`} data-poster={mediaUrl(`/assets/demos/${feature.video}.jpg`)} muted loop playsinline preload="none" disablepictureinpicture aria-label={`${feature.kicker}${ui.demoSuffix}`}></video>
+								<video crossorigin="anonymous" class="cd-feature-video" data-src={mediaUrl(`/demos/${feature.video}.mp4`)} data-local-src={`/demos/${feature.video}.mp4`} data-poster={mediaUrl(`/assets/demos/${feature.video}.jpg`)} muted loop playsinline preload="none" disablepictureinpicture aria-label={`${feature.kicker}${ui.demoSuffix}`}></video>
 								<noscript><img class="cd-feature-video" loading="lazy" src={mediaUrl(`/assets/demos/${feature.video}.jpg`)} alt={feature.kicker} /></noscript>
 								<progress class="cd-feature-progress" value="0" max="100" aria-label={ui.progress}></progress>
 								<VideoRecovery locale={content.locale} />
