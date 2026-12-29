@@ -17,18 +17,18 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
       if (!video.error) failed(); // Autoplay denial needs a user gesture, not more requests.
     });
   };
-  // Only homepage demos declare a byte-identical local copy. A failed TLS
+  // Only homepage demos declare a byte-identical fallback. A failed TLS
   // handshake can look like an unsupported source before any bytes arrive.
-  const localCopy = () => {
-    const local = video.getAttribute('data-local-src');
-    return local && local !== video.getAttribute('src') ? local : null;
+  const fallbackSource = () => {
+    const backup = video.getAttribute('data-fallback-src');
+    return backup && backup !== video.getAttribute('src') ? backup : null;
   };
   const reload = () => {
     clear();
     restoring = true;
     show('retrying');
-    const local = localCopy();
-    if (local) video.src = local;
+    const backup = fallbackSource();
+    if (backup) video.src = backup;
     video.load();
     // Also bound a request that never produces metadata, an error, or a waiting event.
     timer = timers.setTimeout(retry, 15000);
@@ -47,7 +47,7 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
   }
   const onError = () => {
     const code = video.error?.code;
-    if (code && ![2, 3].includes(code) && !(code === 4 && localCopy())) { failed(); return; }
+    if (code && ![2, 3].includes(code) && !(code === 4 && fallbackSource())) { failed(); return; }
     retry();
   };
   video.addEventListener('error', onError);

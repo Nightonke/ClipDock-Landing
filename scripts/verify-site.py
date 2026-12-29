@@ -72,7 +72,7 @@ class Page(HTMLParser):
             self.redirect = True
         if tag == 'meta' and attrs.get('name', '').lower() in ('robots', 'googlebot'):
             self.robots += ',' + attrs.get('content', '').lower()
-        for attr in ('src', 'poster', 'href', 'data-src', 'data-poster', 'data-local-src'):
+        for attr in ('src', 'poster', 'href', 'data-src', 'data-poster', 'data-fallback-src'):
             if attr in attrs:
                 self.check_url(attrs[attr])
         for entry in attrs.get('srcset', '').split(','):

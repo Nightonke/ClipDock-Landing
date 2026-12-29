@@ -8,3 +8,13 @@ export function mediaUrl(src: string): string {
   if (demoBase && src.startsWith("/demos/")) return `${demoBase}/assets${src}`;
   return mediaBase && src.startsWith("/assets/") ? `${mediaBase}${src}` : src;
 }
+
+/** Use the existing page connection for the opening clip, avoiding a regional CDN redirect. */
+export function demoSources(id: string) {
+  const local = `/demos/${id}.mp4`;
+  const cdn = mediaUrl(local);
+  const poster = `/assets/demos/${id}.jpg`;
+  return id === "share-link"
+    ? { src: local, fallbackSrc: cdn, poster }
+    : { src: cdn, fallbackSrc: local, poster: mediaUrl(poster) };
+}

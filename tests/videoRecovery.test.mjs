@@ -125,7 +125,7 @@ test('a demo can switch to the local file once when the CDN fails before metadat
   const local = '/demos/share-link.mp4';
   Object.assign(f.video, {
     src: 'https://assets.clipdock.video/releases/test/assets' + local,
-    getAttribute(name) { return name === 'data-local-src' ? local : this.src; },
+    getAttribute(name) { return name === 'data-fallback-src' ? local : this.src; },
   });
   f.emit('timeupdate');
   f.video.error = { code: 4 };
@@ -143,10 +143,26 @@ test('a demo can switch to the local file once when the CDN fails before metadat
 test('a failed parser request is recovered even when the error predates initialization', () => {
   const f = fixture({
     error: { code: 4 }, paused: true, src: 'https://assets.clipdock.video/releases/test/assets/demos/share-link.mp4',
-    getAttribute(name) { return name === 'data-local-src' ? '/demos/share-link.mp4' : this.src; },
+    getAttribute(name) { return name === 'data-fallback-src' ? '/demos/share-link.mp4' : this.src; },
   });
   f.tick();
   assert.equal(f.video.src, '/demos/share-link.mp4');
   assert.equal(f.video.paused, false);
   assert.equal(f.video.loads, 1);
+});
+
+test('the first demo switches from the site to the CDN on network failure without looping', () => {
+  const cdn = 'https://assets.clipdock.video/releases/test/assets/demos/share-link.mp4';
+  const f = fixture({
+    src: '/demos/share-link.mp4',
+    getAttribute(name) { return name === 'data-fallback-src' ? cdn : this.src; },
+  });
+  f.error();
+  f.tick();
+  assert.equal(f.video.src, cdn);
+  assert.equal(f.video.paused, false);
+  f.video.error = { code: 4 };
+  f.emit('error');
+  assert.equal(f.state(), 'failed');
+  assert.equal(f.tasks.size, 0);
 });

@@ -1,6 +1,6 @@
 ---
 import HeadingText from "@/components/HeadingText.astro";
-import { mediaUrl } from "@config/media";
+import { demoSources } from "@config/media";
 import type { LanguageLink } from "@/types/content";
 import type { landingContent } from "@/i18n/content";
 import { localizedPath, localeMeta } from "@/i18n/locales";
@@ -35,7 +35,11 @@ const platform = platformCopy[content.locale];
 const downloadHref = localizedPath(content.locale, 'download');
 
 const copy = homeContent[content.locale as PublishedLocale];
-const { capabilities, featureSections, tools, faqs, ui } = copy;
+const { capabilities, tools, faqs, ui } = copy;
+const featureSections = copy.featureSections.map((feature) => ({
+	feature,
+	demo: feature.video ? demoSources(feature.video) : undefined,
+}));
 const tutorialLink = (source: string) => {
  const slug = guideDestination(content.locale, source);
  return hasTutorial(content.locale, slug) ? localizedPath(content.locale, `articles/${slug}`) : undefined;
@@ -123,7 +127,7 @@ const structuredData = [
 		<div class="site-shell"><TaskGuides locale={content.locale} /><DownloadGuides locale={content.locale} showAll /></div>
 
 		<div id="features" class="cd-feature-list">
-			{featureSections.map((feature) => (
+			{featureSections.map(({ feature, demo }) => (
 				<section class="cd-feature-section">
 					<div class="site-shell cd-feature-grid">
 						<div class="cd-feature-copy" data-reveal>
@@ -149,14 +153,14 @@ const structuredData = [
 								</a>
 							)}
 						</div>
-						<div class:list={["cd-screenshot-stage", `is-${feature.tone}`, { "cd-feature-video-stage": Boolean(feature.video), "cd-feature-image-stage": Boolean(feature.carousel) }]} data-reveal>
-							{feature.video ? (
+						<div class:list={["cd-screenshot-stage", `is-${feature.tone}`, { "cd-feature-video-stage": Boolean(demo), "cd-feature-image-stage": Boolean(feature.carousel) }]} data-reveal>
+							{demo ? (
 								<>
-								<video crossorigin="anonymous" class="cd-feature-video" data-src={mediaUrl(`/demos/${feature.video}.mp4`)} data-local-src={`/demos/${feature.video}.mp4`} data-poster={mediaUrl(`/assets/demos/${feature.video}.jpg`)} muted loop playsinline preload="none" disablepictureinpicture aria-label={`${feature.kicker}${ui.demoSuffix}`}></video>
-								<noscript><img class="cd-feature-video" loading="lazy" src={mediaUrl(`/assets/demos/${feature.video}.jpg`)} alt={feature.kicker} /></noscript>
+								<video crossorigin="anonymous" class="cd-feature-video" data-src={demo.src} data-fallback-src={demo.fallbackSrc} data-poster={demo.poster} muted loop playsinline preload="none" disablepictureinpicture aria-label={`${feature.kicker}${ui.demoSuffix}`}></video>
+								<noscript><img class="cd-feature-video" loading="lazy" src={demo.poster} alt={feature.kicker} /></noscript>
 								<progress class="cd-feature-progress" value="0" max="100" aria-label={ui.progress}></progress>
 								<VideoRecovery locale={content.locale} />
-								<p class="cd-feature-caption" data-fallback={feature.kicker} aria-live="off">{captionAt(`/demos/${feature.video}.mp4`, 0, feature.kicker, content.locale)}</p>
+								<p class="cd-feature-caption" data-fallback={feature.kicker} aria-live="off">{captionAt(demo.src, 0, feature.kicker, content.locale)}</p>
 								</>
 							) : feature.carousel ? (
 								<SubtitleCarousel locale={content.locale} />

@@ -1,6 +1,6 @@
 ---
 import VideoRecovery from "./VideoRecovery.astro";
-import { mediaUrl } from "@config/media";
+import { demoSources } from "@config/media";
 import { captionAt } from "@config/demoCaptions";
 
 import { siteUI } from "@/i18n/site-ui";
@@ -8,14 +8,14 @@ import type { Locale } from "@/i18n/locales";
 interface Props { locale?: Locale }
 const { locale = "zh-Hans" } = Astro.props;
 const ui = siteUI(locale);
-const demos = ["share-link", "copy-background", "web-long-press", "batch-playlist"].map((id, index) => ({ title: ui.demoTitles[index], description: ui.demoDescriptions[index], src: `/demos/${id}.mp4`, poster: `/assets/demos/${id}.jpg` }));
+const demos = ["share-link", "copy-background", "web-long-press", "batch-playlist"].map((id, index) => ({ title: ui.demoTitles[index], description: ui.demoDescriptions[index], ...demoSources(id) }));
 
 ---
 
 <section class="hero-demos" aria-label={ui.demos}>
 	<div class="demo-card">
 	<div id="hero-demo-screen" class="demo-screen">
-		<video crossorigin="anonymous" autoplay playsinline muted preload="auto" disablepictureinpicture src={mediaUrl(demos[0].src)} data-local-src={demos[0].src} poster={mediaUrl(demos[0].poster)} aria-label={demos[0].title}></video>
+		<video crossorigin="anonymous" autoplay playsinline muted preload="auto" disablepictureinpicture src={demos[0].src} data-fallback-src={demos[0].fallbackSrc} poster={demos[0].poster} aria-label={demos[0].title}></video>
 		<div class="demo-empty" hidden><strong>{ui.failed}</strong><span>{ui.demoEmptyHint}</span></div>
 	</div>
 	<div class="demo-footer">
@@ -25,7 +25,7 @@ const demos = ["share-link", "copy-background", "web-long-press", "batch-playlis
 	</div>
 	</div>
 		<div class="demo-buttons" role="group" aria-label={ui.chooseDemo}>
-			{demos.map((demo, index) => <button type="button" aria-pressed={index === 0 ? "true" : "false"} aria-controls="hero-demo-screen" data-title={demo.title} data-description={demo.description} data-src={mediaUrl(demo.src)} data-local-src={demo.src} data-poster={mediaUrl(demo.poster)}>{demo.title}</button>)}
+			{demos.map((demo, index) => <button type="button" aria-pressed={index === 0 ? "true" : "false"} aria-controls="hero-demo-screen" data-title={demo.title} data-description={demo.description} data-src={demo.src} data-fallback-src={demo.fallbackSrc} data-poster={demo.poster}>{demo.title}</button>)}
 		</div>
 </section>
 
@@ -88,7 +88,7 @@ const demos = ["share-link", "copy-background", "web-long-press", "batch-playlis
 			progress.style.visibility = src ? "visible" : "hidden";
 			empty.hidden = Boolean(src);
 			if (src) {
-				video.dataset.localSrc = button.dataset.localSrc!;
+				video.dataset.fallbackSrc = button.dataset.fallbackSrc!;
 				video.src = src;
 				video.poster = button.dataset.poster!;
 				video.setAttribute("aria-label", button.dataset.title!);
