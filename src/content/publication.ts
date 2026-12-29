@@ -4,7 +4,6 @@ const coreTutorialSlugs = [
  "extract-youtube-subtitles-iphone",
  "download-youtube-video-iphone",
  "download-tiktok-video-iphone",
- "download-instagram-reels-iphone",
  "download-x-twitter-video-iphone",
  "copy-link-auto-download-iphone",
  "download-youtube-playlist-iphone",
@@ -14,7 +13,6 @@ const coreTutorialSlugs = [
  "trim-video-iphone",
  "join-videos-iphone",
  "resize-video-iphone",
- "rotate-video-iphone",
  "mirror-video-iphone",
  "reverse-video-iphone",
  "extract-audio-iphone",
@@ -23,25 +21,24 @@ const coreTutorialSlugs = [
 export const publishedTutorialSlugsByLocale: Partial<Record<Locale, readonly string[]>> = {
  "en-US": [
   ...coreTutorialSlugs,
-  "download-facebook-video-iphone",
+  "rotate-video-iphone",
   "download-xiaohongshu-video-iphone",
   "batch-download-tiktok-profile-iphone",
-  "batch-download-instagram-profile-iphone",
  ],
  "zh-Hans": [
   ...coreTutorialSlugs,
   "download-xiaohongshu-video-iphone",
   "download-bilibili-video-iphone",
   "batch-download-tiktok-profile-iphone",
-  "batch-download-instagram-profile-iphone",
   "batch-download-bilibili-collection-iphone",
  ],
  de: [
   ...coreTutorialSlugs,
-  "download-facebook-video-iphone",
+  "rotate-video-iphone",
  ],
  ja: [
   ...coreTutorialSlugs,
+  "rotate-video-iphone",
   "batch-download-youtube-shorts-iphone",
  ],
 };
@@ -68,3 +65,29 @@ export const isPublishedTutorial = (
 
 export const isPublishedTutorialIndex = (locale: Locale): boolean =>
  publishedTutorialSlugs(locale).size > 0;
+
+// Only redirect addresses that previously had a published translation.
+const reels = { "download-instagram-reels-iphone": "download-tiktok-video-iphone" };
+const facebook = { "download-facebook-video-iphone": "download-tiktok-video-iphone" };
+const profile = { "batch-download-instagram-profile-iphone": "batch-download-tiktok-profile-iphone" };
+export const guideRedirects: Partial<Record<Locale, Record<string, string>>> = {
+ "en-US": { ...reels, ...facebook, ...profile },
+ "zh-Hans": { ...reels, ...profile, "rotate-video-iphone": "mirror-video-iphone" },
+ de: { ...reels, ...facebook },
+ ja: { ...reels },
+};
+
+export function guideDestination(locale: Locale, slug: string): string {
+ return guideRedirects[locale]?.[slug] ?? slug;
+}
+
+/** Resolve moved suggestions before filtering, so a card cannot point back to its own page. */
+export function relatedGuides(locale: Locale, article: { slug: string; related: string[] }): string[] {
+ const suggestions = article.related.map(slug => guideDestination(locale, slug));
+ if (article.slug === "download-tiktok-video-iphone") {
+  suggestions.unshift("download-x-twitter-video-iphone", "batch-download-tiktok-profile-iphone");
+ }
+ return [...new Set(suggestions)].filter(slug =>
+  slug !== article.slug && publishedTutorialSlugs(locale).has(slug)
+ ).slice(0, 3);
+}

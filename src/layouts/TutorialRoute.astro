@@ -1,0 +1,22 @@
+---
+import TutorialArticle from "./TutorialArticle.astro";
+import { getPublishedTutorials, type Tutorial } from "@/content/localized-tutorials";
+import { guideRedirects } from "@/content/publication";
+import { localizedPath, localeMeta, type Locale } from "@/i18n/locales";
+interface Props { locale: Locale; article: Tutorial }
+const { locale, article } = Astro.props;
+const target = guideRedirects[locale]?.[article.slug];
+const targetTitle = target && getPublishedTutorials(locale).find(item => item.slug === target)?.title;
+const destination = target && new URL(localizedPath(locale, 'articles/' + target), Astro.site).href;
+---
+{destination ? (
+ <html lang={localeMeta[locale].htmlLang}>
+  <head>
+   <meta charset="UTF-8" />
+   <meta http-equiv="refresh" content={'0;url=' + destination} />
+   <link rel="canonical" href={destination} />
+   <title>{targetTitle} | ClipDock</title>
+  </head>
+  <body><h1><a href={destination}>{targetTitle}</a></h1></body>
+ </html>
+) : <TutorialArticle article={article} locale={locale} />}

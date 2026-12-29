@@ -3,9 +3,9 @@ export const copy: Record<string, TutorialCopy> = {
   "copy-link-auto-download-iphone": {
     "title": "Videos auf dem iPhone allein durch Link-Kopieren automatisch herunterladen",
     "description": "Speichere Videos aus TikTok, Instagram, X oder YouTube ohne App-Wechsel: Mit „Bild im Bild“ und Hintergrunderkennung lädt ClipDock kopierte Freigabelinks automatisch herunter.",
-    "intro": "Wer beim Stöbern gleich mehrere Videos speichern möchte, verliert durch ständiges Hin-und-Her-Wechseln zwischen App und Downloader schnell die Geduld. Sobald in ClipDock die Hintergrunderkennung samt „Bild im Bild“ läuft, reicht in unterstützten Apps ein Tippen auf „Link kopieren“ – der Download wandert direkt im Hintergrund in deine Warteschlange.",
+    "intro": "Lass das Bild-in-Bild-Fenster von ClipDock geöffnet, wenn du in einer anderen App Links kopierst. Probiere es zuerst mit einem Beitrag und prüfe, ob der Auftrag in der Liste erscheint.",
     "overview": {
-      "title": "Warum „Bild im Bild“ nötig ist und wann sich Auto-Download lohnt",
+      "title": "Wozu dient das kleine Videofenster?",
       "sections": [
         {
           "title": "Warum iOS für die Zwischenablage „Bild im Bild“ verlangt",

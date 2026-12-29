@@ -121,3 +121,10 @@ html[lang="ko"] :is(.tutorial-index h1, .tutorial-hero h1, .tutorial-card h3, .t
 	line-height: 1.4;
 	letter-spacing: -.025em;
 }
+
+/* Secondary screenshots for the alternate platform or tool. */
+.guide-example-shot { margin-top: 12px; }
+.guide-example-shot summary { cursor: pointer; font-weight: 700; line-height: 1.55; padding-block: 8px; }
+.guide-example-shot .tutorial-shot { max-width: 250px; margin: 12px auto; }
+.tutorial-category { scroll-margin-top: 90px; }
+.tutorial-body a { overflow-wrap: anywhere; }

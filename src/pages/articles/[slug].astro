@@ -1,8 +1,9 @@
 ---
-import TutorialArticle from "@layouts/TutorialArticle.astro";
+import TutorialRoute from "@layouts/TutorialRoute.astro";
 import { getTutorials } from "@/content/localized-tutorials";
 export function getStaticPaths() {
  return getTutorials("en-US").map(article => ({ params: { slug: article.slug }, props: { article } }));
 }
+const locale = "en-US";
 ---
-<TutorialArticle article={Astro.props.article} locale="en-US" />
+<TutorialRoute article={Astro.props.article} locale={locale} />

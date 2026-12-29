@@ -20,7 +20,7 @@ const { publishedLocales, localeMeta, getLanguageLinks } = require('../src/i18n/
 const { headingParts } = require('../src/lib/heading-parts.ts');
 const { legalContent } = require('../src/i18n/legal.ts');
 const { getTutorials, getPublishedTutorials, hasTutorial, tutorialLanguageLinks } = require('../src/content/localized-tutorials.ts');
-const { isPublishedTutorial, isPublishedTutorialIndex } = require('../src/content/publication.ts');
+const { isPublishedTutorial, isPublishedTutorialIndex, guideRedirects, relatedGuides } = require('../src/content/publication.ts');
 
 test('withdrawing a tutorial removes download entrances and language alternates', () => {
  const slug = downloadGuideSlugs[0];
@@ -73,15 +73,15 @@ test('download entrances point to published guides with complete copy in every l
   validateCopy(downloadGuideCopy['en-US'], downloadGuideCopy[locale], `${locale}/download-guides`);
   const guides = getDownloadGuides(locale);
   assert.deepEqual(guides.map(article => article.slug), downloadGuideSlugs.filter(slug => hasTutorial(locale, slug)));
-  assert.ok(guides.every(article => isPublishedTutorial(article, locale) && article.category === 'platform'));
+  assert.ok(guides.every(article => isPublishedTutorial(article, locale) && article.category !== 'tools'));
  }
 });
 
 test('locale-aware publication manifest limits indexed tutorials and language alternates', () => {
- assert.equal(getPublishedTutorials('en-US').length, 21);
- assert.equal(getPublishedTutorials('zh-Hans').length, 22);
- assert.equal(getPublishedTutorials('de').length, 18);
- assert.equal(getPublishedTutorials('ja').length, 18);
+ assert.equal(getPublishedTutorials('en-US').length, 18);
+ assert.equal(getPublishedTutorials('zh-Hans').length, 19);
+ assert.equal(getPublishedTutorials('de').length, 16);
+ assert.equal(getPublishedTutorials('ja').length, 17);
  for (const locale of ['zh-Hant', 'ko', 'es', 'pt-BR', 'fr']) {
   assert.equal(getPublishedTutorials(locale).length, 0, locale);
   assert.equal(isPublishedTutorialIndex(locale), false, locale);
@@ -402,4 +402,25 @@ test('French preserves source evidence, App labels and locale-specific routes', 
   else if (source && typeof source === 'object') for (const [key, child] of Object.entries(source)) compare(child, translated?.[key], `${path}/${key}`);
  };
  for (const sourceLocale of ['en-US', 'zh-Hans', 'de']) compare(catalogs[sourceLocale], catalog, sourceLocale);
+});
+
+test('merged tutorials use platform names and have one published destination per old address', () => {
+ assert.equal(Object.values(guideRedirects).flatMap(Object.keys).length, 9);
+ for (const [locale, moves] of Object.entries(guideRedirects)) {
+  const published = getPublishedTutorials(locale);
+  const article = published.find(a => a.slug === 'download-tiktok-video-iphone');
+  for (const name of ['Twitter', 'Instagram', 'TikTok']) assert.ok(article.title.includes(name), locale);
+  for (const [from, to] of Object.entries(moves)) {
+   assert.equal(hasTutorial(locale, from), false);
+   assert.ok(getTutorials(locale).some(a => a.slug === from));
+   assert.ok(hasTutorial(locale, to));
+   assert.equal(moves[to], undefined);
+   if (from.includes('facebook')) assert.match(article.title, /Facebook/);
+  }
+  for (const page of published) {
+   const related = relatedGuides(locale, page);
+   assert.ok(related.every(slug => slug !== page.slug && hasTutorial(locale, slug)));
+   assert.equal(new Set(related).size, related.length);
+  }
+ }
 });

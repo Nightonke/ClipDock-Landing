@@ -1,8 +1,8 @@
 export const categories = [
   {
     "id": "platform",
-    "name": "按平台下载",
-    "description": "从分享链接开始，把需要的视频保存到设备。"
+    "name": "下载教程",
+    "description": "保存单条视频、批量选择作品，或导出 YouTube 字幕。"
   },
   {
     "id": "clipboard",
@@ -21,8 +21,8 @@ export const categories = [
   },
   {
     "id": "tools",
-    "name": "视频处理",
-    "description": "18 个视频处理功能：从裁剪、转码到声音、画布与组合效果。"
+    "name": "文件处理教程",
+    "description": "裁剪、拼接、调整方向、转换格式，或把视频做成动图。"
   }
 ];
 export const platformNotes: Record<string, string> = {

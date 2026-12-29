@@ -1,70 +1,74 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "download-tiktok-video-iphone": {
-    "title": "TikTok-Videos auf dem iPhone herunterladen und in Fotos speichern",
-    "description": "Speichere eigene oder freigegebene TikTok-Videos direkt in Apple Fotos auf iPhone oder iPad: Link kopieren, Video extrahieren, prüfen und sauber exportieren.",
-    "intro": "Oft ist bei TikTok die integrierte „Video speichern“-Taste deaktiviert oder gar nicht erst sichtbar. Wenn du ein eigenes Video sichern oder einen freigegebenen Clip offline in deiner Mediathek behalten möchtest, lädt ClipDock die Datei über den öffentlichen Freigabelink herunter – und lässt dich Bild und Ton vor dem Speichern in Apple Fotos kurz kontrollieren.",
+    "title": "Videos von Twitter (X), Instagram, TikTok und Facebook auf dem iPhone speichern",
+    "description": "So kopierst du den Link zu einem Beitrag, wählst das Video in ClipDock aus und speicherst es in der Fotos-App.",
+    "intro": "Kopiere den Link zum Beitrag und füge ihn in ClipDock unter „Extraktion“ → „Video“ ein. Öffne den fertigen Download und tippe auf „In Fotos speichern“. Lade nur eigene Videos oder solche mit Erlaubnis herunter.",
     "overview": {
-      "title": "Vor dem Kopieren: Optionen, Speicherort und Abkürzungen",
+      "title": "Den richtigen Beitrag teilen",
       "sections": [
         {
-          "title": "Warum TikToks eigene Speicher-Taste oft fehlt",
-          "text": "Creator können Downloads pro Beitrag sperren, und im Safari-Browser wird ein TikTok-Link lediglich abgespielt, aber nicht als MP4 in deine Mediathek gelegt. ClipDock liest den öffentlichen Freigabelink aus und holt eine reguläre Videodatei auf dein iPhone, statt den Clip nur als Lesezeichen in TikTok zu parken."
-        },
-        {
-          "title": "Download in „Verwaltung“ vs. Apple Fotos",
-          "text": "Nach Abschluss landet das Video zuerst lokal in ClipDocks Bereich „Verwaltung“ (Manager) unter „Abgeschlossen“. So prüfst du Bild und Ton, bevor du deine Fotos-Mediathek füllst – oder schaltest in den „Download-Einstellungen“ das automatische Speichern in Fotos dauerhaft ein."
-        },
-        {
-          "title": "Mehrere Clips beim Scrollen automatisch sichern",
-          "text": "Wenn du auf der „Für dich“-Seite mehrere erlaubte Videos nacheinander sammelst, sparst du dir das ständige Wechseln der App: Mit aktivem „Bild im Bild“-Fenster wandert jeder kopierte Link automatisch in die Warteschlange.",
-          "link": {
-            "label": "Kopierte Links direkt beim Stöbern laden",
-            "href": "/de/articles/copy-link-auto-download-iphone/"
+          "title": "Twitter (X)",
+          "text": "Öffne bei Zitaten den Originalbeitrag mit dem Video. Kopiere den Link über „Teilen“ und prüfe das Vorschaubild.",
+          "illustration": {
+            "id": "x-copy-orange",
+            "label": "Teilen-Menü in X ansehen"
           }
         },
         {
-          "title": "Aus dem gespeicherten TikTok ein Live Photo machen",
-          "text": "Sobald der Clip auf dem iPhone liegt, kannst du bis zu 3 Sekunden daraus direkt in ClipDock in ein Live Photo mit eigenem Titelbild und Ton verwandeln.",
-          "link": {
-            "label": "Video in ein iPhone Live Photo umwandeln",
-            "href": "/de/articles/video-to-live-photo-iphone/"
+          "title": "Instagram Reels",
+          "text": "Öffne das Reel, tippe auf den Papierflieger und wähle „Link kopieren“.",
+          "illustration": {
+            "id": "instagram-copy-orange",
+            "label": "Link zum Reel kopieren"
           }
+        },
+        {
+          "title": "Facebook",
+          "text": "Kopiere über „Teilen“ den Link zum Video. Falls Fotos die WebM-Datei ablehnt, wähle eine verfügbare MP4-Version oder konvertiere die Datei.",
+          "illustration": {
+            "id": "facebook-select-quality",
+            "label": "Verfügbare Formate vergleichen"
+          }
+        },
+        {
+          "title": "TikTok",
+          "text": "Tippe rechts im Video auf den Teilen-Pfeil. Die folgenden Bilder zeigen den Ablauf für einen TikTok-Beitrag."
         }
       ]
     },
     "tips": [
       {
-        "title": "Nach dem Einfügen wird kein Video gefunden",
-        "text": "Vergewissere dich, dass der TikTok-Beitrag öffentlich ohne Anmeldung abrufbar ist und du wirklich den Link zum einzelnen Video statt zur Profilseite (@name) kopiert hast. Private Konten, gelöschte Clips oder regional gesperrte Beiträge lassen sich auch durch erneutes Versuchen nicht laden."
+        "title": "Kein Treffer",
+        "text": "Öffne den Beitrag erneut und kopiere einen aktuellen Link. Private oder regional gesperrte Inhalte sind eventuell nicht verfügbar."
       }
     ],
     "faq": [
       {
-        "question": "Warum erscheint das fertig geladene TikTok nicht sofort in Apple Fotos?",
-        "answer": "„Abgeschlossen“ bedeutet zunächst, dass der Clip lokal in ClipDock unter „Verwaltung“ gespeichert ist. Tippe dort auf „In Fotos speichern“ – oder aktiviere unter „Download-Einstellungen“ die Option „Abgeschlossene Downloads automatisch in Fotos speichern“ samt Fotoberechtigung."
+        "question": "Warum fehlt die Datei in Fotos?",
+        "answer": "Der Download liegt zunächst in ClipDock. Öffne ihn und speichere ihn in Fotos. Prüfe bei Problemen die Fotoberechtigung."
       },
       {
-        "question": "Wie speichere ich mehrere TikTok-Videos am schnellsten hintereinander?",
-        "answer": "Statt jeden Link einzeln einzufügen, aktiviere die automatische Zwischenablage-Erkennung mit „Bild im Bild“. Dann reicht während des Schauens in TikTok jeweils ein Tippen auf „Link kopieren“."
+        "question": "Kann ich einen Profillink verwenden?",
+        "answer": "Für ein einzelnes Video brauchst du den Link zum Beitrag. Für mehrere Beiträge eines unterstützten Profils verwende „Stapel“."
       }
     ],
     "steps": [
       {
-        "title": "Freigabelink des TikTok-Videos kopieren",
-        "text": "Öffne das gewünschte Video in TikTok, tippe rechts auf den Teilen-Pfeil und wähle „Link kopieren“ (Copy link). Achte darauf, den konkreten Videobeitrag zu teilen und nicht das Profil."
+        "title": "Link kopieren",
+        "text": "Wähle im Teilen-Menü „Link kopieren“. Prüfe, ob der Link direkt zum gewünschten Video führt."
       },
       {
-        "title": "Link in ClipDock unter „Extraktion“ → „Video“ einfügen",
-        "text": "Wechsle zu ClipDock und öffne „Extraktion“ (Extract) → „Video“. Tippe unter „Aus Link extrahieren“ (Extract from Link) auf „Einfügen“ (Paste) – oder prüfe die automatisch eingesetzte URL – und starte mit „Extrahieren“ (Extract)."
+        "title": "Video in ClipDock auswählen",
+        "text": "Tippe unter „Extraktion“ → „Video“ auf „Einfügen“ und dann auf „Extrahieren“. Vergleiche bei mehreren Treffern Vorschaubild, Format und Dateigröße."
       },
       {
-        "title": "Download-Fortschritt in „Verwaltung“ verfolgen",
-        "text": "Tippe auf „Aufgabe anzeigen“ (View Task) oder wechsle zu „Verwaltung“ (Manager), um Fortschritt, Tempo und Restzeit zu beobachten, bis die Aufgabe abgeschlossen ist."
+        "title": "Fortschritt prüfen",
+        "text": "Öffne die Verwaltung. Sobald der Download abgeschlossen ist, findest du die Datei unter „Abgeschlossen“ (Done)."
       },
       {
-        "title": "Wiedergabe prüfen und in Apple Fotos sichern",
-        "text": "Öffne den fertigen Clip unter „Verwaltung“ → „Abgeschlossen“ (Done im Screenshot) und prüfe Bild und Ton. Wurde er noch nicht automatisch gesichert, tippe auf „In Fotos speichern“ (Save to Photos), erlaube beim ersten Mal den Zugriff und kontrolliere die Datei in Fotos."
+        "title": "Video in Fotos sichern",
+        "text": "Prüfe Bild und Ton. Tippe auf „In Fotos speichern“ und erlaube bei Bedarf den Zugriff. Bei automatischer Sicherung sieh zuerst in Fotos nach."
       }
     ],
     "exampleNote": "Die Screenshots zeigen den TikTok-Ablauf in der englischen App-Oberfläche; die Quellinhalte können anderssprachig sein. Zu sehen ist die Speicherfunktion, kein erfolgreicher Speichervorgang in Fotos. Verfügbare Medien, Formate und Qualität hängen von deinem Link ab."
@@ -346,9 +350,9 @@ export const copy: Record<string, TutorialCopy> = {
   "download-youtube-video-iphone": {
     "title": "YouTube-Videos auf dem iPhone herunterladen und in Fotos speichern",
     "description": "Speichere eigene oder freigegebene YouTube-Videos direkt in Fotos oder Dateien auf iPhone und iPad: Auflösungen vergleichen, laden und offline sichern.",
-    "intro": "Die Offline-Funktion in der YouTube-App speichert Videos nur innerhalb der App für begrenzte Zeit – und verlangt in vielen Ländern YouTube Premium. Wenn du eigene Uploads, lizenzierte Clips oder freigegebenes Material als echte Videodatei in Apple Fotos oder „Dateien“ brauchst, extrahiert ClipDock die verfügbaren Streams direkt aus dem Freigabelink.",
+    "intro": "Öffne das Video, das du mit Erlaubnis speichern möchtest. Kopiere den Link über „Teilen“ und füge ihn in ClipDock unter „Video“ ein. Prüfe vor dem Speichern die Tonspur.",
     "overview": {
-      "title": "Vor dem Download: Offline-Cache vs. echte Videodatei, Qualität und Ton",
+      "title": "Einzelvideo oder Playlist?",
       "sections": [
         {
           "title": "YouTube-App-Cache vs. Videodatei in Apple Fotos",
@@ -488,9 +492,9 @@ export const copy: Record<string, TutorialCopy> = {
   "download-x-twitter-video-iphone": {
     "title": "Videos von X (Twitter) auf dem iPhone herunterladen",
     "description": "Speichere eigene oder freigegebene Videos aus X-Beiträgen direkt in Apple Fotos auf iPhone oder iPad: richtigen Post-Link kopieren, Auflösung wählen und laden.",
-    "intro": "Während sich Bilder auf X (Twitter) auf dem iPhone einfach per Gedrückthalten sichern lassen, bietet X für Videos nur das Lesezeichen innerhalb der App. Wenn du einen eigenen Clip oder ein freigegebenes Video offline brauchst, liest ClipDock den öffentlichen Post-Link aus und zeigt dir alle angebotenen Auflösungen zum Speichern in Fotos.",
+    "intro": "Bei einem Zitat auf X kann das Video im Originalbeitrag stecken. Öffne diesen Beitrag und kopiere den Link über „Teilen“. Vergleiche die Vorschau in ClipDock mit dem Original.",
     "overview": {
-      "title": "Richtigen X-Link erwischen und Auflösungen vergleichen",
+      "title": "Den Beitrag mit dem Video finden",
       "sections": [
         {
           "title": "Warum sich X-Videos nicht einfach gedrückt halten lassen",

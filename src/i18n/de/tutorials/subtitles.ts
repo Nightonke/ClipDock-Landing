@@ -3,9 +3,9 @@ export const copy: Record<string, TutorialCopy> = {
   "extract-youtube-subtitles-iphone": {
     "title": "YouTube-Untertitel auf dem iPhone als SRT oder VTT herunterladen",
     "description": "Lade vorhandene YouTube-Untertitel (inklusive automatisch erzeugter Spuren) mit ClipDock auf iPhone oder iPad herunter – wähle SRT, VTT oder weitere Formate und speichere in Dateien.",
-    "intro": "YouTube zeigt Untertitel zwar direkt im Player an, bietet in der App und im Browser aber keine Möglichkeit, die Textspuren als Datei zu speichern. Wenn du ein Zitat nachschlagen, Notizen sichern oder eigene Videos weiterbearbeiten möchtest, extrahiert ClipDock alle bereits auf YouTube hinterlegten Untertitelspuren direkt aus dem Videolink.",
+    "intro": "Kopiere den YouTube-Link und öffne die Untertitelliste in ClipDock. Prüfe die Sprache und achte darauf, ob YouTube den Text automatisch erstellt hat.",
     "overview": {
-      "title": "Vor dem Export: Was extrahiert wird und welches Format passt",
+      "title": "Sprache und Dateiformat wählen",
       "sections": [
         {
           "title": "Nur vorhandene YouTube-Untertitel – keine automatische Transkription",

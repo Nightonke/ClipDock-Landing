@@ -65,7 +65,7 @@ export const ui: SiteUI = {
   "toolCount": "Step-by-step guides to {count} video tools, from choosing a source to saving the result.",
   "indexTitle": "ClipDock tutorials for iPhone and iPad",
   "indexDescription": "Learn how to save and work with media in ClipDock, with step-by-step instructions and screenshots.",
-  "indexHeading": "A link is just\nthe beginning.",
-  "indexIntro": "Download supported videos, download from copied links in the background, save batches, extract YouTube captions, and turn your media into the format you need.",
+  "indexHeading": "iPhone and iPad tutorials",
+  "indexIntro": "Have a link? Start with downloads. For a video already in Photos or Files, choose a file tool.",
   "categories": "Tutorial categories",
 };

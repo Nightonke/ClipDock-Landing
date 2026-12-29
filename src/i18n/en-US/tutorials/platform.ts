@@ -1,70 +1,74 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "download-tiktok-video-iphone": {
-    "title": "How to download TikTok videos to Photos on iPhone",
-    "description": "Save a TikTok video you own or have permission to keep onto your iPhone Photos library with ClipDock. Copy the share link, extract the MP4, and export cleanly.",
-    "intro": "TikTok’s built-in Save video button is often disabled by creators or restricted on certain posts. When you need an offline copy of a clip you created or have permission to save, ClipDock extracts the video from its share link and lets you inspect playback before moving it into Apple Photos.",
+    "title": "How to save Twitter (X), Instagram, TikTok and Facebook videos on iPhone",
+    "description": "Copy a link from X, Instagram Reels, TikTok or Facebook, preview the file in ClipDock and save it to iPhone Photos.",
+    "intro": "Copy the link to a post you own or have permission to save. Paste it into Extract → Video in ClipDock. Once the download finishes, open Manager → Done and tap Save to Photos.",
     "overview": {
-      "title": "Before you copy a TikTok link: options, formats, and limits",
+      "title": "Where to find the link",
       "sections": [
         {
-          "title": "Why TikTok’s native Save button is not always available",
-          "text": "Creators can turn off in-app downloads per post, and web links opened in Safari only preview the video without a direct Photos export. ClipDock parses the public share URL directly so authorized clips save as standard video files rather than staying trapped inside TikTok’s bookmarks."
-        },
-        {
-          "title": "Single video links vs. creator profiles and multi-clip browsing",
-          "text": "Use the workflow below when you have one specific TikTok video URL. If you want to pull several uploads from the same creator at once, switch to the profile batch tool; if you are scrolling your For You feed and copying clips from different creators, clipboard auto-download saves you from switching apps on every video.",
-          "link": {
-            "label": "Batch download from a TikTok creator profile",
-            "href": "/articles/batch-download-tiktok-profile-iphone/"
+          "title": "Twitter (X)",
+          "text": "If a post quotes another video, open the original post first. Tap Share → Copy link. Check the thumbnail in ClipDock before downloading.",
+          "illustration": {
+            "id": "x-copy-orange",
+            "label": "See the share menu in X"
           }
         },
         {
-          "title": "Download queue vs. Apple Photos library",
-          "text": "Finishing a download places the clip in ClipDock’s local Manager first so you can verify video and audio before filling your Camera Roll. Tap Save to Photos on the clip you want to keep, or turn on Auto-Save Completed Downloads to Photos in Download Settings if you save clips frequently."
+          "title": "Instagram Reels",
+          "text": "Open the Reel and tap the paper plane, then Copy link. A profile link opens a list of posts in Batch.",
+          "illustration": {
+            "id": "instagram-copy-orange",
+            "label": "Find Copy link on a Reel"
+          }
         },
         {
-          "title": "Saving clips across feeds without leaving TikTok",
-          "text": "Instead of pasting links one by one, you can turn on background clipboard detection with Picture in Picture active and queue each video the moment you tap Copy link inside TikTok.",
-          "link": {
-            "label": "Auto-download copied links while browsing",
-            "href": "/articles/copy-link-auto-download-iphone/"
+          "title": "Facebook",
+          "text": "Open the video or Reel and tap Share → Copy link. If Photos won’t accept a WebM file, choose MP4 when offered or convert your local copy.",
+          "illustration": {
+            "id": "facebook-select-quality",
+            "label": "Compare the Facebook file formats"
           }
+        },
+        {
+          "title": "TikTok",
+          "text": "Tap the share arrow on the right of the video. The screenshots below follow one TikTok clip from its share menu to Photos."
         }
       ]
     },
     "tips": [
       {
-        "title": "Extraction finds no downloadable video",
-        "text": "Make sure the TikTok post is public and opens normally without logging in, and verify you copied the post’s Share link rather than a user’s @profile URL. Private accounts, deleted clips, and region-locked posts cannot be retrieved even if you retry."
+        "title": "No video appears after extraction",
+        "text": "Open the original post and copy a fresh link. A private, expired or region-restricted post may be unavailable."
       }
     ],
     "faq": [
       {
-        "question": "Why does a finished TikTok download not show up in Apple Photos right away?",
-        "answer": "ClipDock stores finished tasks inside Manager’s Done tab first. Either tap Save to Photos after previewing the clip, or turn on Auto-Save Completed Downloads to Photos in Download Settings and grant Photos access when iOS prompts."
+        "question": "Why is the video in Done but missing from Photos?",
+        "answer": "Done means the file is in ClipDock. Open it and tap Save to Photos. Check photo permissions if the save fails."
       },
       {
-        "question": "What is the fastest way to save multiple TikTok videos in one session?",
-        "answer": "For clips from several different creators, use Copy-to-Download with Picture in Picture active so copied links queue automatically. For multiple posts from a single creator, paste their profile link into Batch instead."
+        "question": "How do I save several posts from one account?",
+        "answer": "In Batch, paste a supported creator profile link. Load the list and select the posts you have permission to keep."
       }
     ],
     "steps": [
       {
-        "title": "Copy the TikTok video’s share link",
-        "text": "Open the TikTok post you want to save, tap the Share arrow on the right edge, and choose Copy link. Verify that you are sharing the specific video post rather than the creator’s profile page."
+        "title": "Copy the post link",
+        "text": "Tap Copy link on the post. If the link opens a creator’s profile, go back and share the individual clip."
       },
       {
-        "title": "Paste the link into Extract → Video",
-        "text": "Open ClipDock to Extract → Video, tap Paste inside Extract from Link (or review the URL if clipboard autofill already populated it), confirm it is your TikTok link, and tap Extract."
+        "title": "Paste it in Extract → Video",
+        "text": "Tap Paste, check the address, then tap Extract. If you see several versions, compare the thumbnail, format and size before choosing one."
       },
       {
-        "title": "Monitor the task in Manager",
-        "text": "Tap View Task or switch to Manager’s Active tab to watch transfer progress, speed, and remaining time until the download finishes."
+        "title": "Check the queue",
+        "text": "Open Manager → Active to follow the transfer. When the file moves to Done, tap its title."
       },
       {
-        "title": "Check playback and export to Photos",
-        "text": "Open the completed file in Manager’s Done tab to confirm picture and sound play properly. If Auto-Save is off, tap Save to Photos, approve Photos access on first use, and verify the clip in your Apple Photos library."
+        "title": "Save the file to Photos",
+        "text": "Play a few seconds to check picture and sound. Tap Save to Photos and allow access if prompted. If automatic saving is on, check Photos first."
       }
     ],
     "exampleNote": "The screenshots illustrate the TikTok workflow with English app controls. Source content may use another language. They show the save action, not a completed Photos save. Available media, formats, and quality depend on your link."
@@ -210,82 +214,70 @@ export const copy: Record<string, TutorialCopy> = {
   "download-xiaohongshu-video-iphone": {
     "title": "How to download Xiaohongshu (RedNote) videos on iPhone and iPad",
     "description": "Save a Xiaohongshu (RedNote) video post to iPhone Photos with ClipDock. Paste the full share text with its short link, preview multi-item results, and export cleanly.",
-    "intro": "When you copy a video link in Xiaohongshu (RedNote) on iPhone, the app copies a block of caption text alongside a short URL instead of a bare link. You can paste that entire share text straight into ClipDock to extract a video you own or have permission to save, preview each returned file, and export it to Apple Photos.",
+    "intro": "Paste the whole share message from Xiaohongshu (RedNote), including the caption. ClipDock looks for the xhslink.com address in the text. If the post contains several files, check which one is on screen before saving it.",
     "overview": {
-      "title": "What makes Xiaohongshu (RedNote) links different on iPhone",
+      "title": "Which file will Photos get?",
       "sections": [
         {
-          "title": "No need to strip the copied caption text",
-          "text": "Unlike YouTube or X, Xiaohongshu’s Share → Copy Link copies the post title, hashtags, and a short URL (such as xhslink.com) in one block. ClipDock automatically locates the URL inside the pasted text—only trim it down to the bare URL if the share snippet was cut off or contains multiple links."
+          "title": "Read the counter",
+          "text": "The preview in step 4 shows a car and the counter 1/2. That clip runs for 31 seconds and is listed as 4.06 MB. Use the arrows to see the second file."
         },
         {
-          "title": "Check multi-item previews before tapping Save",
-          "text": "Some Xiaohongshu video posts return more than one media item after extraction—for example, a cover image alongside the video file. Use the left and right preview arrows in ClipDock’s Done list so you save the actual video rather than a still cover."
-        },
-        {
-          "title": "Downloading to ClipDock vs. saving to Apple Photos",
-          "text": "When a task reaches Done, the file lives inside ClipDock’s local Manager first. You can tap Save to Photos manually after checking picture and sound, or turn on Auto-Save Completed Downloads to Photos in Download Settings if you save posts often."
-        },
-        {
-          "title": "Saving several clips while browsing",
-          "text": "If you are collecting multiple authorized clips from different posts in one session, clipboard auto-download lets you stay in Xiaohongshu and queue links as you copy them.",
-          "link": {
-            "label": "Auto-download copied links while browsing",
-            "href": "/articles/copy-link-auto-download-iphone/"
-          }
+          "title": "Check the destination",
+          "text": "Done means the file is in ClipDock. Tap Save to Photos on the preview you want, then check the Photos app."
         }
       ]
     },
     "tips": [
       {
-        "title": "Extraction finds nothing after pasting",
-        "text": "Make sure the pasted text still includes the full short URL without missing characters at the end, and confirm the note opens publicly in Xiaohongshu. Deleted notes, private posts, and creator profile URLs will not extract as a single video."
+        "title": "The share message opens the wrong post",
+        "text": "Copy a fresh link from the individual post and check it in the browser. An expired link or a post with restricted access may not load."
       }
     ],
     "faq": [
       {
-        "question": "Do I need to delete the caption text around the Xiaohongshu link first?",
-        "answer": "No. Paste the full copied text from Xiaohongshu directly into ClipDock. Only isolate the bare URL if extraction fails to detect it."
+        "question": "Can I paste just the URL?",
+        "answer": "Yes. The complete short URL works on its own or with the surrounding caption."
       },
       {
-        "question": "Why did one Xiaohongshu post return two items in the preview?",
-        "answer": "Depending on how the note is structured, extraction can return companion media alongside the video. Use the arrows in the preview screen to check each item before saving to Photos."
+        "question": "Why does a single post have two results?",
+        "answer": "One post can contain several media files. The counter refers to the files in the preview."
       },
       {
-        "question": "Does this work for Xiaohongshu (RedNote) profile links or private posts?",
-        "answer": "This workflow is for individual public video posts you are authorized to save. Copying a creator profile link or a restricted/deleted post will not return that video."
+        "question": "Why is the file in Done but missing from Photos?",
+        "answer": "Open the file in Done and tap Save to Photos. If saving fails, check Photos access for ClipDock in Settings."
       }
     ],
     "steps": [
       {
-        "title": "Copy the video post link in Xiaohongshu (RedNote)",
-        "text": "Open the video note you want to save, tap the Share icon, and choose Copy Link. Keep the entire copied snippet on your clipboard—there is no need to edit out the title text."
+        "title": "Copy the post in Xiaohongshu",
+        "text": "Open a post you have permission to save. Tap Share, then Copy link."
       },
       {
-        "title": "Paste into Extract and start parsing",
-        "text": "Open ClipDock, go to Extract → Video, and tap Paste under Extract from Link (or confirm the link if clipboard autofill already filled it). Tap Extract to fetch the available media.",
+        "title": "Paste the message in Extract → Video",
+        "text": "If the caption and short link already appear, check the address and tap Extract. Otherwise, tap Paste first.",
         "sections": [
           {
-            "title": "Pasting mixed caption text and short URLs",
-            "text": "Make sure the full short link remains intact inside the input field. If ClipDock reports no link found, copy the post again from Xiaohongshu or paste only the https:// address."
+            "title": "Keep the short link intact",
+            "text": "In the screenshot, the post title and link share the same field. If you edit the text, keep the path after xhslink.com/ intact."
           }
         ]
       },
       {
-        "title": "Track the download in Manager",
-        "text": "Tap View Task or switch to the Manager tab to follow download speed and progress. Wait until the entry moves from Active to Done before previewing."
+        "title": "Follow the task in Manager",
+        "text": "Open View Task or go to Manager → Active. Wait for the file to appear in Done."
       },
       {
-        "title": "Preview each returned item and save to Photos",
-        "text": "Open the completed entry in Manager’s Done tab to verify video playback and audio, then tap Save to Photos (and grant Photos permission on first use).",
+        "title": "Compare the previews",
+        "text": "Open the completed item. Play the clip and check the sound. Tap Save to Photos and allow access if prompted.",
         "sections": [
           {
-            "title": "Switch between multiple items with the arrows",
-            "text": "When a post returns more than one file, tap the left and right arrows to inspect every item—the counter shows which file you are viewing so you export the video itself."
+            "title": "Choose another file",
+            "text": "Tap the right arrow to move from 1/2 to 2/2. Check each preview before saving."
           },
           {
-            "title": "Optional automatic export to Photos",
-            "text": "If you do not want to tap Save to Photos after every download, enable Auto-Save Completed Downloads to Photos in Download Settings. Whenever a finished file is missing from Photos, check iOS photo permissions and whether the item is a supported video format."
+            "title": "Check for an existing copy",
+            "text": "If automatic saving is on, look in Photos first to avoid saving the same clip twice."
           }
         ]
       }
@@ -371,9 +363,9 @@ export const copy: Record<string, TutorialCopy> = {
   "download-youtube-video-iphone": {
     "title": "How to download YouTube videos on iPhone and iPad",
     "description": "Save a YouTube video you own or have permission to keep onto iPhone or iPad with ClipDock. Compare available resolutions and formats, download locally, and export to Photos.",
-    "intro": "YouTube’s in-app Download button keeps videos locked inside the YouTube app for temporary offline viewing and requires Premium in most regions. When you need a standard video file in Apple Photos or Files—for your own uploads, licensed stock, or authorized reference clips—ClipDock extracts the available streams so you can pick the resolution and save locally.",
+    "intro": "To save one video you own or have permission to download, copy its link from the YouTube player. Paste it into Extract → Video, choose a file and check the sound before exporting to Photos.",
     "overview": {
-      "title": "Picking the right YouTube link, quality, and export flow",
+      "title": "Video links, playlists and quality",
       "sections": [
         {
           "title": "YouTube offline cache vs. saving to Photos",
@@ -517,9 +509,9 @@ export const copy: Record<string, TutorialCopy> = {
   "download-x-twitter-video-iphone": {
     "title": "How to download X (Twitter) videos on iPhone",
     "description": "Save a video from an X (Twitter) post to iPhone Photos using ClipDock. Copy the exact post link, pick your resolution, and export the MP4 cleanly.",
-    "intro": "Unlike photos on X (Twitter), videos cannot be saved by pressing and holding inside the iPhone app, and tapping Bookmark only keeps a link inside your X account. ClipDock reads the public post URL, lets you choose among the returned video resolutions, and saves a standard video file to Apple Photos.",
+    "intro": "If a post on X quotes another post, open the one that contains the video. Copy its link from Share, then check the thumbnail in ClipDock before choosing a resolution.",
     "overview": {
-      "title": "Getting X (Twitter) video links and quality choices right",
+      "title": "Which post contains the clip?",
       "sections": [
         {
           "title": "Why X has no native Save Video option on iOS",

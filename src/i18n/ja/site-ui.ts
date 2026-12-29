@@ -65,7 +65,7 @@ export const ui: SiteUI = {
   "toolCount": "素材の選択から保存まで、{count}種類の動画ツールを手順に沿って紹介します。",
   "indexTitle": "動画保存・字幕抽出・加工の使い方｜iPhone・iPad｜ClipDock",
   "indexDescription": "iPhoneとiPadで動画を保存。コピーによる自動ダウンロード、プロフィールや再生リストからの一括保存、YouTube字幕抽出、音声抽出、Live Photo作成、動画結合を紹介します。",
-  "indexHeading": "動画の保存と加工を\nひとつずつ",
-  "indexIntro": "動画のダウンロード、一括保存、YouTube字幕抽出から、素材の加工まで。iPhoneとiPadでの操作を紹介します。",
+  "indexHeading": "iPhone・iPadの使い方ガイド",
+  "indexIntro": "リンクから保存する場合は「ダウンロード」、端末にある動画を使う場合は「ファイルの編集」を選んでください。",
   "categories": "ガイドのカテゴリー",
 };

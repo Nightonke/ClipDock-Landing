@@ -13,7 +13,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Save supported links, use the floating paste button, manage your files, and edit video and audio on Android.',
   androidDetails: 'Explore ClipDock for Android', iosScope: 'iPhone / iPad features and demos',
   privacyTitle: 'Privacy by platform', privacyText: 'The iOS App Store label states no data collected. Android processes account, download, and diagnostic data. Read the policy for your version.',
-  androidAllowance: 'Android free downloads require Google sign-in and use a limited allowance. Verified Google Play Premium access works without a separate ClipDock sign-in.',
+  androidAllowance: "Android gives eligible devices 5 free downloads without signing in. Create a new ClipDock account with Google for 5 more. Unused guest downloads carry over.",
   deletion: 'Delete Android account and data', androidLanguage: '',
  },
  'zh-Hans': {
@@ -22,7 +22,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: '在 Android 上保存支持的链接，使用悬浮粘贴按钮、管理文件，并处理视频和音频。',
   androidDetails: '了解 ClipDock 安卓版', iosScope: 'iPhone / iPad 功能与演示',
   privacyTitle: '按平台了解隐私', privacyText: 'iOS 的 App Store 标签声明不收集数据；Android 会处理账号、下载和诊断数据。请查看对应版本的政策。',
-  androidAllowance: 'Android 免费下载需要 Google 登录，并使用有限额度；已验证的 Google Play Premium 权益无需另行登录 ClipDock。',
+  androidAllowance: "符合条件的 Android 设备可以免登录下载 5 次。用 Google 新建影随存账号再送 5 次，访客剩余次数会转入新账号。",
   deletion: '删除 Android 账号与数据', androidLanguage: '',
  },
  'zh-Hant': {
@@ -31,7 +31,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: '在 Android 上儲存支援的連結，使用浮動貼上按鈕、管理檔案，並處理影片與音訊。',
   androidDetails: '了解 ClipDock Android 版', iosScope: 'iPhone / iPad 功能與示範',
   privacyTitle: '各平台的隱私處理', privacyText: 'iOS 的 App Store 標籤聲明不收集資料；Android 會處理帳號、下載與診斷資料。請查看對應版本的政策。',
-  androidAllowance: 'Android 免費下載需要 Google 登入，並使用有限額度；已驗證的 Google Play Premium 權益無需另行登入 ClipDock。',
+  androidAllowance: "符合資格的 Android 裝置可免登入下載 5 次。用 Google 建立新的影隨存帳號可再獲得 5 次，未用完的訪客次數會轉入新帳號。",
   deletion: '刪除 Android 帳號與資料', androidLanguage: '（英文）',
  },
  'ja': {
@@ -40,7 +40,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Android で対応リンクを保存し、フローティング貼り付けボタン、ファイル管理、動画・音声編集を利用できます。',
   androidDetails: 'Android 版 ClipDock を見る', iosScope: 'iPhone / iPad の機能とデモ',
   privacyTitle: 'プラットフォーム別のプライバシー', privacyText: 'iOS の App Store ラベルではデータ収集なしと申告されています。Android 版はアカウント、ダウンロード、診断データを処理します。各版のポリシーをご確認ください。',
-  androidAllowance: 'Android の無料ダウンロードには Google ログインが必要で、利用枠に制限があります。確認済みの Google Play Premium は ClipDock への別途ログインなしで利用できます。',
+  androidAllowance: "対象の Android 端末ではログインせずに 5 回ダウンロードできます。Google で ClipDock のアカウントを新規作成すると、残りの回数を引き継ぎ、さらに 5 回分が加わります。",
   deletion: 'Android のアカウントとデータを削除', androidLanguage: '（英語）',
  },
  'ko': {
@@ -49,7 +49,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Android에서 지원되는 링크를 저장하고, 플로팅 붙여넣기 버튼과 파일 관리, 동영상 및 오디오 편집 기능을 이용하세요.',
   androidDetails: 'Android용 ClipDock 알아보기', iosScope: 'iPhone / iPad 기능 및 데모',
   privacyTitle: '플랫폼별 개인정보 처리', privacyText: 'iOS App Store 라벨에는 데이터 수집 없음으로 표시됩니다. Android는 계정, 다운로드 및 진단 데이터를 처리합니다. 해당 버전의 정책을 확인하세요.',
-  androidAllowance: 'Android 무료 다운로드에는 Google 로그인과 제한된 이용 한도가 적용됩니다. 확인된 Google Play Premium은 별도의 ClipDock 로그인 없이 이용할 수 있습니다.',
+  androidAllowance: "지원되는 Android 기기에서는 로그인 없이 5회 무료로 다운로드할 수 있습니다. Google로 ClipDock 계정을 새로 만들면 남은 횟수에 5회가 추가됩니다.",
   deletion: 'Android 계정 및 데이터 삭제', androidLanguage: ' (영어)',
  },
  'es': {
@@ -58,7 +58,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Guarda enlaces compatibles, usa el botón flotante para pegar, organiza archivos y edita vídeo y audio en Android.',
   androidDetails: 'Descubre ClipDock para Android', iosScope: 'Funciones y demostraciones para iPhone / iPad',
   privacyTitle: 'Privacidad por plataforma', privacyText: 'La ficha de iOS en App Store declara que no se recopilan datos. Android procesa datos de cuenta, descarga y diagnóstico. Consulta la política de tu versión.',
-  androidAllowance: 'Las descargas gratuitas en Android requieren iniciar sesión con Google y tienen un límite. El acceso Premium verificado de Google Play no requiere iniciar sesión por separado en ClipDock.',
+  androidAllowance: "En dispositivos Android que cumplan los requisitos puedes descargar 5 veces gratis sin iniciar sesión. Al crear una cuenta nueva de ClipDock con Google, conservas las descargas que te queden y recibes 5 más.",
   deletion: 'Eliminar cuenta y datos de Android', androidLanguage: ' (en inglés)',
  },
  'pt-BR': {
@@ -67,7 +67,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Salve links compatíveis, use o botão flutuante para colar, organize arquivos e edite vídeo e áudio no Android.',
   androidDetails: 'Conheça o ClipDock para Android', iosScope: 'Recursos e demonstrações para iPhone / iPad',
   privacyTitle: 'Privacidade por plataforma', privacyText: 'A ficha do iOS na App Store declara que não há coleta de dados. O Android processa dados de conta, download e diagnóstico. Consulte a política da sua versão.',
-  androidAllowance: 'Os downloads gratuitos no Android exigem login com Google e têm um limite. O acesso Premium verificado do Google Play dispensa um login separado no ClipDock.',
+  androidAllowance: "Em aparelhos Android elegíveis, você tem 5 downloads grátis sem fazer login. Ao criar uma conta nova do ClipDock com o Google, você mantém o saldo de visitante e ganha mais 5 downloads.",
   deletion: 'Excluir conta e dados do Android', androidLanguage: ' (em inglês)',
  },
  'de': {
@@ -76,7 +76,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Speichere unterstützte Links, nutze die schwebende Einfügetaste, verwalte Dateien und bearbeite Video und Audio auf Android.',
   androidDetails: 'ClipDock für Android entdecken', iosScope: 'Funktionen und Demos für iPhone / iPad',
   privacyTitle: 'Datenschutz nach Plattform', privacyText: 'Laut dem iOS-Datenschutzlabel im App Store werden keine Daten erhoben. Android verarbeitet Konto-, Download- und Diagnosedaten. Lies die Richtlinie deiner Version.',
-  androidAllowance: 'Kostenlose Android-Downloads erfordern eine Google-Anmeldung und sind begrenzt. Verifizierter Google Play Premium-Zugang funktioniert ohne separate ClipDock-Anmeldung.',
+  androidAllowance: "Auf berechtigten Android-Geräten hast du 5 kostenlose Downloads ohne Anmeldung. Erstellst du mit Google ein neues ClipDock-Konto, bekommst du 5 weitere und behältst dein restliches Gastguthaben.",
   deletion: 'Android-Konto und Daten löschen', androidLanguage: ' (Englisch)',
  },
  'fr': {
@@ -85,7 +85,7 @@ export const platformCopy: Record<Locale, PlatformCopy> = {
   androidSummary: 'Enregistrez les liens compatibles, utilisez le bouton flottant de collage, gérez vos fichiers et modifiez des vidéos et de l’audio sur Android.',
   androidDetails: 'Découvrir ClipDock pour Android', iosScope: 'Fonctions et démonstrations pour iPhone / iPad',
   privacyTitle: 'Confidentialité par plateforme', privacyText: 'La fiche iOS de l’App Store indique qu’aucune donnée n’est collectée. Android traite des données de compte, de téléchargement et de diagnostic. Consultez la politique de votre version.',
-  androidAllowance: 'Les téléchargements gratuits sur Android nécessitent une connexion Google et sont limités. Un accès Premium Google Play vérifié fonctionne sans connexion ClipDock séparée.',
+  androidAllowance: "Sur les appareils Android éligibles, vous pouvez télécharger 5 fichiers gratuitement sans vous connecter. Créez un compte ClipDock avec Google pour conserver votre solde invité et obtenir 5 téléchargements de plus.",
   deletion: 'Supprimer le compte et les données Android', androidLanguage: ' (en anglais)',
  },
 };

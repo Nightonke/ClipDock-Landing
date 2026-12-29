@@ -1,0 +1,44 @@
+---
+import TutorialScreenshot from "@/components/TutorialScreenshot.astro";
+import type { TutorialCopy } from "@/i18n/types";
+import type { Locale } from "@/i18n/locales";
+interface Props { example: NonNullable<TutorialCopy["example"]>; locale: Locale }
+const { example, locale } = Astro.props;
+---
+<section class="case" aria-labelledby="example-title">
+ <h2 id="example-title">{example.title}</h2>
+ <p>{example.note}</p>
+ {example.kind === "clipboard" ? (
+  <div class="phone"><TutorialScreenshot id={example.shot} locale={locale} /></div>
+ ) : example.kind === "wheel" ? (
+  <div class="pair">
+   {["forward", "reverse"].map((name, i) => (
+    <figure>
+     <video src={`/examples/${name}.mp4`} crossorigin="anonymous" controls playsinline muted preload="metadata" aria-label={i ? "Rückwärts" : "Original"}></video>
+     <figcaption>{i ? "Rückwärts · 5 → 1" : "Original · 1 → 5"}</figcaption>
+    </figure>
+   ))}
+  </div>
+ ) : (
+  <div class="pair">
+   {["360", "540"].map((width, i) => (
+    <figure>
+     <a href={`/examples/wheel-${width}.gif`} target="_blank" rel="noopener">
+      <img src={`/examples/wheel-${width}.gif`} width={width} height={Number(width)/2} alt={`GIF mit ${i ? 12 : 8} Bildern pro Sekunde öffnen`} />
+     </a>
+     <figcaption>{i ? "540 px · 12 fps · 333 kB" : "360 px · 8 fps · 114 kB"}</figcaption>
+    </figure>
+   ))}
+  </div>
+ )}
+</section>
+<style>
+ .case { margin: 0 0 32px; }
+ h2 { margin: 0 0 12px; }
+ p { line-height: 1.7; margin-bottom: 18px; }
+ .phone { width: min(260px, 100%); margin: auto; }
+ .pair { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(min(100%,235px),1fr)); }
+ figure { margin: 0; }
+ img, video { width: 100%; height: auto; aspect-ratio: 2; border: 1px solid var(--line-strong); border-radius: 14px; }
+ figcaption { margin-top: 6px; font-weight: 650; }
+</style>

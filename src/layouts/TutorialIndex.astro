@@ -1,9 +1,7 @@
 ---
 import HeadingText from "@/components/HeadingText.astro";
-import DownloadGuides from "@/components/DownloadGuides.astro";
 import TutorialLayout from "@layouts/TutorialLayout.astro";
 import { getPublishedTutorials, getCategories } from "@/content/localized-tutorials";
-import TaskGuides from "@/components/TaskGuides.astro";
 import { localizedPath, type Locale } from "@/i18n/locales";
 import { siteUI } from "@/i18n/site-ui";
 import { landingContent } from "@/i18n/content";
@@ -13,7 +11,11 @@ const ui = siteUI(locale);
 const tutorials = getPublishedTutorials(locale);
 const categories = getCategories(locale).filter(category => tutorials.some(article => article.category === category.id));
 const articleHref = (slug: string) => localizedPath(locale, `articles/${slug}`);
-const toolCount = tutorials.filter(article => article.category === "tools").length;
+const groups = ['platform', 'tools'].flatMap(id => {
+ const group = categories.find(category => category.id === id);
+ if (!group) return [];
+ return [{ ...group, articles: tutorials.filter(article => (article.category === 'tools') === (id === 'tools')) }];
+});
 ---
 <TutorialLayout locale={locale} title={ui.indexTitle} description={ui.indexDescription} noindex={tutorials.length === 0}>
 	<main id="main-content" class="tutorial-index site-shell">
@@ -21,20 +23,17 @@ const toolCount = tutorials.filter(article => article.category === "tools").leng
 			<p class="eyebrow">{landingContent[locale].shortName} · {ui.tutorials}</p>
 			<h1>{locale === "en-US" ? ui.indexHeading.replace(/\n/g, " ") : <HeadingText text={ui.indexHeading} locale={locale} />}</h1>
 			<p class="tutorial-lead">{ui.indexIntro}</p>
-			{ui.toolCount && <p class="tutorial-lead">{ui.toolCount.replace("{count}", String(toolCount))}</p>}
 		</header>
-		<TaskGuides locale={locale} />
-		<DownloadGuides locale={locale} />
 		<nav class="tutorial-categories" aria-label={ui.categories}>
-			{categories.map(category => <a href={`#${category.id}`}>{category.name}<span>{tutorials.filter(article => article.category === category.id).length}</span></a>)}
+			{groups.map(category => <a href={`#${category.id}`}>{category.name}<span>{category.articles.length}</span></a>)}
 		</nav>
-		{categories.map(category => (
+		{groups.map(category => (
 			<section id={category.id} class="tutorial-category">
 				<div class="tutorial-category-heading"><h2>{category.name}</h2><p>{category.description}</p></div>
 				<div class="tutorial-card-grid">
-					{tutorials.filter(article => article.category === category.id).map(article => (
+					{category.articles.map(article => (
 						<a class="tutorial-card" href={articleHref(article.slug)}>
-							<span class="tutorial-tag">{category.name} · iPhone / iPad</span>
+							<span class="tutorial-tag">{categories.find(c => c.id === article.category)?.name} · iPhone / iPad</span>
 							<h3><HeadingText text={article.title} locale={locale} /></h3><p>{article.description}</p><span class="tutorial-read">{ui.read} <span aria-hidden="true">↗</span></span>
 						</a>
 					))}

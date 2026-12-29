@@ -1,9 +1,10 @@
 ---
-import TutorialArticle from "@layouts/TutorialArticle.astro";
+import TutorialRoute from "@layouts/TutorialRoute.astro";
 import { getTutorials } from "@/content/localized-tutorials";
 import { publishedLocales, defaultLocale } from "@/i18n/locales";
 export function getStaticPaths() {
  return publishedLocales.filter(locale => locale !== defaultLocale).flatMap(locale => getTutorials(locale).map(article => ({ params: { locale, slug: article.slug }, props: { article, locale } })));
 }
+const locale = Astro.props.locale;
 ---
-<TutorialArticle article={Astro.props.article} locale={Astro.props.locale} />
+<TutorialRoute article={Astro.props.article} locale={locale} />

@@ -14,7 +14,7 @@ export const androidProduct = {
   { title: 'Organize e processe seus arquivos', text: 'Visualize, renomeie, pesquise, filtre e compartilhe vídeos, imagens e áudio. Importe mídia local para cortar, converter, juntar, ajustar a tela, girar ou modificar o som. Há também ferramentas de marca-d’água, GIF, Motion Photos e captura de quadros. Confira o resultado antes de salvar ou compartilhar; as opções disponíveis dependem da versão do app e do status da compra.' },
  ],
  accountsTitle: 'Downloads gratuitos, conta e Premium',
- accounts: 'O app inclui uma cota inicial limitada de downloads gratuitos e ferramentas básicas. Os downloads gratuitos exigem login com Google, e o saldo da cota aparece no app. Excluir um arquivo ou recriar uma conta não renova a cota. O acesso Premium verificado do Google Play pode ser usado sem um login separado no ClipDock.',
+ accounts: "Contas existentes mantêm o saldo. Reinstalar o app não reinicia a cota. Com o Premium verificado pelo Google Play, você não precisa entrar no ClipDock.",
  purchases: 'O Premium oferece assinaturas semanais, mensais e anuais ou desbloqueio com pagamento único. Consulte o preço e os recursos incluídos na tela de compra do Google Play. Gerencie assinaturas recorrentes no Google Play. As regras de compra e conta são específicas de cada versão; leia os termos antes de escolher um plano.',
  privacyTitle: 'Arquivos locais e tratamento de dados',
  privacy: 'As mídias baixadas ou importadas e os resultados de edições locais ficam no dispositivo, a menos que você os compartilhe ou exporte. Serviços de conta, resolução de links, verificação de compras e diagnóstico de downloads tratam informações conforme a política de privacidade do Android. O rótulo de privacidade do iOS não descreve esta versão.',

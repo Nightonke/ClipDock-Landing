@@ -14,7 +14,7 @@ export const androidProduct = {
   { title: '管理檔案，處理本機素材', text: '預覽、重新命名、搜尋、篩選及分享影片、圖片與音訊。匯入本機素材後，可裁剪、轉碼、拼接、調整畫布、旋轉或處理聲音，另有浮水印、GIF、動態相片（Motion Photos）與擷取畫面等工具。儲存或分享前請先預覽成品；可用選項依 App 版本與購買狀態而定。' },
  ],
  accountsTitle: '免費下載額度、帳號與 Premium',
- accounts: 'App 提供有限的首次下載免費額度與基本工具。使用免費下載額度需要 Google 登入，剩餘額度會顯示於 App 內。刪除檔案或重新建立帳號不會重設額度。經驗證的 Google Play Premium 權益無需另行登入 ClipDock 即可使用。',
+ accounts: "現有帳號保留原有額度，重新安裝不會重設次數。經 Google Play 驗證的 Premium 會員無須另行登入影隨存。",
  purchases: 'Premium 提供週、月、年訂閱或一次性解鎖選項。價格與包含的功能以 Google Play 購買畫面為準。續訂方案需在 Google Play 管理。購買與帳號規則適用於對應版本，選擇方案前請閱讀條款。',
  privacyTitle: '了解本機檔案與資料處理',
  privacy: '下載、匯入的媒體與本機編輯結果會保存在裝置上，除非你主動分享或匯出。帳號服務、連結解析、購買驗證與下載診斷會依 Android 隱私政策處理相關資訊；iOS 的隱私標籤不適用於此版本。',

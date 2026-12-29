@@ -5,10 +5,10 @@ import { isPublishedTutorial } from './publication';
 export const downloadGuideSlugs = [
  'download-youtube-video-iphone',
  'download-tiktok-video-iphone',
- 'download-instagram-reels-iphone',
+ 'copy-link-auto-download-iphone',
  'download-x-twitter-video-iphone',
- 'download-facebook-video-iphone',
- 'download-douyin-video-iphone',
+ 'download-youtube-playlist-iphone',
+ 'batch-download-youtube-shorts-iphone',
  'download-xiaohongshu-video-iphone',
  'download-bilibili-video-iphone',
 ] as const;

@@ -256,9 +256,9 @@ export const copy: Record<string, TutorialCopy> = {
   "download-youtube-playlist-iphone": {
     "title": "Ganze YouTube-Playlist auf dem iPhone im Stapel herunterladen",
     "description": "Lade mehrere Videos einer YouTube-Playlist auf iPhone oder iPad gesammelt mit ClipDock: Playlist-Link einfügen, Liste laden, gemeinsame Qualität wählen und Warteschlange starten.",
-    "intro": "Wenn du eine eigene Videoreihe sichern oder freigegebene Kurs- und Lernmodule einer YouTube-Playlist offline ansehen willst, wird das Kopieren einzelner Links schnell mühsam. Über den Tab „Stapel“ liest ClipDock die Playlist auf einen Schlag ein, lässt dich gezielt Folgen auswählen und legt für alle eine gemeinsame Download-Qualität fest.",
+    "intro": "Öffne in YouTube die Playlist und kopiere ihren Link über „Teilen“. In ClipDock kannst du anschließend einzelne Folgen auswählen und die Anzahl vor dem Download prüfen.",
     "overview": {
-      "title": "Playlist-Link, Seitenlimit und Warteschlange vor dem Start verstehen",
+      "title": "Woran erkenne ich den Playlist-Link?",
       "sections": [
         {
           "title": "Playlist-Adresse statt eines einzelnen Videolinks kopieren",

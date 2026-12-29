@@ -148,7 +148,7 @@ export function collectPageSnapshots(reader) {
   });
   if (androidProduct?.[locale] && reader.has('src/layouts/AndroidLanding.astro')) add('android', {
    shared: { ...shared, languages: languages.filter(([language]) => platforms.androidLocales.includes(language)) },
-   storeDownloads, copy: androidProduct[locale], platformCopy: pick(platformCopy[locale], ['deletion', 'androidLanguage']), platforms: platforms.appPlatforms.android,
+   storeDownloads, copy: androidProduct[locale], platformCopy: pick(platformCopy[locale], ['deletion', 'androidLanguage', 'androidAllowance']), platforms: platforms.appPlatforms.android,
    templates: templates(['src/layouts/Layout.astro', 'src/layouts/AndroidLanding.astro', 'src/components/StoreButtons.astro']),
   });
   if (hasTutorials(locale)) {
@@ -160,18 +160,23 @@ export function collectPageSnapshots(reader) {
   for (const article of structure) {
    const raw = tutorialCopy[article.slug];
    if (!raw || !isPublished(article, locale)) continue;
-   const copy = pick(raw, ['title', 'description', 'intro', 'steps', 'tips', 'faq', 'overview', 'screenshotNotice']);
+   const copy = pick(raw, ['title', 'description', 'intro', 'steps', 'tips', 'faq', 'overview', 'screenshotNotice', 'example']);
    const markup = template('src/layouts/TutorialArticle.astro');
    if (markup.includes('article.exampleNote')) copy.exampleNote = raw.exampleNote;
    if (markup.includes('article.verificationNote')) copy.verificationNote = raw.verificationNote;
-   const images = article.steps.filter(step => step.image).map(step => ({
+   const examples = (raw.overview?.sections ?? []).flatMap(section => section.illustration ? [{ image: section.illustration.id }] : []);
+   const images = [...article.steps, ...examples].filter(step => step.image).map(step => ({
     ...screenshotAssets[step.image], title: screenshotCopy[step.image].title,
    }));
    add(`articles/${article.slug}`, { shared, templates: templates(articleTemplates), copy, images, media: media(images),
-    category: categories.find(category => category.id === article.category)?.name, platformNote: platformNotes[article.category],
+    example: raw.example && {
+     template: template('src/layouts/TutorialExample.astro'),
+     files: ({ wheel: ['forward.mp4', 'reverse.mp4'], gif: ['wheel-360.gif', 'wheel-540.gif'] }[raw.example.kind] ?? []).map(name => reader.asset('/examples/' + name)),
+    },
+    category: categories.find(category => category.id === article.category)?.name, platformNote: markup.includes('platformNote') ? platformNotes[article.category] : undefined,
     ui: usedUI(ui, articleTemplates),
     alternates: languages.map(([loc]) => loc).filter(loc => isPublished(article, loc)),
-    related: article.related.filter(slug => isPublished(articleBySlug.get(slug), locale)).map(slug => ({ slug, ...pick(tutorialCopy[slug], ['title', 'description']) })) });
+    related: (publication?.relatedGuides?.(locale, article) ?? article.related.filter(slug => isPublished(articleBySlug.get(slug), locale))).map(slug => ({ slug, ...pick(tutorialCopy[slug], ['title', 'description']) })) });
   }
   if (reader.has(`${directory}/legal.ts`)) {
    const { legal } = reader.load(`${directory}/legal.ts`);

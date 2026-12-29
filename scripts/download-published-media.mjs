@@ -38,3 +38,15 @@ export async function downloadPublishedMedia(url, {
     }
   }
 }
+
+// A TLS failure on the optional regional mirror must never result in requests to
+// that untrusted endpoint. Only the fully verified same-origin release can replace it.
+export async function loadMirrorManifest(url, download = downloadPublishedMedia) {
+  try {
+    return await download(url);
+  } catch (error) {
+    if (error.cause?.code !== 60) throw error;
+    console.warn(`::warning::TLS certificate validation failed for ${url}. Serving verified files from GitHub Pages for this build.`);
+    return null;
+  }
+}

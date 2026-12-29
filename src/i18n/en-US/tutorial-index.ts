@@ -1,8 +1,8 @@
 export const categories = [
   {
     "id": "platform",
-    "name": "Video downloads",
-    "description": "Copy a supported video link, download the media, and save it to Photos."
+    "name": "Downloads",
+    "description": "Save a video, select several posts or export YouTube captions."
   },
   {
     "id": "clipboard",
@@ -21,8 +21,8 @@ export const categories = [
   },
   {
     "id": "tools",
-    "name": "Video tools",
-    "description": "Trim, convert, join, and edit videos with step-by-step guides."
+    "name": "File tools",
+    "description": "Trim, join or convert a video, make a GIF or save the audio."
   }
 ];
 export const platformNotes: Record<string, string> = {

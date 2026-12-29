@@ -1,0 +1,9 @@
+extends: existence
+message: "Check the evidence and scope for '%s'."
+level: warning
+nonword: true
+ignorecase: true
+tokens:
+  - '百分之百|100[%％]|保证成功|绝对不会|永久有效|根本没有|无限制下载'
+  - 'guaranteed to|always succeeds|without any restrictions|all websites|funktioniert immer|garantiert verlustfrei'
+  - '必ず成功|絶対に失敗|全サイト対応'

@@ -51,9 +51,13 @@ export interface TutorialCopy {
  title: string; description: string; intro: string;
  /** Reader-facing context when a screenshot illustrates shared controls. */
  screenshotNotice?: string;
+ example?: { title: string; note: string } & (
+  | { kind: 'clipboard'; shot: 'clipboard-demo' }
+  | { kind: 'wheel' | 'gif'; shot?: never }
+ );
  overview?: {
   title: string;
-  sections: Array<Section & { link?: { label: string; href: string } }>;
+  sections: Array<Section & { illustration?: { id: string; label: string }; link?: { label: string; href: string } }>;
  };
  /** Internal editorial evidence. Never include in public page props. */
  verificationNote?: string;

@@ -7,8 +7,8 @@ require.extensions['.ts'] = (module, filename) => module._compile(ts.transpileMo
 }).outputText, filename);
 const { locales, publishedLocales, defaultLocale, localeMeta } = require('../src/i18n/locales.ts');
 const { tutorialStructure } = require('../src/content/tutorial-structure.ts');
-const { isPublishedTutorial, isPublishedTutorialIndex } = require('../src/content/publication.ts');
-process.stdout.write(JSON.stringify({ locales, publishedLocales, defaultLocale, localeMeta,
+const { guideRedirects, isPublishedTutorial, isPublishedTutorialIndex } = require('../src/content/publication.ts');
+process.stdout.write(JSON.stringify({ guideRedirects, locales, publishedLocales, defaultLocale, localeMeta,
  publishedTutorialIndexLocales: publishedLocales.filter(isPublishedTutorialIndex),
  publishedTutorialsByLocale: Object.fromEntries(
   publishedLocales.map(locale => [
@@ -16,5 +16,7 @@ process.stdout.write(JSON.stringify({ locales, publishedLocales, defaultLocale, 
    tutorialStructure.filter(article => isPublishedTutorial(article, locale)).map(article => article.slug),
   ]),
  ),
- articles: tutorialStructure.map(({ slug, screenshotsReady }) => ({ slug, screenshotsReady })),
+ articles: tutorialStructure.map(({ slug, screenshotsReady, steps }) => ({
+  slug, screenshotsReady, steps: steps.length, screenshots: steps.filter(s => s.image).length,
+ })),
 }));

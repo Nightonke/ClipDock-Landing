@@ -2,37 +2,29 @@ import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "video-to-gif-iphone": {
     "title": "Video auf dem iPhone in ein GIF umwandeln",
-    "description": "Die Apple Fotos-App kann keine echten GIF-Dateien exportieren. So wandelst du ein iPhone-Video mit ClipDock in ein kompaktes GIF um – mit optimaler Dauer, Bildrate und Breite.",
-    "intro": "Die iPhone-Fotos-App kann zwar ein Live Photo in eine Endlosschleife verwandeln, exportiert aber kein normales Video als eigenständige .gif-Datei für WhatsApp, Discord, Slack oder Foren. Mit ClipDock wandelst du Clips direkt auf dem Gerät um und steuerst Länge, Bildrate und Pixelbreite gezielt, damit das GIF scharf bleibt und nicht riesig wird.",
+    "description": "Zwei GIFs aus derselben Szene mit 360 und 540 Pixeln Breite. Vergleiche die Dateigröße und stelle auf dem iPhone Länge, Bildrate und Breite ein.",
+    "intro": "Für ein kleines GIF zählt vor allem, wie viele Bilder die Schleife enthält. Kürze den Clip bis zur eigentlichen Bewegung. Wähle dann die Breite und die Bildrate.",
     "overview": {
-      "title": "Vor dem Export: Warum GIFs groß werden und welche Werte sich bewähren",
+      "title": "Welche Einstellung spart Platz?",
       "sections": [
         {
-          "title": "Warum Apple Fotos und Kurzbefehle oft nicht reichen",
-          "text": "In der iOS-Fotos-App fehlt eine GIF-Exportfunktion komplett. Über Apple Kurzbefehle lässt sich zwar ein einfaches GIF erzeugen, aber ohne präzise Steuerung von Ausschnitt, Bildrate und Pixelbreite – die Dateien werden dort schnell unnötig groß."
+          "title": "Länge",
+          "text": "Bei 8 Bildern pro Sekunde spart jede gekürzte Sekunde acht Bilder. Schneide eine Pause am Anfang oder Ende zuerst weg."
         },
         {
-          "title": "Warum ein kurzes GIF größer sein kann als das Original-MP4",
-          "text": "Moderne iPhone-Videos nutzen H.264 oder HEVC und speichern nur Bildänderungen zwischen den Frames. Ein GIF legt dagegen jedes Einzelbild separat mit einer 256-Farben-Palette ab. Deshalb treiben zusätzliche Sekunden, hohe Breite und hohe Bildrate die Dateigröße extrem schnell nach oben – 2 bis 6 Sekunden sind in der Praxis meist ideal."
+          "title": "Breite und Bildrate",
+          "text": "Im Vergleich ändern sich beide Werte. Um ihren Einfluss einzeln zu sehen, behalte 360 Pixel bei und erhöhe nur die Bildrate von 8 auf 12 fps. Schau dir dabei die Bewegung des Rads an."
         },
         {
-          "title": "Bewährte Startwerte (kostenlos vs. VIP)",
-          "text": "Für Reaktionen und Messenger-Chats ist „Benutzerdefiniert“ mit 8 fps und 360 Pixeln Breite ein sehr guter Startwert: Das getestete 6-Sekunden-Beispiel kommt auf rund 48 Bilder bei einer Schätzung von ca. 1,2 MB. Bei schnellen Bewegungen oder App-Demos lohnen 12 fps und 540 Pixel; lehnt ein Chat die Dateigröße ab, reduziere auf 240 Pixel oder 6 fps. Über 10 Sekunden, 15/24 fps, 720 Pixel Breite sowie die Presets Klar*, Glatt* und Lang* sind VIP-Funktionen."
-        },
-        {
-          "title": "Wann ein Live Photo oder kurzes Video besser passt",
-          "text": "GIF unterstützt keinen Ton und zeigt bei Farbverläufen sichtbare Stufen. Wenn Ton erhalten bleiben soll oder die Animation nur auf iOS geteilt wird, ist ein Live Photo oder ein kurz zugeschnittenes MP4 oft die bessere Wahl.",
-          "link": {
-            "label": "Stattdessen ein Video in ein Live Photo mit Ton umwandeln",
-            "href": "/de/articles/video-to-live-photo-iphone/"
-          }
+          "title": "Größe der Datei",
+          "text": "Die beiden Größen gelten für das Rad auf ruhigem Hintergrund. Ein Video mit vielen Details kann bei denselben Einstellungen eine deutlich größere Datei ergeben."
         }
       ]
     },
     "tips": [
       {
-        "title": "Das GIF ist zu groß oder kommt nur als Standbild an",
-        "text": "Kürze zuerst die Laufzeit – zwei Sekunden weniger sparen deutlich mehr Platz als reine Qualitätsabstriche – und senke erst danach Breite oder Bildrate Schritt für Schritt. Sieht der Empfänger nur ein unbewegtes Bild, versende die Datei über „Datei teilen“ als echte GIF-Datei statt einen Screenshot zu schicken."
+        "title": "Das GIF bewegt sich im Chat nicht",
+        "text": "Öffne die gespeicherte Datei in „Fotos“. Läuft die Schleife dort, prüfe, ob der Messenger die Animation beim Senden in ein Standbild umwandelt."
       }
     ],
     "faq": [
@@ -47,59 +39,64 @@ export const copy: Record<string, TutorialCopy> = {
     ],
     "steps": [
       {
-        "title": "„Video in GIF“ in Verarbeitung öffnen",
-        "text": "Wechsle unten in ClipDock zum Tab „Verarbeitung“ (Process) und tippe auf „Video in GIF“ (Video to GIF). Die Umwandlung erfolgt lokal auf deinem iPhone oder iPad; die Beispielbilder zeigen die englischen Bedienelemente."
+        "title": "„Video in GIF“ öffnen",
+        "text": "Tippe in ClipDock unter „Verarbeitung“ auf „Video in GIF“ (Video to GIF)."
       },
       {
-        "title": "Video aus Fotos oder Dateien laden",
-        "text": "Wähle unter „Video auswählen“ (Select Video) entweder „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files). Du kannst jeden lokalen Clip direkt nutzen, ohne ihn vorher herunterzuladen."
+        "title": "Das Video laden",
+        "text": "Wähle das Video aus „Fotos“ oder „Dateien“ aus."
       },
       {
-        "title": "Die entscheidende Bewegung im Clipbereich eingrenzen",
-        "text": "Prüfe das geladene Video in der Vorschau und grenze unter „Clipbereich“ (Clip Range) genau die gewünschte Aktion ein. Im Beispiel ist „Benutzerdefiniert“ (Custom) mit einem Ausschnitt von rund 6 Sekunden gewählt.",
+        "title": "Den Ausschnitt festlegen",
+        "text": "Wähle „Benutzerdefiniert“ und stelle unter „Clipbereich“ den Anfang und das Ende ein. Der Ausschnitt im App-Bild dauert rund sechs Sekunden.",
         "sections": [
           {
-            "title": "Benutzerdefiniert vs. Voreinstellungen mit Stern",
-            "text": "Mit „Benutzerdefiniert“ stellst du alle Parameter kostenlos selbst ein. „Klar*“ (Clear*), „Glatt*“ (Smooth*) und „Lang*“ (Long*) sind VIP-Presets für mehr Schärfe, flüssigere Bewegung oder längere Clips."
+            "title": "Manuelle Auswahl",
+            "text": "Mit „Benutzerdefiniert“ stellst du die Werte selbst ein. Die mit einem Stern markierten Vorgaben erfordern VIP."
           },
           {
-            "title": "Unnötige Sekunden vorab abschneiden",
-            "text": "Ziehe beide Griffe präzise an Anfang und Ende der eigentlichen Bewegung. Startzeit, Endzeit und Gesamtdauer werden direkt darüber eingeblendet. Bis 10 Sekunden bleibt der Export kostenlos und deutlich handlicher."
+            "title": "Den Übergang prüfen",
+            "text": "Ziehe die beiden Griffe möglichst nah an die Bewegung. Prüfe, ob die Schleife am Übergang kurz stehen bleibt."
           }
         ]
       },
       {
-        "title": "Bildrate, Breite und Größenschätzung abstimmen",
-        "text": "Scrolle zu „Bildrate“ (Frame Rate), „Breite“ (Width) und der geschätzten Dateigröße, prüfe die Werte und tippe auf „Start Verarbeitung“ (Start Processing). Das Beispiel nutzt 8 fps und 360 Pixel Breite – geschätzt rund 48 Bilder und ca. 1,2 MB.",
+        "title": "Bildrate und Breite einstellen",
+        "text": "Probiere zunächst 8 fps und 360 Pixel. Prüfe die geschätzte Größe und tippe auf „Start Verarbeitung“.",
         "sections": [
           {
-            "title": "Bildrate (6 bis 24* fps)",
-            "text": "6 fps wirkt leicht abgehackt, drückt aber bei ruhigen Szenen die Dateigröße stark. 8 fps ist ein ausgewogener Standard für Reaktionen, 12 fps eignet sich besser für schnelle Bewegungen und Bildschirmaufnahmen. 15* und 24* fps erfordern VIP und erzeugen deutlich größere Dateien."
+            "title": "Die Bewegung ruckelt",
+            "text": "Erhöhe die Bildrate auf 12 fps und vergleiche denselben Ausschnitt."
           },
           {
-            "title": "Breite (240 bis 720* Pixel)",
-            "text": "360 Pixel reichen in mobilen Chats völlig aus; 540 Pixel sind sinnvoll, wenn kleiner Text im Bild lesbar bleiben soll. 720* Pixel erfordert VIP – ein Hochskalieren über die Originalauflösung hinaus bringt keine zusätzliche Schärfe."
+            "title": "Schrift ist kaum lesbar",
+            "text": "Versuche 540 Pixel Breite. Prüfe die exportierte Datei in der Größe, in der andere sie sehen werden."
           },
           {
-            "title": "Größenschätzung als Richtwert nutzen",
-            "text": "Die Bildzahl ergibt sich aus Dauer mal Bildrate (6 Sekunden × 8 fps ≈ 48 Bilder). Wie groß die fertige Datei wirklich wird, hängt zusätzlich von Bewegung und Farbvielfalt im Bild ab – prüfe bei strengen Upload-Limits daher die exportierte Datei."
+            "title": "Die Datei ist zu groß",
+            "text": "Kürze den Ausschnitt oder reduziere die Breite. Prüfe nach dem Export die tatsächliche Dateigröße."
           }
         ]
       },
       {
-        "title": "GIF sichern oder direkt teilen",
-        "text": "Sobald „Verarbeitung abgeschlossen“ (Processing Complete) erscheint, sichere die Animation über „In Fotos speichern“ (Save to Photos) oder versende sie per „Datei teilen“ (Share File) direkt an Messenger oder Dateien. „Fertig“ (Done) schließt die Ansicht ohne zu speichern.",
+        "title": "Die Schleife abspielen und speichern",
+        "text": "Lass das GIF zweimal durchlaufen. Passt der Übergang vom Ende zum Anfang, tippe auf „In Fotos speichern“.",
         "sections": []
       }
     ],
-    "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt die deutschen Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Das Beispiel exportiert mit „Benutzerdefiniert“, 8 fps und 360 Pixel Breite ein GIF von etwa 6 Sekunden. Die konkreten Werte der kostenpflichtigen Voreinstellungen wurden nicht geprüft."
+    "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt die deutschen Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Das Beispiel exportiert mit „Benutzerdefiniert“, 8 fps und 360 Pixel Breite ein GIF von etwa 6 Sekunden. Die konkreten Werte der kostenpflichtigen Voreinstellungen wurden nicht geprüft.",
+    "example": {
+      "kind": "gif",
+      "title": "Sechs Sekunden als GIF im Vergleich",
+      "note": "Beide Dateien stammen aus derselben Animation. Wir haben sie für den Vergleich mit Apple Image I/O erzeugt. Die kleinere enthält 48 Bilder, die größere 72. Tippe auf ein GIF, um es in Originalgröße zu öffnen. Die App-Bilder weiter unten zeigen einen anderen Clip."
+    }
   },
   "video-to-live-photo-iphone": {
     "title": "Video auf dem iPhone in ein Live Photo umwandeln",
     "description": "Apple Fotos kann kein Video in ein Live Photo verwandeln. So erstellst du mit ClipDock aus bis zu 3 Sekunden Video ein Live Photo samt eigenem Titelbild und Ton für Fotos.",
-    "intro": "In der Apple Fotos-App lässt sich zwar ein Live Photo als Video sichern, aber nicht umgekehrt ein gewöhnliches Video in ein Live Photo umwandeln. Mit „Video in Live Photo“ in ClipDock erzeugst du direkt auf dem iPhone aus einem kurzen Clip ein echtes Live Photo – mit frei wählbarem Standbild als Titelbild und optionalem Ton.",
+    "intro": "Wähle einen kurzen Abschnitt mit Bewegung und ein scharfes Titelbild. Halte nach dem Speichern das Bild in der Fotos-App gedrückt, um den Ausschnitt abzuspielen.",
     "overview": {
-      "title": "Vor dem Umwandeln: Dauer, Titelbild und Live Photo vs. GIF",
+      "title": "Ausschnitt und Titelbild auswählen",
       "sections": [
         {
           "title": "Live Photo vs. GIF vs. normales Video",
@@ -191,9 +188,9 @@ export const copy: Record<string, TutorialCopy> = {
   "transcode-video-iphone": {
     "title": "Video auf dem iPhone umwandeln und Dateigröße verkleinern",
     "description": "Wandle Videos auf iPhone oder iPad in MP4, MOV oder M4V um und reduziere die Dateigröße gezielt über Auflösung, Qualität, Codec und Bitrate mit ClipDock.",
-    "intro": "Ob ein heruntergeladenes Video im falschen Container steckt, WhatsApp die Datei wegen zu vieler Megabyte ablehnt oder ein älteres Gerät mit einem Format nicht klarkommt: Mit „Video transkodieren“ passt du Container, Auflösung, Qualität und Bitrate lokal auf dem iPhone an – und prüfst das Ergebnis vor dem Speichern.",
+    "intro": "Ist die Datei zum Verschicken zu groß, senke zuerst die Bitrate. Kann der Empfänger das Video nicht öffnen, prüfe das unterstützte Dateiformat und den Codec.",
     "overview": {
-      "title": "Vor dem Transkodieren: Format, Größe und Qualitätsgrenzen richtig einschätzen",
+      "title": "Welche Einstellung hilft beim Versenden?",
       "sections": [
         {
           "title": "Container (MP4, MOV, M4V) vs. Codec (H.264, HEVC*)",
@@ -298,9 +295,9 @@ export const copy: Record<string, TutorialCopy> = {
   "trim-video-iphone": {
     "title": "Video auf dem iPhone zuschneiden und den richtigen Ausschnitt behalten",
     "description": "Kürze Videos auf iPhone oder iPad in Fotos oder ClipDock: So schneidest du gezielt Anfang, Ende oder einen Mittelteil zu, vermeidest abgeschnittene Sätze und speicherst den neuen Clip.",
-    "intro": "Für einfache Kürzungen am Anfang oder Ende reicht oft schon die iPhone-Fotos-App. Sobald ein Video aber in der Dateien-App liegt, exakt auf einen Mittelteil begrenzt werden soll oder direkt in ein weiteres Werkzeug – etwa für GIF, Formatwechsel oder Rückwärtswiedergabe – wandern muss, sparst du mit „Video zuschneiden“ in ClipDock unnötige Zwischenspeicherungen.",
+    "intro": "Um den Anfang oder das Ende zu kürzen, öffne das Video in „Fotos“ und ziehe die Griffe der Zeitleiste nach innen. Für einen Clip aus „Dateien“ kannst du den Schnitt direkt in ClipDock vornehmen.",
     "overview": {
-      "title": "Vor dem Schnitt: Wann Fotos genügt und wann ClipDock praktischer ist",
+      "title": "Wann reicht die Fotos-App?",
       "sections": [
         {
           "title": "iPhone Fotos vs. ClipDock „Video zuschneiden“",
@@ -387,9 +384,9 @@ export const copy: Record<string, TutorialCopy> = {
   "join-videos-iphone": {
     "title": "Mehrere Videos auf dem iPhone zu einem Clip zusammenfügen",
     "description": "Verbinde auf iPhone oder iPad mehrere Clips der Reihe nach mit „Videos zusammenfügen“ in ClipDock: Hauptvideo wählen, weitere Clips anhängen, sortieren und nahtlos speichern.",
-    "intro": "Die Apple Fotos-App kann einzelne Clips zwar kürzen, verbindet aber keine mehreren Videos hintereinander zu einer einzigen Datei – dafür müsste man sonst extra iMovie einrichten. Mit „Videos zusammenfügen“ (Stitch Videos) in ClipDock fügst du Reiseaufnahmen, einzelne Erklärungen oder getrennt zugeschnittene Abschnitte direkt auf dem Gerät aneinander.",
+    "intro": "Ordne die Clips in der gewünschten Reihenfolge an. Prüfe am Übergang zwischen Hoch- und Querformat, ob Personen oder Untertitel am Rand abgeschnitten werden.",
     "overview": {
-      "title": "Vor dem Zusammenfügen: Reihenfolge, Seitenverhältnis und bekannte Grenzen",
+      "title": "Hochformat und Querformat kombinieren",
       "sections": [
         {
           "title": "Hauptvideo vs. angehängte Liste – warum „2 Clips hinzugefügt“ drei Videos ergibt",
@@ -694,9 +691,9 @@ export const copy: Record<string, TutorialCopy> = {
   "resize-video-iphone": {
     "title": "Video-Seitenverhältnis auf dem iPhone ändern (1:1, 9:16, 16:9)",
     "description": "Passe Videos auf iPhone oder iPad für Reels, Shorts, Feeds oder YouTube an. Vergleiche „Anpassen“ mit Rändern gegen „Füllausschnitt“ ohne Balken und wähle das passende Canvas-Verhältnis.",
-    "intro": "Die iPhone-Fotos-App kann Videos nur enger beschneiden – dabei gehen bei Querformat-Clips in 9:16 oder 1:1 oft Gesichter oder Untertitel am Rand verloren. Mit „Größe/Leinwand ändern“ in ClipDock wählst du ein festes Seitenverhältnis und entscheidest gezielt, ob das komplette Bild mit Rändern erhalten bleibt („Anpassen“) oder die Leinwand randlos gefüllt wird („Füllausschnitt“).",
+    "intro": "Wähle für ein Hochkantvideo etwa 9:16. Soll bei einer breiten Aufnahme der ganze Bildausschnitt sichtbar bleiben, verkleinere das Video auf der Leinwand.",
     "overview": {
-      "title": "Vor dem Export: Bildverhältnis, Beschnitt und Auflösung richtig wählen",
+      "title": "Welches Seitenverhältnis passt?",
       "sections": [
         {
           "title": "Was Apple Fotos nicht bietet: vollständiges Bild auf neuer Leinwand",
@@ -801,9 +798,9 @@ export const copy: Record<string, TutorialCopy> = {
   "rotate-video-iphone": {
     "title": "Video auf dem iPhone drehen (90° oder 180° korrigieren)",
     "description": "Steht eine iPhone-Aufnahme seitlich oder auf dem Kopf? So drehst du Videos mit ClipDock um 90° nach rechts, 90° nach links oder 180°, prüfst die Vorschau und speicherst sie dauerhaft.",
-    "intro": "Wenn die Ausrichtungssperre beim Filmen aktiv war oder eine Halterung über Kopf hing, landet ein Video schnell um 90° gekippt oder kopfstehend auf dem iPhone. Mit „Video drehen“ in ClipDock richtest du Aufnahmen aus Fotos oder Dateien lokal auf dem Gerät richtig auf – inklusive Vorschau vor dem Speichern.",
+    "intro": "Zeigt der Kopf im Bild nach links, drehe das Video um 90° nach rechts. Steht das ganze Bild auf dem Kopf, wähle 180°.",
     "overview": {
-      "title": "Vor dem Drehen: Winkel wählen und Drehen nicht mit Spiegeln verwechseln",
+      "title": "Nach links oder rechts drehen?",
       "sections": [
         {
           "title": "Drehen oder Spiegeln – woran erkennst du den Unterschied?",
@@ -979,92 +976,85 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "reverse-video-iphone": {
     "title": "Video auf dem iPhone rückwärts abspielen und speichern",
-    "description": "Weder Apple Fotos noch iMovie für iOS bieten eine Rückwärts-Funktion. So drehst du ein Video auf dem iPhone lokal mit ClipDock um, wählst den Tonmodus und speicherst es in Fotos.",
-    "intro": "Wer in der Apple Fotos-App oder in iMovie auf dem iPhone vergeblich nach „Rückwärts abspielen“ sucht, hat keinen Schalter übersehen: Beide Apple-Apps bieten diese Funktion auf iOS nicht an. Mit ClipDock kehrst du Videos direkt auf dem iPhone oder iPad um und entscheidest getrennt, ob der Ton stumm bleibt, vorwärts weiterläuft oder ebenfalls rückwärts abgespielt wird.",
+    "description": "Ein Clip vorwärts und rückwärts im Vergleich. So kehrst du ein Video auf dem iPhone um und entscheidest, was mit dem Ton passiert.",
+    "intro": "Beim Rückwärtsvideo wird das letzte Bild zum ersten. Schneide deshalb zuerst das Ende ab, falls du beim Stoppen der Aufnahme die Kamera gesenkt hast. Öffne dann in ClipDock „Verarbeitung“ → „Video umkehren“.",
     "overview": {
-      "title": "So gelingt ein sauberes Rückwärts-Video beim ersten Versuch",
+      "title": "Was soll mit dem Ton passieren?",
       "sections": [
         {
-          "title": "Warum Fotos und iMovie auf dem iPhone nicht rückwärts exportieren",
-          "text": "Apple Fotos kann Clips kürzen, drehen und horizontal spiegeln; iMovie kennt den Rückwärts-Effekt nur in der Mac-Version, nicht auf iPhone oder iPad. Da alle Einzelbilder vom Ende her neu kodiert werden müssen, brauchst du auf iOS ein eigenes Werkzeug."
+          "title": "Sprache verständlich lassen",
+          "text": "Mit „Audio behalten“ läuft der Ton vorwärts. Die Worte bleiben verständlich, passen aber nicht mehr zu den Lippenbewegungen."
         },
         {
-          "title": "Wackelige Enden vor dem Umkehren wegschneiden",
-          "text": "Beim Umkehren wird die allerletzte Sekunde der Originalaufnahme zum ersten Bild des neuen Videos. Senkst du am Ende das iPhone ab, startet dein Rückwärts-Clip genau mit diesem Verwackler. Schneide den Clip vorher auf die eigentliche 3-bis-10-Sekunden-Aktion zu – das spart außerdem Verarbeitungszeit.",
-          "link": {
-            "label": "Video vor dem Umkehren kurz zuschneiden",
-            "href": "/de/articles/trim-video-iphone/"
-          }
+          "title": "Geräusche umkehren",
+          "text": "Mit „Umgekehrtes Audio“ laufen Bild und Ton rückwärts. Das fällt besonders bei kurzen Geräuschen wie einem Klatschen auf."
         },
         {
-          "title": "Stummschalten, Originalton behalten oder umkehren?",
-          "text": "„Stummschalten“ (im Beispiel unten praktisch getestet) ist meistens die beste Wahl, wenn du den Clip später in Reels oder TikTok mit Musik unterlegst – rückwärts abgespielte Sprache klingt fast immer unverständlich. „Audio behalten“ lässt Originalmusik oder Kommentar vorwärts weiterlaufen, während „Umgekehrtes Audio“ auch den Ton umdreht. Da im Beispiel stumm exportiert wurde, höre bei den beiden Tonmodi das Ergebnis vor dem Speichern kurz an."
-        },
-        {
-          "title": "Umkehren ist nicht dasselbe wie Spiegeln oder Drehen",
-          "text": "„Video umkehren“ ändert die Zeitrichtung: Im 6-Sekunden-Beispiel beginnt die Aufnahme ursprünglich am Meer und endet mit Personen im Freien – nach dem Umkehren startet sie im Freien und läuft zurück zum Meer. Steht das Bild nur seitlich oder seitenverkehrt, nutze stattdessen „Video spiegeln“ oder „Video drehen“.",
-          "link": {
-            "label": "Stattdessen ein Video horizontal spiegeln",
-            "href": "/de/articles/mirror-video-iphone/"
-          }
+          "title": "Ohne Ton speichern",
+          "text": "In den App-Bildern unten ist „Stummschalten“ gewählt. Das Ergebnis enthält dann keinen Ton."
         }
       ]
     },
     "tips": [
       {
-        "title": "Das Rückwärts-Video beginnt mit einem Verwackler",
-        "text": "Das ursprüngliche Ende wird beim Umkehren zum Startbild. Kürze mit „Video zuschneiden“ zuerst den Moment weg, in dem du die Aufnahme gestoppt hast, und kehre erst danach den sauberen Ausschnitt um."
+        "title": "Der Clip beginnt mit einer Pause",
+        "text": "Spiele die letzten Sekunden des Originals ab. Steht das Bild dort still, kürze die Aufnahme vor dem Umkehren bis zur letzten Bewegung."
       }
     ],
     "faq": [
       {
-        "question": "Kann man ein Video direkt in der iPhone-Fotos-App rückwärts abspielen?",
-        "answer": "Nein. Die Fotos-App kann Videos schneiden, drehen und spiegeln oder ein Live Photo als „Abpraller“ wiedergeben, exportiert aber kein normales Video komplett rückwärts."
+        "question": "Wie tausche ich nur links und rechts?",
+        "answer": "Öffne „Video spiegeln“. Dabei bleibt die Reihenfolge der Bilder erhalten."
       },
       {
-        "question": "Warum hat mein rückwärts laufendes Video keinen Ton?",
-        "answer": "Im Beispiel ist „Stummschalten“ aktiv, damit rückwärts abgespielte Sprache nicht störend klingt. Wähle vor „Start Verarbeitung“ stattdessen „Audio behalten“ oder „Umgekehrtes Audio“ und prüfe den Export beim Abspielen."
+        "question": "Warum fehlt der Ton?",
+        "answer": "Prüfe zuerst den Originalclip. Hat er Ton, exportiere erneut mit „Audio behalten“ oder „Umgekehrtes Audio“."
       }
     ],
     "steps": [
       {
-        "title": "„Video umkehren“ in Verarbeitung öffnen",
-        "text": "Öffne in ClipDock unten den Tab „Verarbeitung“ (Process) und tippe auf „Video umkehren“ (Reverse Video). Die Berechnung läuft offline direkt auf dem iPhone oder iPad; die Screenshots zeigen die englischen Beschriftungen."
+        "title": "„Video umkehren“ öffnen",
+        "text": "Tippe unten auf „Verarbeitung“ (Process) und wähle „Video umkehren“ (Reverse Video)."
       },
       {
-        "title": "Clip aus Fotos oder Dateien auswählen",
-        "text": "Tippe auf „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files) und lade dein Quellvideo. Eigene Kameraaufnahmen lassen sich direkt ohne vorherigen Download bearbeiten."
+        "title": "Den Clip auswählen",
+        "text": "Tippe auf „Aus Fotos auswählen“ oder „Aus Dateien auswählen“, je nachdem, wo dein Video liegt."
       },
       {
-        "title": "Tonmodus wählen und Verarbeitung starten",
-        "text": "Wähle unter „Sound“ zwischen „Stummschalten“ (Mute), „Audio behalten“ (Keep Audio) und „Umgekehrtes Audio“ (Reverse Audio) und tippe auf „Start Verarbeitung“ (Start Processing). Das Beispiel verwendet „Stummschalten“.",
+        "title": "Den Ton einstellen",
+        "text": "Wähle unter „Sound“ die passende Option und tippe auf „Start Verarbeitung“ (Start Processing).",
         "sections": [
           {
-            "title": "Wann „Stummschalten“ am saubersten wirkt",
-            "text": "Ideal für rein visuelle Rückwärts-Effekte oder Clips, denen du später Musik hinzufügst. Rückwärts laufende Stimmen oder Windgeräusche wirken meist eher störend."
+            "title": "Stummes Video",
+            "text": "Wähle „Stummschalten“ (Mute), wenn du später eine neue Tonspur hinzufügen möchtest."
           },
           {
-            "title": "Wann „Audio behalten“ oder „Umgekehrtes Audio“ passt",
-            "text": "„Audio behalten“ belässt Sprache oder Musik in normaler Richtung, während das Bild zurückspult. „Umgekehrtes Audio“ dreht Geräusche wie Wasser oder Schritte für surreale Effekte mit um – kontrolliere das Ergebnis mit eingeschaltetem Ton."
+            "title": "Video mit Ton",
+            "text": "Im englischen Menü heißt die normale Tonspur „Keep Audio“. Für Ton in umgekehrter Richtung wählst du „Reverse Audio“."
           }
         ]
       },
       {
-        "title": "Startbild prüfen und Rückwärts-Clip speichern",
-        "text": "Spiele das Ergebnis ab und prüfe, ob der frühere Schlussmoment sauber am Anfang steht und die Bewegung flüssig rückwärts läuft.",
+        "title": "Den Anfang prüfen und speichern",
+        "text": "Spiele das Ergebnis ab. Siehst du zuerst das Ende deiner Aufnahme? Höre auch kurz in den Clip hinein, falls du den Ton behalten hast.",
         "sections": [
           {
-            "title": "Als neues Video in Fotos sichern",
-            "text": "Tippe auf „In Fotos speichern“ (Save to Photos) und erlaube beim ersten Mal den Zugriff auf die Mediathek. Dein Originalvideo bleibt unverändert erhalten; der umgekehrte Clip wird als neue Datei abgelegt."
+            "title": "In Fotos sichern",
+            "text": "Tippe auf „In Fotos speichern“ und erlaube bei Bedarf den Zugriff."
           },
           {
-            "title": "Direkt weiterbearbeiten oder teilen",
-            "text": "Über „Verarbeitung fortsetzen“ (Keep Processing) schickst du das Ergebnis ohne Zwischenspeichern direkt weiter an „Video zuschneiden“, „Video drehen“ oder „Video in GIF“. „Datei teilen“ (Share File) öffnet das iOS-Teilen-Menü; „Fertig“ (Done) schließt die Ansicht ohne zu speichern."
+            "title": "Eine weitere Änderung vornehmen",
+            "text": "Mit „Verarbeitung fortsetzen“ kannst du etwa den neuen Anfang kürzen. „Datei teilen“ öffnet das Teilen-Menü."
           }
         ]
       }
     ],
-    "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Nur „Stummschalten“ wurde praktisch geprüft; das Ergebnis beginnt am Ende des Originals. „Audio behalten“ und „Umgekehrtes Audio“ wurden nicht geprüft."
+    "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Nur „Stummschalten“ wurde praktisch geprüft; das Ergebnis beginnt am Ende des Originals. „Audio behalten“ und „Umgekehrtes Audio“ wurden nicht geprüft.",
+    "example": {
+      "kind": "wheel",
+      "title": "In welche Richtung rollt das Rad?",
+      "note": "Starte beide Clips nacheinander. Im Original rollt das Rad von 1 nach 5, in der zweiten Fassung von 5 nach 1. Für diesen Vergleich haben wir die 144 Bilder der sechs Sekunden langen Animation in umgekehrter Reihenfolge ausgegeben. Beide Beispiele sind stumm."
+    }
   },
   "change-video-speed-iphone": {
     "title": "Ein Video schneller oder langsamer abspielen",
@@ -1339,9 +1329,9 @@ export const copy: Record<string, TutorialCopy> = {
   "extract-audio-iphone": {
     "title": "Tonspur aus einem iPhone-Video als M4A extrahieren",
     "description": "Apple Fotos kann keinen Ton als separate Audiodatei exportieren. Ziehe mit ClipDock direkt auf iPhone oder iPad die Tonspur als .m4a aus jedem Video und sichere sie in Dateien.",
-    "intro": "In der Apple Fotos-App lässt sich ein Video zwar stummschalten, aber nicht als reine Audiodatei für Sprachmemos, GarageBand, Lernnotizen oder Podcasts herausziehen. Mit „Audio extrahieren“ in ClipDock löst du die Tonspur jedes Videos aus Fotos oder „Dateien“ mit einem Fingertipp als saubere .m4a-Datei heraus.",
+    "intro": "Wähle die Aufnahme aus und spiele die extrahierte Tonspur kurz ab. Über „In Dateien sichern“ legst du fest, in welchem Ordner die M4A-Datei landet.",
     "overview": {
-      "title": "Vor der Extraktion: .m4a-Format, Speicherort und Ausschnitte",
+      "title": "Wo liegt die fertige Audiodatei?",
       "sections": [
         {
           "title": "Warum Fotos keinen Ton exportiert – und ClipDock direkt .m4a liefert",

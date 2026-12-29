@@ -65,7 +65,7 @@ export const ui: SiteUI = {
   "toolCount": "Anleitungen für {count} Video-Werkzeuge: von der Auswahl der Medien bis zum gespeicherten Ergebnis.",
   "indexTitle": "Anleitungen für Downloads, Untertitel und Videos | ClipDock",
   "indexDescription": "Lade Videos auf iPhone und iPad herunter: durch Kopieren oder aus Profilen und Playlists. Extrahiere YouTube-Untertitel und Audio, erstelle Live Photos und füge Videos zusammen.",
-  "indexHeading": "Videos laden, speichern und bearbeiten",
-  "indexIntro": "Lade einzelne Videos oder mehrere Beiträge auf iPhone und iPad, extrahiere YouTube-Untertitel und bearbeite deine Medien für den nächsten Einsatz.",
+  "indexHeading": "Anleitungen für iPhone und iPad",
+  "indexIntro": "Hast du einen Link, beginne bei den Downloads. Liegt das Video schon in „Fotos“ oder „Dateien“, wähle das passende Werkzeug.",
   "categories": "Kategorien",
 };

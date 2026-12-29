@@ -3,9 +3,9 @@ export const copy: Record<string, TutorialCopy> = {
   "video-to-gif-iphone": {
     "title": "How to convert a video to GIF on iPhone and iPad",
     "description": "Apple Photos cannot export standalone GIFs. Learn how to turn a short iPhone clip into a lightweight GIF in ClipDock with the right length, frame rate, and width.",
-    "intro": "iPhone Photos can loop a Live Photo inside your library, but it will not export a regular video as a standalone .gif file for Discord, Slack, forums, or chat apps. ClipDock converts clips directly on your device and lets you control clip length, frame rate, and pixel width so the GIF stays sharp without ballooning in size.",
+    "intro": "Choose the shortest part of the clip that shows the whole movement. A six-second loop at 8 fps uses 48 frames. To make a smaller GIF, cut any pause at the beginning or end.",
     "overview": {
-      "title": "Before you export: why GIFs get large and which settings to pick",
+      "title": "How many frames will you export?",
       "sections": [
         {
           "title": "Why Photos and Shortcuts fall short",
@@ -189,9 +189,9 @@ export const copy: Record<string, TutorialCopy> = {
   "transcode-video-iphone": {
     "title": "How to convert and compress videos on iPhone and iPad",
     "description": "Apple Photos has no video format or bitrate converter. Transcode MP4, MOV, or M4V clips locally on iPhone with ClipDock—balance H.264/HEVC, resolution, quality, and sound.",
-    "intro": "Apple Photos saves camera clips as MOV/HEVC and offers no built-in way to convert containers to universal MP4 or dial down resolution and bitrate for smaller uploads. ClipDock’s Transcode Video runs offline on your iPhone or iPad, letting you pick the container, codec, resolution, and quality preset—or strip audio—before saving a separate copy.",
+    "intro": "If a file is too large to send, try lowering the bitrate. If the recipient can’t play it, check which container and codec their player accepts before converting the clip.",
     "overview": {
-      "title": "Before you transcode: container vs. codec vs. bitrate (and free vs. VIP)",
+      "title": "What needs to change?",
       "sections": [
         {
           "title": "Container (MP4, MOV, M4V) vs. Codec (H.264, HEVC*)",
@@ -385,9 +385,9 @@ export const copy: Record<string, TutorialCopy> = {
   "join-videos-iphone": {
     "title": "How to join several videos on iPhone and iPad",
     "description": "Apple Photos cannot merge multiple clips into one video. Combine videos sequentially on iPhone with ClipDock’s Stitch Videos—set clip order, check dimensions and audio, and save to Photos.",
-    "intro": "Apple’s Photos app lets you trim a single clip, but it has no built-in way to merge several recordings into one continuous video. ClipDock’s Stitch Videos combines clips from Photos, Files, or Downloads straight on your device—putting your chosen main video first and letting you reorder every clip appended after it.",
+    "intro": "Arrange the clips in playback order. If one is vertical and the next is horizontal, preview the cut and check what happens to the edges of the frame.",
     "overview": {
-      "title": "Before you stitch: clip order, aspect ratio, duration, and audio",
+      "title": "Mixing portrait and landscape clips",
       "sections": [
         {
           "title": "How Stitch Videos orders your clips (Main + appended list)",
@@ -692,7 +692,7 @@ export const copy: Record<string, TutorialCopy> = {
   "resize-video-iphone": {
     "title": "How to change video aspect ratio and canvas on iPhone and iPad",
     "description": "Change a video’s aspect ratio on iPhone or iPad. Compare Fit and Fill, keep the full picture with borders, and distinguish canvas size from pixel resolution.",
-    "intro": "To change the shape of a video, choose a canvas ratio and decide whether to keep the whole picture or crop its edges. ClipDock’s Resize / Canvas tool accepts videos from Photos or Files. You do not need to download them through ClipDock first.",
+    "intro": "To fit a wide video into a portrait post, start with a 9:16 canvas. Check the edges for cropped faces or captions before exporting.",
     "tips": [
       {
         "title": "Decide whether edge cropping is acceptable",
@@ -767,7 +767,7 @@ export const copy: Record<string, TutorialCopy> = {
     ],
     "exampleNote": "Screenshots use the English app interface on an iPhone 17 Pro Max simulator running iOS 26.0. Example settings and access limits refer to that version. The example exported a 1:1 canvas using Fit and a black background. Paid blur and multi-panel modes were not export-tested.",
     "overview": {
-      "title": "Choose the canvas before you export",
+      "title": "Fill the screen or keep the edges?",
       "sections": [
         {
           "title": "Aspect ratio and resolution answer different questions",
@@ -799,9 +799,9 @@ export const copy: Record<string, TutorialCopy> = {
   "rotate-video-iphone": {
     "title": "How to rotate videos on iPhone and iPad",
     "description": "Fix a sideways or upside-down video from Photos, Files, or downloads on iPhone and iPad. Turn clips 90° or 180° locally in ClipDock and save a properly oriented copy.",
-    "intro": "Orientation lock or starting a recording before your iPhone settles can leave a clip stuck sideways or upside down. While Apple Photos can rotate clips already in your library, ClipDock lets you rotate recordings stored in Files or downloaded videos directly—and chain straight into resizing, trimming, or compression without exporting twice.",
+    "intro": "Look at the top of the subject’s head. If it points left, rotate the frame 90° to the right. If it points down, choose 180°.",
     "overview": {
-      "title": "Rotate vs. Mirror vs. Canvas: fixing orientation without unexpected bars",
+      "title": "Which way should the frame turn?",
       "sections": [
         {
           "title": "When to use ClipDock instead of Apple Photos",
@@ -977,9 +977,9 @@ export const copy: Record<string, TutorialCopy> = {
   "reverse-video-iphone": {
     "title": "How to reverse a video on iPhone and iPad",
     "description": "Apple Photos and iMovie for iOS cannot play a video backward. Reverse any iPhone clip locally in ClipDock, pick the right audio mode, and save it to Photos.",
-    "intro": "If you searched Apple Photos or iMovie on your iPhone for a Reverse button and came up empty, you did not miss a hidden menu—neither app includes video reversal on iOS. ClipDock reverses local clips right on your iPhone or iPad and lets you mute, keep, or reverse the soundtrack separately.",
+    "intro": "The final frame becomes the first when you reverse a clip. Trim off the moment you put the phone down, then decide whether the sound should run forward, play backward or stay muted.",
     "overview": {
-      "title": "How to get a clean backward clip on the first try",
+      "title": "What happens to the audio?",
       "sections": [
         {
           "title": "Why you cannot reverse a video in iPhone Photos or iMovie",
@@ -1336,9 +1336,9 @@ export const copy: Record<string, TutorialCopy> = {
   "extract-audio-iphone": {
     "title": "How to extract audio from a video on iPhone and iPad",
     "description": "Apple Photos cannot export audio-only tracks from a video. Pull the sound from any iPhone or iPad video as a clean M4A file in ClipDock and save it to Files.",
-    "intro": "Apple Photos lets you mute a video, yet offers no built-in way to save its soundtrack as an audio file for Voice Memos, GarageBand, podcasts, or study notes. ClipDock’s Extract Audio pulls the sound track straight from any video in Photos or Files into a native .m4a file in one tap.",
+    "intro": "Select the video in Extract Audio. Play the result before saving the audio file to Files so you can check that it starts and ends where you expect.",
     "overview": {
-      "title": "Format, storage destination, and prep before extracting audio",
+      "title": "Where to save the audio file",
       "sections": [
         {
           "title": "Why Photos cannot save audio—and why ClipDock exports .m4a",

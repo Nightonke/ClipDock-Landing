@@ -1,8 +1,8 @@
 export const categories = [
   {
     "id": "platform",
-    "name": "サイト別に保存",
-    "description": "共有リンクから、必要な動画をデバイスに保存。"
+    "name": "ダウンロード",
+    "description": "動画の保存、一括ダウンロード、YouTube字幕の書き出し。"
   },
   {
     "id": "clipboard",
@@ -21,8 +21,8 @@ export const categories = [
   },
   {
     "id": "tools",
-    "name": "動画の加工",
-    "description": "トリミングや形式変換から、音声、キャンバス、組み合わせの効果まで、18種類のツール。"
+    "name": "ファイルの編集",
+    "description": "動画の切り取り、結合、形式の変換、GIFの作成。"
   }
 ];
 export const platformNotes: Record<string, string> = {

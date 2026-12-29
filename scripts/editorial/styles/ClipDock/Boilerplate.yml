@@ -1,0 +1,10 @@
+extends: existence
+message: "Replace '%s' with a specific action or result."
+level: warning
+nonword: true
+ignorecase: true
+tokens:
+  - '轻松搞定|一键搞定|一键解锁|事半功倍|再也不用|先避开这|先把这 [0-9]+ 件事|本文将带你'
+  - 'unlock the power of|seamlessly|in just a few clicks|in this comprehensive guide|game.changer'
+  - 'im Handumdrehen|kinderleicht|in diesem umfassenden Leitfaden'
+  - '完全攻略|たったの数秒で|知っておきたい[0-9]つの'

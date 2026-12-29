@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
-import { downloadPublishedMedia } from './download-published-media.mjs';
+import { downloadPublishedMedia, loadMirrorManifest } from './download-published-media.mjs';
 
 const sha256 = data => createHash('sha256').update(data).digest('hex');
 
@@ -42,10 +42,19 @@ const staged = JSON.parse(await readFile(new URL('../.deploy/media-manifest.json
 if (!config.mediaBaseUrl.endsWith(`/releases/${staged.release}`)) {
   throw new Error(`Media changed to release ${staged.release}. Publish and verify the new media release, then update deployment.json before publishing pages.`);
 }
+let mediaBase = config.mediaBaseUrl;
 const origins = [config.mediaBaseUrl];
 if (config.tencentOrigin) origins.push(`${config.tencentOrigin}/releases/${staged.release}`);
 for (const base of origins) {
-  const published = JSON.parse(await downloadPublishedMedia(`${base}/manifest.json`));
+  const url = `${base}/manifest.json`;
+  const data = base === config.mediaBaseUrl ? await downloadPublishedMedia(url) : await loadMirrorManifest(url);
+  if (!data) {
+    // Regional redirects happen at the CDN, so even the primary URL can reach the broken mirror.
+    // Publish only same-origin URLs and verify the entire deployed copy below.
+    mediaBase = '';
+    break;
+  }
+  const published = JSON.parse(data);
   if (published.release !== staged.release || published.files.length !== staged.files.length) throw new Error(`Media manifest mismatch at ${base}`);
   const byPath = new Map(published.files.map(file => [file.path, file]));
   for (const file of staged.files) {
@@ -53,7 +62,15 @@ for (const base of origins) {
   }
   console.log(`Confirmed ${published.files.length} published assets at ${base}`);
 }
-execFileSync('npm', ['run', 'build'], { stdio: 'inherit', env: { ...process.env, PUBLIC_MEDIA_BASE_URL: config.mediaBaseUrl } });
+execFileSync('npm', ['run', 'build'], { stdio: 'inherit', env: { ...process.env, PUBLIC_MEDIA_BASE_URL: mediaBase } });
+if (!mediaBase) {
+  for (const file of staged.files) {
+    if (sha256(await readFile(path.join('dist/assets', file.path))) !== file.sha256) {
+      throw new Error('Same-origin asset mismatch: ' + file.path);
+    }
+  }
+  console.log(`Verified ${staged.files.length} same-origin assets in dist/assets`);
+}
 execFileSync('python3', ['scripts/verify-site.py'], { stdio: 'inherit' });
 
 execFileSync('python3', ['scripts/verify-locales.py'], { stdio: 'inherit' });

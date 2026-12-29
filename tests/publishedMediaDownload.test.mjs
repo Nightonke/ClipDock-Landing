@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:net';
 import { once } from 'node:events';
-import { downloadPublishedMedia } from '../scripts/download-published-media.mjs';
+import { downloadPublishedMedia, loadMirrorManifest } from '../scripts/download-published-media.mjs';
 
 async function serve(t, respond) {
   let requests = 0;
@@ -83,4 +83,11 @@ test('a stalled response times out and consumes the bounded retry budget', async
   const endpoint = await serve(t, () => {});
   await assert.rejects(downloadPublishedMedia(endpoint.url, { ...options, maxTime: 0.1 }), /after 4 attempt\(s\): curl 28/);
   assert.equal(endpoint.count(), 4);
+});
+
+test('a mirror certificate failure switches to same-origin files without retrying insecurely', async () => {
+  const fail = code => async () => { throw new Error('download', { cause: { code } }); };
+  assert.equal(await loadMirrorManifest('https://example.invalid', fail(60)), null);
+  await assert.rejects(loadMirrorManifest('https://example.invalid', fail(22)), /download/);
+  assert.equal(await loadMirrorManifest('mirror', async () => 'manifest'), 'manifest');
 });

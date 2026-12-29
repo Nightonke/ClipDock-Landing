@@ -1,8 +1,8 @@
 export const categories = [
   {
     "id": "platform",
-    "name": "Downloads nach Plattform",
-    "description": "Speichere Videos auf deinem Gerät – ausgehend vom Freigabelink."
+    "name": "Downloads",
+    "description": "Einzelne Videos laden, Folgen auswählen oder YouTube-Untertitel speichern."
   },
   {
     "id": "clipboard",
@@ -21,8 +21,8 @@ export const categories = [
   },
   {
     "id": "tools",
-    "name": "Videos bearbeiten",
-    "description": "18 Video-Werkzeuge: zuschneiden, transkodieren, Ton und Leinwand anpassen oder Clips kombinieren."
+    "name": "Dateien bearbeiten",
+    "description": "Videos schneiden, verbinden, umwandeln oder als GIF speichern."
   }
 ];
 export const platformNotes: Record<string, string> = {

@@ -34,8 +34,10 @@ class Page(HTMLParser):
         self.h1 = 0
         self.step_ids = []
         self.screenshots = 0
+        self.illustration = False
         self.metadata = []
         self.redirect = False
+        self.refresh = ''
         self.noindex = False
         self.feed(path.read_text())
 
@@ -45,7 +47,9 @@ class Page(HTMLParser):
             self.lang = attrs.get('lang', '')
             self.direction = attrs.get('dir', '')
         if tag == 'meta' and attrs.get('property') == 'og:locale': self.og_locale = attrs.get('content', '')
-        if tag == 'meta' and attrs.get('http-equiv', '').lower() == 'refresh': self.redirect = True
+        if tag == 'meta' and attrs.get('http-equiv', '').lower() == 'refresh':
+            self.redirect = True
+            self.refresh = attrs.get('content', '')
         if tag == 'meta' and attrs.get('name', '').lower() in ('robots', 'googlebot') and 'noindex' in attrs.get('content', '').lower(): self.noindex = True
         if tag == 'link' and attrs.get('rel') == 'canonical': self.canonical = attrs['href']
         if tag == 'link' and attrs.get('rel') == 'alternate' and 'hreflang' in attrs:
@@ -54,7 +58,8 @@ class Page(HTMLParser):
         if tag in ('script', 'style'): self.skip = True
         if tag == 'h1': self.h1 += 1
         if tag == 'section' and attrs.get('id', '').startswith('step-'): self.step_ids.append(attrs['id'])
-        if tag == 'figure' and 'tutorial-shot' in attrs.get('class', '').split(): self.screenshots += 1
+        if tag == 'details' and 'guide-example-shot' in attrs.get('class', '').split(): self.illustration = True
+        if not self.illustration and tag == 'figure' and 'tutorial-shot' in attrs.get('class', '').split(): self.screenshots += 1
         if tag == 'meta' and attrs.get('name') == 'description': self.metadata.append(attrs.get('content', ''))
         if self.main:
             self.text.extend(attrs.get(key, '') for key in ('alt', 'aria-label', 'data-failed', 'data-title', 'data-description'))
@@ -64,6 +69,7 @@ class Page(HTMLParser):
                     self.link_languages[attrs.get('href', '')] = attrs['hreflang']
 
     def handle_endtag(self, tag):
+        if tag == "details": self.illustration = False
         if tag == 'main': self.main = False
         if tag in ('script', 'style'): self.skip = False
 
@@ -108,6 +114,15 @@ for locale in PUBLISHED:
         if page is None:
             errors.append(f'{route}: required localized page missing')
             continue
+        destination = REGISTRY['guideRedirects'].get(locale, {}).get(suffix.removeprefix('articles/'))
+        if destination:
+            target = 'https://clipdock.video' + localized(locale, 'articles/' + destination)
+            if (not page.redirect or page.refresh != '0;url=' + target or page.canonical != target
+                    or page.alternates or destination not in REGISTRY['publishedTutorialsByLocale'][locale]):
+                errors.append(f'{route}: invalid permanent move to {target}')
+            continue
+        if page.redirect:
+            errors.append(f'{route}: unexpected redirect')
         if (page.lang, page.direction, page.og_locale) != (META[locale]['htmlLang'], META[locale]['dir'], META[locale]['ogLocale']):
             errors.append(f'{route}: incorrect lang, dir or OG locale')
         if urlparse(page.canonical).path != route or not page.canonical.startswith('https://'):
@@ -129,9 +144,10 @@ for locale in PUBLISHED:
             errors.append(f'{route}: incomplete or incorrect hreflang set')
         if any(not href.startswith('https://') for href in page.alternates.values()):
             errors.append(f'{route}: hreflang URL must be absolute')
-        source = pages.get(localized(DEFAULT, suffix))
-        if source and (page.step_ids, page.screenshots) != (source.step_ids, source.screenshots):
-            errors.append(f'{route}: incomplete steps or screenshots')
+        if suffix.startswith('articles/'):
+            expected_steps = [f'step-{n + 1}' for n in range(article['steps'])]
+            if page.step_ids != expected_steps or page.screenshots != article['screenshots']:
+                errors.append(f'{route}: incomplete steps or screenshots')
         for link in page.links:
             target = pages.get(urlparse(link).path)
             if target and target.lang and target.lang != page.lang:

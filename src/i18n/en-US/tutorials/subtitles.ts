@@ -3,9 +3,9 @@ export const copy: Record<string, TutorialCopy> = {
   "extract-youtube-subtitles-iphone": {
     "title": "How to extract YouTube subtitles and captions on iPhone and iPad",
     "description": "Download existing YouTube caption tracks as SRT, VTT, TTML, or JSON3 files on iPhone or iPad with ClipDock. Select languages, pick a format, and save to Files.",
-    "intro": "Copying transcript lines manually out of YouTube’s description pane loses timestamps and breaks formatting. When a YouTube video already carries creator-uploaded or auto-generated subtitles, ClipDock extracts those caption tracks straight from the video URL so you can export clean SRT or VTT files to Apple Files or share them to an editor.",
+    "intro": "Paste the YouTube link in Extract → Subtitles. Check which languages appear and whether the track was generated automatically. Choose SRT or VTT to keep the timestamps.",
     "overview": {
-      "title": "Before you extract: caption formats, auto-generated tracks, and limits",
+      "title": "Choose a language and file type",
       "sections": [
         {
           "title": "Subtitle track files (SRT/VTT) vs. burned-in video captions",

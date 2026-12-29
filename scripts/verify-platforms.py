@@ -58,9 +58,9 @@ for locale in LOCALES:
     require(home.qr and f'{prefix}/download/' in home.main_links, f'{prefix}: QR or download choice link missing')
     require(len(home.apps) == 2, f'{prefix}: expected separate iOS and Android app descriptions')
     for app in home.apps:
+        require('aggregateRating' not in app, f'{prefix}: do not republish store reviews as site ratings')
         if 'Android' in app.get('operatingSystem', ''):
             require(app.get('downloadUrl') == STORES['google'], f'{prefix}: Android linked to wrong store')
-            require('aggregateRating' not in app, f'{prefix}: Android must not inherit iOS rating')
             require('softwareVersion' not in app, f'{prefix}: Android version has not been verified against the release')
         else:
             require(app.get('downloadUrl') == STORES['apple'], f'{prefix}: iOS linked to wrong store')

@@ -285,68 +285,52 @@ export const copy: Record<string, TutorialCopy> = {
   "download-youtube-playlist-iphone": {
     "title": "How to batch download YouTube playlists on iPhone and iPad",
     "description": "Load a YouTube playlist in ClipDock Batch on iPhone or iPad, pick specific episodes and batch quality, and queue the videos you own or have permission to save.",
-    "intro": "Copying and pasting links one by one gets tedious fast when you are backing up your own YouTube series, saving authorized course modules, or archiving a multi-part playlist. Paste the playlist URL into ClipDock’s Batch tab to pull a selectable list of episodes, set one quality rule, and queue them together.",
+    "intro": "Open the playlist itself in YouTube and share its link. In ClipDock, paste the link into Extract → Batch and choose the episodes you have permission to save. You can review the list before you download anything.",
     "overview": {
-      "title": "Playlist URLs, page limits, and queue expectations before you start",
+      "title": "Reading the counts in this playlist",
       "sections": [
         {
-          "title": "Copy the playlist URL—not a single watch link",
-          "text": "Share directly from the playlist page header so the link points to the playlist itself (youtube.com/playlist?list=...). If you only want one video out of a series, skip Batch and use the single-video extractor so you can inspect formats per clip.",
-          "link": {
-            "label": "Download a single YouTube video instead",
-            "href": "/articles/download-youtube-video-iphone/"
-          }
+          "title": "One page, 24 items",
+          "text": "In step 3, one page returned 24 posts and 24 items. The button reads Add to queue (24) because all 24 are selected. Uncheck an episode to reduce that number."
         },
         {
-          "title": "Free vs. VIP page loading and what Load list actually does",
-          "text": "Tapping Load list only fetches the playlist’s titles and thumbnails—it never starts downloading automatically. Free accounts can load the first 2 pages of a list, while loading additional pages requires VIP. Select loaded checks only the items already fetched onto your screen."
-        },
-        {
-          "title": "Why the loaded total can be smaller than YouTube’s playlist counter",
-          "text": "YouTube’s playlist counter still counts hidden, deleted, private, or members-only entries that cannot be fetched publicly. Compare the returned titles and count before tapping Add to queue, and avoid submitting the same playlist repeatedly when a few restricted items are missing."
-        },
-        {
-          "title": "Joining episodes or pulling subtitles afterward",
-          "text": "Once your selected episodes finish downloading into Manager, you can export them to Photos, combine sequential clips into one continuous video with Stitch Videos, or fetch SRT/VTT captions for individual lessons separately.",
-          "link": {
-            "label": "Join downloaded episodes in sequence",
-            "href": "/articles/join-videos-iphone/"
-          }
+          "title": "What Manager counts",
+          "text": "In step 4, Manager shows 24 active tasks, 7 done and 2 failed. These tabs include other jobs. To check this playlist, match each title to a file in Done."
         }
       ]
     },
     "tips": [
       {
-        "title": "Fewer videos appear than the playlist shows on YouTube",
-        "text": "Verify the pasted URL is a public playlist link rather than an unlisted watch-later list or a single video URL, then check your loaded page count against the free two-page cap. Private or deleted videos inside a playlist will be omitted from downloadable items."
+        "title": "Only one video appears",
+        "text": "You may have shared the episode from the player. Go back to the playlist title and use the playlist’s own Share button."
       }
     ],
     "faq": [
       {
-        "question": "Does tapping Load list start downloading the entire playlist right away?",
-        "answer": "No. Load list only retrieves the selectable items from the playlist URL. Nothing enters your download queue until you pick your clips, confirm Batch quality, and tap Add to queue."
+        "question": "Can I pick just a few episodes?",
+        "answer": "Yes. After Load list, select individual episodes and check the count on Add to queue."
       },
       {
-        "question": "Will finished playlist downloads automatically show up in Apple Photos?",
-        "answer": "Only if Auto-Save Completed Downloads to Photos is enabled in Download Settings and the saved format is supported by Photos. Otherwise, preview each finished video in Manager’s Done tab and tap Save to Photos manually."
+        "question": "Where do finished videos go?",
+        "answer": "Open Done in Manager. To put a copy in your photo library, open the video and tap Save to Photos unless it has already been saved automatically."
       }
     ],
     "steps": [
       {
-        "title": "Copy the playlist link and paste it into Batch",
-        "text": "Open the playlist page in YouTube, tap Share, and copy the playlist link. In ClipDock, switch to Extract → Batch and tap Paste—double-check that the URL targets the playlist rather than an individual video."
+        "title": "Copy the playlist link",
+        "text": "Use Share on the playlist page. Look for playlist?list= in the address. In ClipDock, go to Extract → Batch and tap Paste."
       },
       {
-        "title": "Load the playlist’s available items",
-        "text": "Tap Load list and wait while Loading list gathers the playable entries. Free accounts load up to the first 2 pages; wait for the list screen to appear before selecting anything."
+        "title": "Tap Load list",
+        "text": "Check the playlist title when the results arrive. Free accounts can load the first two pages. Loading more pages requires VIP."
       },
       {
-        "title": "Select clips, set Batch quality, and queue",
-        "text": "Review the playlist title and returned clips, check specific items individually or tap Select loaded, choose your Batch quality preference (or Follow download settings), confirm the count on Add to queue, and submit."
+        "title": "Choose episodes and quality",
+        "text": "Select loaded checks the items already on screen. Clear any you want to skip, choose Batch quality and check the number on Add to queue before tapping it."
       },
       {
-        "title": "Track Active, Done, and Failed tasks in Manager",
-        "text": "Switch to Manager to monitor queued and running transfers under Active, preview completed videos under Done before saving to Photos, and inspect any individual errors under Failed rather than re-queuing the whole playlist."
+        "title": "Find the downloaded episodes",
+        "text": "Open Manager → Done. Match a title and play the file. In Failed, open the individual task to check its error before you retry."
       }
     ],
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
@@ -457,9 +441,9 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "batch-download-tiktok-profile-iphone": {
-    "title": "How to batch download TikTok profile videos on iPhone and iPad",
-    "description": "Select videos and images from a TikTok creator profile on iPhone or iPad. Understand loaded posts versus media items and verify completed downloads separately.",
-    "intro": "Use a TikTok creator’s profile link when you need several of their posts. ClipDock loads a selectable list first; you then choose media and add it to the queue. A loaded list is not a complete archive, and an item in the queue is not yet a saved video.",
+    "title": "How to batch download Instagram and TikTok videos on iPhone",
+    "description": "Copy a creator’s profile link, filter posts by media type and queue several Instagram or TikTok videos in ClipDock.",
+    "intro": "Open the creator’s profile and copy its link. In ClipDock, go to Extract → Batch, load the list and check the videos you have permission to save. Downloading starts when you tap Add to queue.",
     "tips": [
       {
         "title": "A profile list looks incomplete",
@@ -482,20 +466,20 @@ export const copy: Record<string, TutorialCopy> = {
     ],
     "steps": [
       {
-        "title": "Copy the creator’s profile link",
-        "text": "Open the creator’s profile in TikTok, tap the share arrow at the upper right, and choose Copy link in Send to. Copy the profile address, rather than a single-video link."
+        "title": "Copy the profile link",
+        "text": "Check the creator’s name on Instagram or TikTok, then share the profile. The next screens use TikTok."
       },
       {
-        "title": "Paste the profile URL in Batch",
-        "text": "Open Extract → Batch in ClipDock, tap Paste, and check that the link points to the TikTok profile you want."
+        "title": "Paste the link in Batch",
+        "text": "Open Extract → Batch in ClipDock. Tap Paste and check that the address points to the profile."
       },
       {
-        "title": "Load the list and wait for results",
-        "text": "Tap Load list and wait for Loading list to finish. This only retrieves selectable resources; it does not start downloading. You still need to select items and tap Add to queue."
+        "title": "Load the posts",
+        "text": "Tap Load list. When the thumbnails appear, check that the posts belong to the right account."
       },
       {
-        "title": "Choose resources and quality, then add to queue",
-        "text": "Check the source and select the videos or images you want. Use the type filters and Select loaded as needed. Choose Batch quality, confirm the selected count, then tap Add to queue.",
+        "title": "Choose files and quality",
+        "text": "Filter by Video if you want to skip photos. Check the number on Add to queue before tapping it.",
         "sections": [
           {
             "title": "Filter and select media",
@@ -516,8 +500,8 @@ export const copy: Record<string, TutorialCopy> = {
         ]
       },
       {
-        "title": "Check download progress and failures",
-        "text": "Open Manager to follow your downloads. Active contains queued and running tasks, Done contains completed files, and Failed contains tasks that need attention. Open a task to check its status.",
+        "title": "Check the queue in Manager",
+        "text": "Open Done to play a file. To keep a copy in Photos, open the video and tap Save to Photos.",
         "sections": [
           {
             "title": "Queued, downloading, and completed",
@@ -532,31 +516,31 @@ export const copy: Record<string, TutorialCopy> = {
     ],
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples.",
     "overview": {
-      "title": "Check the profile, the list, and the saved files",
+      "title": "Which link should you copy?",
       "sections": [
         {
-          "title": "Start with the creator, not an individual post",
-          "text": "Copy the link from the TikTok profile’s share menu. After loading, compare the displayed creator name with the one you intended. For a single post, the video-link workflow avoids having to locate it in a profile list.",
-          "link": {
-            "label": "Save one TikTok video instead",
-            "href": "/articles/download-tiktok-video-iphone/"
+          "title": "Instagram",
+          "text": "Open the profile and tap Share profile → Copy link. A link to a Reel opens just one post.",
+          "illustration": {
+            "id": "instagram-batch-profile-orange",
+            "label": "See where to share an Instagram profile"
           }
         },
         {
-          "title": "Why the example has 33 posts but 42 items",
-          "text": "The selection screenshot shows one loaded page with 33 posts and 42 media items. One post can contain multiple media files, so these counts describe different things. Use Video or Image to inspect the media types, then check the selected total on Add to queue. Those numbers belong to this screenshot, not to every TikTok profile."
+          "title": "TikTok",
+          "text": "Tap the share arrow on the profile, then Copy link. The example below shows 33 posts with 42 media items."
         },
         {
-          "title": "Loading limits and completion are separate",
-          "text": "The free version loads up to the first two pages; more pages require VIP. Select loaded applies to the current list, not all of a creator’s history. The queue screenshot shows waiting and active tasks, not proof that all 42 items completed. Preview individual files in Done and confirm Photos saving separately."
-        },
-        {
-          "title": "For links from different creators",
-          "text": "A profile batch groups one creator’s posts. If you are browsing different creators and copying individual links, use the clipboard workflow instead. Its background mode has its own setup requirements.",
-          "link": {
-            "label": "Auto-download copied links while browsing",
-            "href": "/articles/copy-link-auto-download-iphone/"
+          "title": "Why the numbers differ",
+          "text": "In the Instagram example, 12 posts contain 16 items. One carousel can include several photos or videos. Filter by Video before you select the files.",
+          "illustration": {
+            "id": "instagram-batch-select-orange",
+            "label": "Compare the Instagram post and file counts"
           }
+        },
+        {
+          "title": "Loading more posts",
+          "text": "Free accounts can load the first two pages. Further pages require VIP. A profile may have more posts than the list shows."
         }
       ]
     }

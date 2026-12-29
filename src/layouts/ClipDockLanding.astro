@@ -1,5 +1,4 @@
 ---
-import Icon from '../components/Icon.astro';
 import HeadingText from "@/components/HeadingText.astro";
 import { mediaUrl } from "@config/media";
 import type { LanguageLink } from "@/types/content";
@@ -18,6 +17,7 @@ import SubtitleCarousel from "@/components/SubtitleCarousel.astro";
 import { captionAt } from "@config/demoCaptions";
 import { homeContent } from "@/i18n/home";
 import type { PublishedLocale } from "@/i18n/locales";
+import { guideDestination } from "@/content/publication";
 import { hasTutorial } from "@/content/localized-tutorials";
 import { getDownloadGuides } from "@/content/download-guides";
 
@@ -36,7 +36,10 @@ const downloadHref = localizedPath(content.locale, 'download');
 
 const copy = homeContent[content.locale as PublishedLocale];
 const { capabilities, featureSections, tools, faqs, ui } = copy;
-const tutorialLink = (slug: string) => hasTutorial(content.locale, slug) ? localizedPath(content.locale, `articles/${slug}`) : undefined;
+const tutorialLink = (source: string) => {
+ const slug = guideDestination(content.locale, source);
+ return hasTutorial(content.locale, slug) ? localizedPath(content.locale, `articles/${slug}`) : undefined;
+};
 const hasDownloadGuides = getDownloadGuides(content.locale).length > 0;
 
 const siteURL = Astro.site ?? new URL("https://clipdock.video");
@@ -53,13 +56,6 @@ const structuredData = [
 		applicationCategory: "UtilitiesApplication",
 		softwareVersion: content.version,
 		offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
-		aggregateRating: {
-			"@type": "AggregateRating",
-			ratingValue: content.rating.score,
-			ratingCount: Number(content.rating.count),
-			bestRating: 5,
-			worstRating: 1,
-		},
 	},
 	{
 		"@context": "https://schema.org", "@type": "MobileApplication", "@id": "https://clipdock.video/android/#app",
@@ -105,9 +101,6 @@ const structuredData = [
 					<div class="cd-hero-actions">
 						<StoreButtons locale={content.locale} />
 					</div>
-					<p class="hero-proof" aria-label={ui.productInfo}>
-						<span class="hero-proof-item"><span>App Store · {content.rating.score} <Icon name="FaStar" class="hero-rating-star" aria-hidden="true" /> · {content.rating.count} {ui.ratings}</span></span>
-					</p>
 					{hasDownloadGuides && <a class="text-link cd-download-guides-jump" href="#download-guides">{downloadGuideCopy[content.locale].jump} <span aria-hidden="true">↓</span></a>}
 				</div>
 

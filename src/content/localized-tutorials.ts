@@ -18,9 +18,17 @@ export function assembleTutorials(locale: string): Tutorial[] {
   const fail = (field: string) => { throw new Error(`Incomplete ${locale}/${source.slug}: ${field}`); };
   if (!copy) return fail('copy');
   if (copy.screenshotNotice !== undefined) validateCopy('required', copy.screenshotNotice, `${locale}/${source.slug}/screenshot notice`);
+  if (copy.example) {
+   if (!copy.example.title.trim() || !copy.example.note.trim()) fail('example');
+   if (copy.example.shot && !source.steps.some(step => step.image === copy.example?.shot)) fail('example video');
+  }
   if (copy.overview) {
    validateCopy({ title: 'required', sections: [{ title: 'required', text: 'required' }] }, copy.overview, `${locale}/${source.slug}/overview`);
    copy.overview.sections.forEach(section => {
+    if (section.illustration) {
+     const { id, label } = section.illustration;
+     if (!screenshotAssets[id] || !screenshotCopy[id]?.title || !label.trim()) fail('overview illustration');
+    }
     if (!section.link) return;
     validateCopy({ label: 'required', href: 'required' }, section.link, `${locale}/${source.slug}/overview/link`);
     if (!/^(https:\/\/|\/(?!\/))/.test(section.link.href)) fail('overview link URL');

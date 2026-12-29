@@ -2,10 +2,10 @@ import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "extract-youtube-subtitles-iphone": {
     "title": "iPhoneでYouTubeの字幕を抽出・保存する方法（SRT・VTT対応）",
-    "description": "iPhone・iPadのClipDockでYouTube動画の既存字幕（手動字幕・自動生成字幕）を抽出し、SRTやVTTなど希望の形式で「ファイル」アプリへ保存・共有する手順を解説します。",
-    "intro": "YouTube動画の解説をあとから読み返したり、語学学習や編集のメモに活かしたりしたいとき、iPhoneのYouTubeアプリ標準機能だけでは字幕ファイルを書き出せません。ClipDockの「字幕」（Subtitles）タブを使えば、動画に用意されている既存の字幕トラックを選んでSRTやVTTなどのファイルとして保存できます。",
+    "description": "iPhoneでYouTubeの字幕を選び、SRTやVTTで保存する方法です。自動生成字幕の見分け方と書き出し先も確認できます。",
+    "intro": "YouTubeの動画リンクを貼り付け、字幕の一覧から言語を選びます。再生時に字幕を重ねる場合は、プレーヤーに合わせてSRTかVTTを選びます。",
     "overview": {
-      "title": "字幕を抽出する前に知っておきたい仕組みと制限",
+      "title": "字幕の言語とファイル形式",
       "sections": [
         {
           "title": "取得できるのは「YouTube上にすでにある字幕」のみ",
@@ -17,7 +17,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "保存先は「写真」ではなく「ファイル」または共有先アプリ",
-          "text": "書き出されるのは画像や動画ではなく字幕データファイルのため、iPhoneの「写真」アプリには入りません。「書き出し先」（Export to）で「ファイル」に保存（Save to Files）を選ぶとiCloud Driveや端末内フォルダに保管でき、「シェアする」（Share）でメモや別アプリへ直接渡せます。"
+          "text": "字幕はテキストファイルです。「書き出し先」で「ファイル」に保存すると、端末内やiCloud Driveに置けます。「シェアする」を選ぶとメモなどに送れます。"
         },
         {
           "title": "字幕だけでなく動画本体や音声ファイルも必要な場合",
@@ -36,7 +36,7 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "自動生成字幕の文字や区切りに誤りがある",
-        "text": "auto-generatedと付いたトラックはYouTubeの自動音声認識によるデータのため、固有名詞や専門用語の変換ミスが含まれることがあります。書き出した後に元の動画と見比べ、人名・用語・タイムスタンプを整えてから活用してください。"
+        "text": "「auto-generated」は自動生成の字幕です。固有名詞や専門用語は実際の音声と照らし合わせてください。"
       }
     ],
     "faq": [
@@ -60,7 +60,7 @@ export const copy: Record<string, TutorialCopy> = {
     "steps": [
       {
         "title": "「字幕」タブにYouTube動画のリンクを貼り付ける",
-        "text": "YouTubeで対象動画の共有メニューからリンクをコピーします。ClipDock下部の「リソース抽出」（Extract）を開いて上部の「字幕」（Subtitles）タブへ切り替え、「ペースト」（Paste）で単体動画のURLを入力してください。"
+        "text": "YouTubeの共有メニューで動画のリンクをコピーします。ClipDockの「リソース抽出」から「字幕」を開き、「ペースト」をタップします。"
       },
       {
         "title": "「抜粋」をタップして字幕一覧の取得を待つ",
@@ -68,7 +68,7 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "書き出したい字幕の言語トラックを選ぶ",
-        "text": "取得されたリストから必要な言語の左側にある丸をタップするか、「すべて選択」（Select all）を使います。同じ英語でも通常字幕とauto-generated（自動生成）が並ぶ場合があるため、ラベルを見て選び分けてください。"
+        "text": "必要な言語を選ぶには、左端の丸をタップします。すべての言語を選ぶ場合は「すべて選択」を使います。"
       },
       {
         "title": "受け取り先に合わせて字幕形式を選ぶ",
