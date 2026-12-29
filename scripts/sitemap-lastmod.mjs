@@ -134,7 +134,11 @@ export function collectPageSnapshots(reader) {
   const homeCopy = { ...home, ui: usedUI(home.ui, ['src/layouts/ClipDockLanding.astro']) };
   const captions = reader.load(`${directory}/demo-captions.ts`).captions;
   const homeMedia = [...media([homeCopy, templates(homeTemplates)]), ...home.featureSections.filter(feature => feature.video).flatMap(feature =>
-   ['mp4', 'jpg'].map(extension => { const src = `/assets/demos/${feature.video}.${extension}`; return [src, reader.asset(src)]; }))];
+   ['mp4', 'jpg'].map(extension => {
+    const compact = `/demos/${feature.video}.mp4`;
+    const src = extension === 'mp4' && reader.has(`public${compact}`) ? compact : `/assets/demos/${feature.video}.${extension}`;
+    return [src, reader.asset(src)];
+   }))];
   add('', { shared, storeDownloads, templates: templates(homeTemplates), home: homeCopy, captions, guides: guidesFor(homeTemplates), tasks: tasksFor(homeTemplates),
    hasTutorials: hasTutorials(locale),
    platforms: platforms?.appPlatforms, platformCopy: platformCopy ? pick(platformCopy[locale], ['androidDetails', 'androidSummary', 'androidAllowance', 'iosSummary', 'iosScope', 'privacyTitle', 'privacyText', 'androidLanguage']) : undefined,

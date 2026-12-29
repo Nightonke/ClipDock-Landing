@@ -4,9 +4,11 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
   let position = 0;
   let restoring = false;
   let timer;
+  let suspended = false;
+  let deferredRetry = false;
   let generation = 0;
   const clear = () => { timers.clearTimeout(timer); timer = undefined; };
-  const failed = () => { clear(); show('failed'); };
+  const failed = () => { clear(); deferredRetry = false; show('failed'); };
   const play = () => {
     const current = generation;
     video.muted = true;
@@ -27,10 +29,13 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
   function retry() {
     clear();
     if (!video.getAttribute('src')) return;
+    if (suspended) { deferredRetry = true; return; }
     if (attempts >= 3) { failed(); return; }
-    attempts += 1;
     show('retrying');
-    timer = timers.setTimeout(reload, attempts * 1000);
+    timer = timers.setTimeout(() => {
+      attempts += 1;
+      reload();
+    }, (attempts + 1) * 1000);
   }
   video.addEventListener('error', () => {
     // Network/read and decode errors may recover after reloading. Unsupported media won't.
@@ -53,12 +58,29 @@ export function attachVideoRecovery(video, show, timers = globalThis) {
     position = video.currentTime;
   });
   video.addEventListener('waiting', () => {
-    if (timer === undefined && !video.paused) timer = timers.setTimeout(retry, 15000);
+    if (!suspended && timer === undefined && !video.paused) timer = timers.setTimeout(retry, 15000);
   });
   video.addEventListener('ended', () => { clear(); show('idle'); });
   return {
+    play,
+    suspend() {
+      suspended = true;
+      if (timer !== undefined && video.error) deferredRetry = true;
+      clear();
+      video.pause();
+    },
+    resume() {
+      suspended = false;
+      if (deferredRetry) {
+        deferredRetry = false;
+        retry();
+      } else if (video.paused && !video.error && video.getAttribute('src')) {
+        play();
+      }
+    },
     reset() {
       generation += 1;
+      deferredRetry = false;
       clear();
       attempts = 0;
       position = 0;

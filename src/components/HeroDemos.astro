@@ -8,14 +8,14 @@ import type { Locale } from "@/i18n/locales";
 interface Props { locale?: Locale }
 const { locale = "zh-Hans" } = Astro.props;
 const ui = siteUI(locale);
-const demos = ["share-link", "copy-background", "web-long-press", "batch-playlist"].map((id, index) => ({ title: ui.demoTitles[index], description: ui.demoDescriptions[index], src: `/assets/demos/${id}.mp4`, poster: `/assets/demos/${id}.jpg` }));
+const demos = ["share-link", "copy-background", "web-long-press", "batch-playlist"].map((id, index) => ({ title: ui.demoTitles[index], description: ui.demoDescriptions[index], src: `/demos/${id}.mp4`, poster: `/assets/demos/${id}.jpg` }));
 
 ---
 
 <section class="hero-demos" aria-label={ui.demos}>
 	<div class="demo-card">
 	<div id="hero-demo-screen" class="demo-screen">
-		<video crossorigin="anonymous" autoplay playsinline muted preload="auto" disablepictureinpicture src={mediaUrl(demos[0].src)} poster={mediaUrl(demos[0].poster)} aria-label={demos[0].title}></video>
+		<video crossorigin="anonymous" autoplay playsinline muted preload="auto" disablepictureinpicture src={demos[0].src} poster={mediaUrl(demos[0].poster)} aria-label={demos[0].title}></video>
 		<div class="demo-empty" hidden><strong>{ui.failed}</strong><span>{ui.demoEmptyHint}</span></div>
 	</div>
 	<div class="demo-footer">
@@ -25,11 +25,12 @@ const demos = ["share-link", "copy-background", "web-long-press", "batch-playlis
 	</div>
 	</div>
 		<div class="demo-buttons" role="group" aria-label={ui.chooseDemo}>
-			{demos.map((demo, index) => <button type="button" aria-pressed={index === 0 ? "true" : "false"} aria-controls="hero-demo-screen" data-title={demo.title} data-description={demo.description} data-src={mediaUrl(demo.src)} data-poster={mediaUrl(demo.poster)}>{demo.title}</button>)}
+			{demos.map((demo, index) => <button type="button" aria-pressed={index === 0 ? "true" : "false"} aria-controls="hero-demo-screen" data-title={demo.title} data-description={demo.description} data-src={demo.src} data-poster={mediaUrl(demo.poster)}>{demo.title}</button>)}
 		</div>
 </section>
 
 <script>
+	import { canWarmNext, observeDemo } from "@/lib/demoPlayback.mjs";
 	import { setupVideoRecovery } from "@/lib/videoRecoveryUI";
 	import { captionAt } from "@config/demoCaptions";
 
@@ -41,30 +42,28 @@ const demos = ["share-link", "copy-background", "web-long-press", "batch-playlis
 		const progress = root.querySelector<HTMLProgressElement>(".demo-progress")!;
 		const buttons = root.querySelectorAll<HTMLButtonElement>(".demo-buttons button");
 		let activeButton = buttons[0];
-		// Keep preload elements alive, and request only the next clip in the sequence.
-		const preloaded = new Map<string, { video: HTMLVideoElement; poster: HTMLImageElement }>();
+		const available = Array.from(buttons).filter((button) => button.dataset.src);
+		const nextButton = () => available[(available.indexOf(activeButton) + 1) % available.length];
+		let upcoming: HTMLVideoElement | undefined;
+		const cancelPreload = () => {
+			if (!upcoming) return;
+			upcoming.removeAttribute("src");
+			upcoming.load();
+			upcoming = undefined;
+		};
 		const preloadNext = () => {
-			if (document.hidden) return;
-			const available = Array.from(buttons).filter((button) => button.dataset.src);
-			const next = available[(available.indexOf(activeButton) + 1) % available.length];
-			const src = next?.dataset.src;
-			if (!src || preloaded.has(src)) return;
-			const upcoming = document.createElement("video");
+			const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+			if (upcoming || document.hidden || available.length < 2 || !canWarmNext(video, connection)) return;
+			const next = nextButton();
+			upcoming = document.createElement("video");
 			upcoming.crossOrigin = "anonymous";
-			upcoming.preload = "auto";
+			upcoming.preload = "metadata";
 			upcoming.muted = true;
 			upcoming.playsInline = true;
-			const poster = new Image();
-			preloaded.set(src, { video: upcoming, poster });
-			poster.src = next.dataset.poster!;
-			upcoming.src = src;
-			upcoming.load();
+			upcoming.poster = next.dataset.poster!;
+			upcoming.src = next.dataset.src!;
 		};
-		// Let the active clip start before spending bandwidth on the next one.
-		video.addEventListener("playing", preloadNext);
-		document.addEventListener("visibilitychange", () => {
-			if (!video.paused) preloadNext();
-		});
+		video.addEventListener("timeupdate", preloadNext);
 		const updateCaption = () => {
 			const text = captionAt(activeButton.dataset.src ?? "", video.currentTime, activeButton.dataset.description!, document.documentElement.lang);
 			if (description.textContent !== text) description.textContent = text;
@@ -75,11 +74,9 @@ const demos = ["share-link", "copy-background", "web-long-press", "batch-playlis
 			updateCaption();
 		};
 		["timeupdate", "loadedmetadata", "durationchange", "emptied", "seeking", "seeked"].forEach((event) => video.addEventListener(event, updateProgress));
-		const play = () => {
-			video.muted = true;
-			video.play().catch(() => { /* Some device policies require a user gesture. */ });
-		};
+		const play = recovery.play;
 		const select = (button: HTMLButtonElement) => {
+			cancelPreload();
 			video.pause();
 			progress.value = 0;
 			recovery.reset();
@@ -107,12 +104,9 @@ const demos = ["share-link", "copy-background", "web-long-press", "batch-playlis
 			select(button);
 		}));
 		video.addEventListener("ended", () => {
-			const available = Array.from(buttons).filter((button) => button.dataset.src);
-			if (!available.length) return;
-			const current = available.findIndex((button) => button.getAttribute("aria-pressed") === "true");
-			select(available[(current + 1) % available.length]);
+			if (available.length) select(nextButton());
 		});
-		play();
+		observeDemo(video, recovery, cancelPreload);
 	});
 </script>
 

@@ -150,6 +150,7 @@ test('each language keeps caption timing and end boundaries on local and CDN URL
  for (const [locale, catalog] of Object.entries(catalogs)) for (const [src, cues] of Object.entries(demoTimings)) {
   assert.equal(catalog.captions[src].length, cues.length);
   cues.forEach((cue, index) => assert.equal(captionAt(`https://cdn.example/releases/test${src}`, cue.start, 'fallback', locale), catalog.captions[src][index]));
+  cues.forEach((cue, index) => assert.equal(captionAt(src.slice('/assets'.length), cue.start, 'fallback', locale), catalog.captions[src][index]));
   assert.equal(captionAt(src, cues.at(-1).end, 'fallback', locale), 'fallback');
  }
 });

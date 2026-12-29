@@ -1,5 +1,20 @@
 # ClipDock 正式部署
 
+## 2026-12-29 首页演示视频
+
+首页用随站发布的 `public/demos/*.mp4`。首次访问只请求第一段。功能区在距视口 320px 时加载封面，进入视口后才设置视频地址，离开时暂停。轮播仅在当前段已缓冲至结尾、剩余不超过 3 秒且浏览器未报告节省流量或慢速网络时预取下一段的元数据。
+
+首页的 4 份静音 H.264 文件共 4,984,954 字节，宽度 540px。保留 `public/assets/demos` 中的原始录屏供教程和旧版本使用。首页副本通过同名文件匹配九种语言的字幕。替换原片时同步检查帧数、字幕和封面，可用以下命令生成新副本（已存在的文件会询问是否覆盖）。
+
+```sh
+for src in public/assets/demos/*.mp4; do
+  ffmpeg -i "$src" -an -vf scale=540:1170:flags=lanczos -c:v libx264 -threads 5 -preset slow \
+    -pix_fmt yuv420p -crf 22 -maxrate 1000k -bufsize 500k -movflags +faststart "public/demos/$(basename "$src")"
+done
+```
+
+恢复原素材证书后，版本化 CDN 路径仍指向原片。首页压缩版继续使用主站地址，直到新版本通过双端文件校验。不要把新文件写入已发布的不可变版本。
+
 ## 2026-12-29 素材镜像证书故障
 
 区域镜像 assets-cn.clipdock.video 的证书于 12 月 7 日到期。CDN 会按地区重定向，主域名地址也可能把访客带到这个镜像。构建仍须验证 R2 主清单、素材版本和原始文件。如果镜像清单的 TLS 证书校验失败（curl 60），本次页面使用 GitHub Pages 已随站发布的同源素材，并对 dist/assets 中的每个文件核对 SHA-256。禁止忽略证书错误。主清单校验失败、文件差异及其他镜像异常仍会中止发布。

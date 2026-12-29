@@ -21,7 +21,8 @@ export const demoCaptions: Record<string, DemoCaption[]> = Object.fromEntries(Ob
 export function captionAt(src: string, time: number, fallback: string, locale = 'zh-Hans'): string {
  const pathname = new URL(src, 'https://clipdock.video').pathname;
  const assetIndex = pathname.indexOf('/assets/');
- const key = assetIndex >= 0 ? pathname.slice(assetIndex) : pathname;
+ // Home encodes share their timings with the full-size CDN recordings.
+ const key = assetIndex >= 0 ? pathname.slice(assetIndex) : pathname.replace(/^\/demos\//, '/assets/demos/');
  const index = demoTimings[key]?.findIndex(cue => time >= cue.start && time < cue.end) ?? -1;
  if (index < 0) return fallback;
  const language = locale === 'en' ? 'en-US' : locale;
