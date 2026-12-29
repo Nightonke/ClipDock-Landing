@@ -3,11 +3,11 @@ import type { HomeFeatures, HomeTools } from '../home/types';
 export const capabilities = ['Shared link downloads', 'URL downloads', 'Copy to download', 'Stay in your app', 'Find videos on a webpage', 'Profile downloads', 'Channel downloads', 'Hashtag downloads', 'Playlist downloads', 'Collection downloads', 'Background downloads', 'Video library', 'Save to Photos', 'Trim', 'Convert', 'Join', 'Resize', 'Rotate', 'Mirror', 'Change speed', 'Extract audio', 'Merge audio and video', 'Reverse', 'Add watermarks', 'Create GIFs', 'Create Live Photos', 'Capture frames', 'Change MD5', 'YouTube captions'];
 
 export const featureSections: HomeFeatures = [
- { number: '01', video: 'share-link', kicker: 'From link to library', title: 'Paste a link.\nSave the video.', description: 'Paste a shared link or webpage URL into ClipDock to extract available videos, images, or audio. Choose the quality and format offered by the source, then download.', points: ['Works with a wide range of platforms', 'Save available high-quality media', 'Video, image, and audio downloads', 'Keep downloads running in the background'], platformDetails: 'Supported sources include YouTube, Instagram, TikTok, X, Facebook, Vimeo, Reddit, Pinterest, and many more. Availability varies by link, region, and source platform.', tone: 'blue' },
- { number: '02', video: 'copy-background', kicker: 'Just copy the link', title: 'Keep browsing.\nKeep saving.', description: 'Turn on Auto-download Links and Detect in Background, and keep Picture in Picture active while you browse. Copy a supported link and ClipDock can start downloading in the background. Allow notifications to be notified when it finishes.', points: ['Fewer steps between discovery and download', 'Stay focused on what you are watching'], tone: 'lime' },
- { number: '03', video: 'web-long-press', kicker: 'Save from the browser', title: 'Play it.\nPress and hold to save.', description: 'Open a webpage in Web Video, the built-in browser, and play the video after any ads. Press and hold the video, or tap the video detector, then select the media you want to download.', points: ['Find supported videos on webpages', 'Detect multiple media items on a page', 'Long-press to select the video you want'], tone: 'coral' },
- { number: '04', video: 'batch-playlist', kicker: 'Download in batches', title: 'A whole playlist.\nOne queue.', description: 'Load videos from supported channels, profiles, and playlists on platforms such as YouTube, Instagram, X, and TikTok. Select the items you want and save them together.', points: ['Explore supported batch sources'], platformDetails: 'Batch sources include YouTube channels, Shorts, hashtags, and playlists; Instagram profiles and hashtags; X and TikTok profiles; and supported collections on other platforms. Available items depend on the source.', tone: 'blue' },
- { number: '05', kicker: 'YouTube captions', title: 'Keep the words, too.', description: 'Paste a YouTube video link to extract existing captions. Choose the languages and file format you need, then save the files or share them with another app.', points: ['Includes available auto-generated captions and language tracks', 'Select multiple tracks and choose from seven formats', 'Save to Files or share with another app'], carousel: true, tutorial: 'extract-youtube-subtitles-iphone', tone: 'lime' },
+ { number: '01', video: 'share-link', kicker: 'From link to library', title: 'Paste a link.\nSave the video.', description: 'Paste a shared link or webpage URL into ClipDock to extract available videos, images, or audio. Choose the quality and format offered by the source, then download.', points: ['Check supported sources', 'Compare the available resolutions', 'Video, image, and audio downloads', 'Keep downloads running in the background'], platformDetails: 'Supported sources include YouTube, Instagram, TikTok, X, Facebook, Vimeo, Reddit, Pinterest, and many more. Availability varies by link, region, and source platform.', tone: 'blue' },
+ { number: '02', video: 'copy-background', kicker: 'Just copy the link', title: 'Download a link\nwhen you copy it', description: 'Turn on Auto-download Links and Detect in Background, and keep Picture in Picture active while you browse. Copy a supported link and ClipDock can start downloading in the background. Turn on notifications for completion and failure alerts.', points: ['Copy a link without switching back to ClipDock', 'Swipe the floating window to the edge of the screen'], tone: 'lime' },
+ { number: '03', video: 'web-long-press', kicker: 'Save from the browser', title: 'Play it.\nPress and hold to save.', description: 'If your version has a Web Video tab, open the page there. Wait until the main video starts, then press and hold it. If several videos appear in the detector, check the preview before saving.', points: ['Find supported videos on webpages', 'Detect multiple media items on a page', 'Long-press to select the video you want'], tone: 'coral' },
+ { number: '04', video: 'batch-playlist', kicker: 'Download in batches', title: 'Choose videos\nfrom a playlist', description: 'If you see Batch, paste a profile or playlist link. Load the list, check the items you want, and add them to the queue. The free version loads up to two pages. Loading more requires paid VIP.', points: ['Explore supported batch sources'], platformDetails: 'Batch sources include YouTube channels, Shorts, hashtags, and playlists; Instagram profiles and hashtags; X and TikTok profiles; and supported collections on other platforms. Available items depend on the source.', tone: 'blue' },
+ { number: '05', kicker: 'YouTube captions', title: 'Save a separate\nsubtitle file', description: 'If you see Subtitles, paste a YouTube video link. Check which languages the video offers, then choose a format your player accepts. Available formats can differ by track.', points: ['Includes available auto-generated captions and language tracks', 'Select multiple tracks and choose from seven formats', 'Save to Files or share with another app'], carousel: true, tutorial: 'extract-youtube-subtitles-iphone', tone: 'lime' },
 ];
 
 export const tools: HomeTools = [
@@ -27,13 +27,13 @@ export const tools: HomeTools = [
  { mark: 'MARK', slug: 'add-watermark-video-iphone', title: 'Add a watermark', description: 'Add text or an image to your own videos.' },
  { mark: 'GIF', slug: 'video-to-gif-iphone', title: 'Create a GIF', description: 'Use Video to GIF to turn a clip into a shareable animation.' },
  { mark: 'LIVE', slug: 'video-to-live-photo-iphone', title: 'Create a Live Photo', description: 'Use Video to Live Photo to turn a clip into a Live Photo.' },
- { mark: 'FRAMES', slug: 'capture-video-frames-iphone', title: 'Capture frames', description: 'Use Video Capture to save a frame as an image. Batch capture requires VIP.' },
+ { mark: 'FRAMES', slug: 'capture-video-frames-iphone', title: 'Capture frames', description: 'Save a single frame for free. Batch capture, smart capture, and the preview sheet require VIP.' },
  { mark: 'MD5', slug: 'change-video-md5-iphone', title: 'Change MD5', description: 'Change the video file’s MD5 hash.' },
 ];
 
 export const faqs = [
- { question: 'Which links does ClipDock support?', answer: 'ClipDock works with supported links from YouTube, Instagram, TikTok, X, Facebook, and many other platforms, as well as supported videos in its built-in browser. Availability depends on the source and the individual link.' },
- { question: 'Why does a link sometimes fail?', answer: 'Page changes, sign-in requirements, regional restrictions, network conditions, expired resources, DRM, or access controls can prevent extraction. Check that the link opens normally, then try again.' },
+ { question: 'Which links does ClipDock support?', answer: 'Copy the share link for a specific post, Reel, or video. If you have a playlist or profile link, look for Batch in ClipDock. The list of sources above gives examples.' },
+ { question: 'Why does a link sometimes fail?', answer: 'Open the copied link in a browser. If it opens a profile, copy the link from the post itself. Sign-in requirements, regional restrictions, expired links, or a change on the site can prevent extraction.' },
  { question: 'Where do my downloads go?', answer: 'Downloaded videos appear in your ClipDock library, where you can preview, search, sort, and share them. You can also save videos to Photos.' },
  { question: 'Can downloads continue in the background?', answer: 'ClipDock supports background download tasks. iOS may adjust background activity based on system resources, network conditions, and power settings.' },
  { question: 'Does ClipDock collect my data?', answer: 'The App Store privacy label states that the developer does not collect data through this app. Third-party websites and resources may process network requests under their own privacy policies.' },
@@ -43,8 +43,8 @@ export const faqs = [
 export const ui = {
   "ogAlt": "ClipDock: Web Video Downloader for iPhone, iPad & Android",
   "eyebrow": "iPhone · iPad · Android",
-  "heroLine1": "Found a video?",
-  "heroLine2": "Make it yours.",
+  "heroLine1": "Save videos",
+  "heroLine2": "from a link",
   "heroDescription": "Save videos, images, and audio from supported links. Organize your files and trim, convert, or resize local videos on iPhone, iPad, and Android. Features and available sources vary by platform.",
   "freeDownload": "Download free",
   "qrLabel": "Scan to choose ClipDock for iPhone, iPad, or Android",
@@ -59,8 +59,8 @@ export const ui = {
   "demoSuffix": " demo",
   "progress": "Video playback progress",
   "toolsKicker": "After the download",
-  "toolsTitle": "Your pocket video toolbox.",
-  "toolsDescription": "Saving is just the start. Trim, convert, join, and share your videos with tools built into ClipDock.",
+  "toolsTitle": "Edit a video on your device",
+  "toolsDescription": "Pick a video from Photos, Files, or your downloads. Trim a recording, join clips, or change the format for another player.",
   "readTutorial": "Read tutorial",
   "trustKicker": "Know what to expect",
   "trustTitle": "Useful tools. Clear limits.",
@@ -74,9 +74,9 @@ export const ui = {
   "trustLabel3": "Save responsibly",
   "trustText3": "Does not bypass DRM, paywalls, access controls, or platform restrictions.",
   "faqKicker": "Questions, answered",
-  "faqTitle": "Before you download.",
-  "closingKicker": "Ready for your next link?",
-  "closingTitle": "Keep your videos close.",
+  "faqTitle": "Links, downloads, and Photos",
+  "closingKicker": "App Store or Google Play",
+  "closingTitle": "Get ClipDock for your device",
   "closingDescription": "Available on the App Store and Google Play. Free to download, with in-app purchases; free allowances and features vary by platform.",
   "storeDownload": "Download on the App Store",
   "closingQr": "Scan to choose ClipDock for iPhone, iPad, or Android"

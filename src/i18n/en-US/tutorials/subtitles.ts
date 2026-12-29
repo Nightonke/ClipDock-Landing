@@ -2,91 +2,91 @@ import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "extract-youtube-subtitles-iphone": {
     "title": "How to extract YouTube subtitles and captions on iPhone and iPad",
-    "description": "Download existing YouTube caption tracks as SRT, VTT, TTML, or JSON3 files on iPhone or iPad with ClipDock. Select languages, pick a format, and save to Files.",
-    "intro": "Paste the YouTube link in Extract → Subtitles. Check which languages appear and whether the track was generated automatically. Choose SRT or VTT to keep the timestamps.",
+    "description": "Save YouTube captions as SRT or VTT files on iPhone or iPad. Compare two English tracks in ClipDock and check which tracks your chosen format supports.",
+    "intro": "If you see Subtitles under Extract, paste the YouTube video link there. A video can have two caption tracks in the same language. Check the label and the blue checkmark before you export.",
     "overview": {
-      "title": "Choose a language and file type",
+      "title": "Which track do you need?",
       "sections": [
         {
-          "title": "Subtitle track files (SRT/VTT) vs. burned-in video captions",
-          "text": "Extracting subtitles downloads standalone text-and-timecode files—not a video with captions baked onto the picture. SRT and VTT open directly in video editors, subtitle players, and plain-text viewers in Files (making them easy to read like TXT transcripts), whereas burned-in captions require downloading the video itself.",
+          "title": "Text you can turn on and off",
+          "text": "A subtitle file contains words and the times they appear. If the words stay on screen when you turn off captions, they may be part of the picture. ClipDock can only export the tracks it lists.",
           "link": {
-            "label": "Download the YouTube video MP4 separately",
+            "label": "Save the YouTube video separately",
             "href": "/articles/download-youtube-video-iphone/"
           }
         },
         {
-          "title": "Existing YouTube tracks only—no transcription or auto-translation",
-          "text": "ClipDock retrieves subtitle tracks already hosted on YouTube, including tracks marked auto-generated. It does not transcribe spoken audio when a video has zero captions, and it does not auto-translate subtitles into languages YouTube has not provided on that video."
+          "title": "Two English tracks for the same video",
+          "text": "In step 3, English (auto-generated) is selected. English (United Kingdom) appears on a separate row. To save just the UK track, select it and clear the checkmark from the first row."
         },
         {
-          "title": "Picking the right format: SRT, VTT, TTML, JSON3, or SRV1–3",
-          "text": "Start with SRT if you want maximum compatibility across CapCut, Premiere, desktop media players, or text editing. Choose VTT (WebVTT) for web video players, or TTML, JSON3, and SRV1–SRV3 when a specialized tool asks for YouTube’s structured XML/JSON timing data."
+          "title": "A format your player can open",
+          "text": "Check which subtitle files your player or editor accepts. SRT and VTT both keep timing. If the player asks for WebVTT, choose VTT."
         }
       ]
     },
     "tips": [
       {
-        "title": "Extraction reports no captions available",
-        "text": "Open the video on YouTube and tap the CC icon to verify at least one caption track exists. Also confirm you pasted an individual video share link rather than a channel or playlist URL—if the creator disabled captions and YouTube has not auto-generated any, ClipDock cannot create them."
+        "title": "No tracks appear",
+        "text": "Open the individual video on YouTube and check its CC menu. If captions are available, copy that video’s link again. Tracks you can see on YouTube may still be missing from the results in ClipDock."
       },
       {
-        "title": "Typos or odd line breaks in auto-generated tracks",
-        "text": "Tracks labeled auto-generated come from YouTube’s speech recognition and regularly misspell names, jargon, or punctuation. After saving the SRT or VTT file to Files, proofread technical terms and cue timing against the video before publishing."
+        "title": "Names or timings look wrong",
+        "text": "Compare the caption with the same passage in the video. For an auto-generated track, check proper names and the timing of speaker changes before reusing the text."
       }
     ],
     "faq": [
       {
-        "question": "Can ClipDock extract YouTube auto-generated captions?",
-        "answer": "Yes, whenever YouTube provides them on the video. After extraction finishes, look for tracks tagged auto-generated alongside any creator-uploaded languages."
+        "question": "Can I save auto-generated captions?",
+        "answer": "Yes, if a row marked auto-generated appears and lists the format you need."
       },
       {
-        "question": "Can I download multiple subtitle languages at once?",
-        "answer": "Yes. Tap the selection circle next to each language you want—or tap Select all—and Export captions will bundle every selected track in your chosen format."
+        "question": "Can I save several languages at once?",
+        "answer": "Yes. Tap each track you want, or use Select all for every track available in the current format."
       },
       {
-        "question": "Does this feature auto-translate captions or transcribe videos without subtitles?",
-        "answer": "No. It extracts caption tracks that already exist on YouTube. The tool shown here does not generate speech-to-text transcripts or machine-translate tracks into missing languages."
+        "question": "Can I choose a language that isn’t listed?",
+        "answer": "No. ClipDock doesn’t translate captions or transcribe speech. Changing the file format leaves the language unchanged."
       },
       {
-        "question": "Why do captions save to Files instead of Apple Photos?",
-        "answer": "Subtitles are text/timing files (.srt, .vtt, .ttml, .json3) rather than photos or videos, so iOS Photos cannot store them. Choose Save to Files to keep them in the Files app, or Share to send them straight to another app."
+        "question": "How do I check that captions match the video?",
+        "answer": "Load the saved subtitle file alongside the same cut of the video in a player that supports it. Check a line near the start and another near the end, especially if you trimmed the video."
       }
     ],
     "steps": [
       {
-        "title": "Copy the individual YouTube video link and paste it",
-        "text": "Tap Share → Copy link on the individual YouTube video (not a playlist or channel page). In ClipDock, open Extract at the bottom, switch to the Subtitles tab at the top, and tap Paste to enter the URL."
+        "title": "Copy the video link",
+        "text": "On the YouTube video, tap Share → Copy link. In ClipDock, open Extract → Subtitles and tap Paste."
       },
       {
-        "title": "Run caption extraction",
-        "text": "Confirm the video URL looks complete and tap Extract. Wait while the button displays “Extracting captions…”—ClipDock queries the caption tracks hosted on YouTube without downloading the video file."
+        "title": "Find the available captions",
+        "text": "Tap Extract. When the results appear, check the video title and duration above the list."
       },
       {
-        "title": "Select one or more caption language tracks",
-        "text": "Tap the circle beside each track you need, or tap Select all to grab every available language. Pay attention to each row’s language label and whether it is marked auto-generated."
+        "title": "Select the tracks",
+        "text": "Tap the circles next to the tracks you want. The screen here shows two tracks, but only one blue checkmark. That’s why the button reads Export captions (1)."
       },
       {
-        "title": "Pick your export format",
-        "text": "Tap Format: SRT to open Caption format, then select SRT, VTT, TTML, JSON3, SRV1, SRV2, or SRV3 and check the format status shown beneath each selected track.",
+        "title": "Choose a format",
+        "text": "Tap the SRT format button to open Caption format. Along with SRT and VTT, the menu shows TTML, JSON3, SRV1, SRV2 and SRV3. The smaller text under each track lists its available formats.",
         "sections": [
           {
-            "title": "When to stay with SRT vs. switch to VTT or JSON3",
-            "text": "Leave Format on SRT for most video editors, study notes, and plain-text reading. Switch to VTT for HTML5 web players, or pick TTML/JSON3/SRV1–3 only if your downstream app specifically requires those formats."
+            "title": "Check the selection again",
+            "text": "Changing formats can clear a track’s checkmark if that format is unavailable. If the selection changes, choose a format the tracks have in common or export them separately."
           }
         ]
       },
       {
-        "title": "Export to Apple Files or share to another app",
-        "text": "Tap Export captions—the number in parentheses shows how many tracks will be exported—then pick Save to Files or Share from the Export to menu.",
+        "title": "Save or share the caption files",
+        "text": "Tap Export captions. In the last screenshot both English tracks are checked, so the button shows (2). Choose a destination from Export to.",
         "sections": [
           {
-            "title": "Save to Files for editing or plain-text reading",
-            "text": "Tap Save to Files, choose a folder on iCloud Drive or On My iPhone, and confirm. You can open saved SRT or VTT files in Files or any text/notes editor afterward."
+            "title": "Keep a copy in Files",
+            "text": "Tap Save to Files, choose a folder and confirm. For a project with several videos, keep each subtitle file next to its matching clip."
           },
           {
-            "title": "Share directly to another app",
-            "text": "Tap Share to open the iOS share sheet and hand the caption files off to AirDrop, Mail, Notes, or an editing app. Only download and reuse captions you own or have permission to work with."
+            "title": "Send to another app",
+            "text": "Tap Share and choose a destination from the iOS share sheet. Only download and reuse captions you own or have permission to work with."
           }
         ]
       }

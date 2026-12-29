@@ -3,13 +3,13 @@ import type { AndroidProductCopy } from '../android-product';
 export const androidProduct = {
  title: 'ClipDock pour Android | Téléchargement et outils vidéo',
  description: 'Enregistrez les vidéos web compatibles sur Android, collez des liens avec le bouton flottant et coupez ou convertissez vos fichiers. Découvrez le quota gratuit et Premium.',
- heading: 'Gardez la vidéo. Continuez à créer.',
- intro: 'ClipDock pour Android réunit le téléchargement depuis des liens compatibles, un navigateur de vidéos web, une bibliothèque multimédia et des outils locaux pour la vidéo et le son. Choisissez le contenu, vérifiez la qualité disponible, puis enregistrez ou partagez le résultat.',
+ heading: 'Enregistrer et monter des vidéos sur Android',
+ intro: 'Collez le lien de partage ou ouvrez la page dans le navigateur de ClipDock. Choisissez la qualité et le format parmi les options proposées. La vidéo téléchargée apparaît dans la bibliothèque de l’application.',
  requirements: 'Android 8.0 ou version ultérieure · Application à télécharger gratuitement · Achats intégrés',
- featuresTitle: 'Du lien au fichier prêt à utiliser',
+ featuresTitle: 'Du lien à la vidéo enregistrée',
  features: [
   { title: 'Télécharger depuis les liens compatibles', text: 'Collez un lien partagé depuis une source compatible, comme X, Instagram, Facebook, TikTok, Douyin, Xiaohongshu ou Bilibili. Les liens directs HTTP/HTTPS vers des fichiers multimédias et certains flux HLS à la demande sont également acceptés. Choisissez parmi les qualités et formats proposés par la source ; leur disponibilité dépend de chaque lien.' },
-  { title: 'Copier, puis toucher le bouton flottant', text: 'Lorsque ClipDock est ouvert, vous pouvez activer le remplissage ou le téléchargement automatique des liens. Pour utiliser un lien copié dans une autre application, activez la commande flottante facultative et autorisez son affichage par-dessus les autres applications. Copiez le lien, puis touchez le bouton flottant. Les téléchargements déjà lancés peuvent se poursuivre en arrière-plan avec une notification visible.' },
+  { title: 'Copier, puis toucher le bouton flottant', text: 'Revenez dans ClipDock pour coller le lien, ou activez le remplissage ou le téléchargement automatique dans l’application. Pour rester dans l’autre application, autorisez la superposition, copiez le lien et touchez le bouton flottant. Une notification indique la progression du téléchargement en arrière-plan.' },
   { title: 'Repérer une vidéo sur une page web', text: 'Ouvrez la page dans le navigateur de vidéos web intégré et lancez la lecture. Maintenez le doigt sur une vidéo compatible ou ouvrez la liste des vidéos détectées pour choisir une ressource. Les contenus protégés par DRM et les flux en direct ne sont pas pris en charge. Vous pouvez ajouter des pages aux favoris et rouvrir des adresses récentes.' },
   { title: 'Organiser et traiter vos fichiers', text: 'Prévisualisez, renommez, recherchez, filtrez et partagez vidéos, images et fichiers audio. Importez des fichiers locaux pour les couper, les convertir, les assembler, ajuster le cadre, les faire pivoter ou modifier le son. D’autres outils permettent d’ajouter des filigranes, de créer des GIF ou des Motion Photos et d’extraire des images. Vérifiez le résultat avant de l’enregistrer ou de le partager ; les options disponibles dépendent de la version et des achats effectués.' },
  ],

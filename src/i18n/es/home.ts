@@ -39,7 +39,7 @@ export const featureSections = [
 		kicker: "Reproduce y detecta recursos",
 		title: "Mantén pulsado para descargar",
 		description:
-			"Entra en «Vídeo web», abre la página y reproduce el vídeo. Si hay anuncios, sáltalos o espera a que terminen. Mantén pulsado el vídeo para elegir un recurso descargable, o consulta los vídeos detectados con el botón inferior. La disponibilidad depende del sitio y de las condiciones de acceso.",
+			"Si ves la pestaña de vídeos web, abre la página allí. Espera a que termine la publicidad y mantén pulsado el vídeo que quieres guardar. También puedes elegirlo en la lista de vídeos detectados.",
 		points: ["Detecta vídeos descargables en la página", "Elige el recurso en la lista de detección", "Mantén pulsado el vídeo que se está reproduciendo"],
 		placeholder: "Captura de una descarga desde el navegador integrado",
 		tone: "coral",
@@ -49,7 +49,7 @@ export const featureSections = [
 		video: "batch-playlist",
 		kicker: "Descargas por lotes",
 		title: "Elige una lista y descarga en lote",
-		description: "Pega un enlace compatible de canal, perfil, lista de reproducción o hashtag. Carga la lista, selecciona los vídeos o imágenes que quieras y añádelos a la cola. Las listas se cargan por páginas; la versión gratuita permite cargar las primeras 2 páginas. Los resultados disponibles no siempre incluyen todas las publicaciones.",
+		description: "Si ves la opción de descarga por lotes, pega el enlace de un perfil o una lista de reproducción. Carga la lista y añade a la cola los elementos que elijas. Puedes cargar gratis las dos primeras páginas. Para ver más necesitas VIP de pago.",
 		points: ["Ver compatibilidad de las descargas por lotes"],
 		platformDetails: "Compatible con YouTube (canales, Shorts, hashtags y listas de reproducción), Instagram y TikTok (perfiles y hashtags), Douyin y Bilibili (perfiles y colecciones), y perfiles de X (Twitter), Weibo y Haokan Video, entre otros. Los tipos de enlace y el alcance de las listas varían según la plataforma.",
 		placeholder: "Captura de descargas por lotes de canales, perfiles y listas de reproducción",
@@ -60,7 +60,7 @@ export const featureSections = [
 		number: "05",
 		kicker: "Extraer subtítulos de YouTube",
 		title: "Guarda los subtítulos por separado",
-		description: "Pega un enlace de YouTube para extraer los subtítulos que ya ofrece el vídeo. Elige los idiomas y el formato de archivo, y guárdalos en Archivos o compártelos con otra app para leerlos, organizarlos y usarlos después.",
+		description: "Si aparece la pestaña de subtítulos, pega el enlace de un vídeo de YouTube. Elige un idioma entre las pistas existentes y comprueba qué formatos admite la pista elegida.",
 		points: ["Admite pistas existentes en varios idiomas y subtítulos autogenerados", "Selecciona varias pistas y elige entre siete formatos, como SRT y VTT", "Guarda en Archivos o comparte directamente"],
 		carousel: true,
 		tutorial: "extract-youtube-subtitles-iphone",
@@ -85,7 +85,7 @@ export const tools = [
 	{ mark: "MARK", slug: "add-watermark-video-iphone", title: "Agregar marca de agua", description: "Añade texto o una imagen como marca en tus vídeos." },
 	{ mark: "GIF", slug: "video-to-gif-iphone", title: "Vídeo a GIF", description: "Convierte un fragmento en un GIF animado para compartirlo." },
 	{ mark: "LIVE", slug: "video-to-live-photo-iphone", title: "Vídeo a Live Photo", description: "Convierte un vídeo en una Live Photo." },
-	{ mark: "FRAMES", slug: "capture-video-frames-iphone", title: "Captura de video", description: "Extrae un fotograma o usa los modos de captura por lotes, inteligente y de vista previa grande." },
+	{ mark: "FRAMES", slug: "capture-video-frames-iphone", title: "Captura de video", description: "Guardar un fotograma es gratis. La captura por lotes, la captura inteligente y la hoja de vista previa requieren VIP." },
 	{ mark: "MD5", slug: "change-video-md5-iphone", title: "Cambiar MD5", description: "Modifica el valor MD5 del archivo de vídeo." },
 ];
 
@@ -93,12 +93,12 @@ export const faqs = [
 	{
 		question: "¿Qué enlaces admite ClipDock?",
 		answer:
-			`ClipDock admite ${supportedPlatforms}.`,
+			"Para guardar un vídeo, copia el enlace de la propia publicación. Si tienes el enlace de un perfil o una lista de reproducción, busca la opción de descarga por lotes.",
 	},
 	{
 		question: "¿Por qué no se detectan algunos enlaces?",
 		answer:
-			"Los cambios en la página, el inicio de sesión, las restricciones regionales, la conexión, los recursos caducados, el DRM o los controles de acceso pueden impedir la detección. Comprueba que el enlace se abra correctamente y vuelve a intentarlo.",
+			"Abre el enlace en el navegador. Si te lleva al perfil, copia el enlace desde la publicación. El acceso puede fallar si el vídeo exige iniciar sesión, tiene restricciones regionales o ya no está disponible.",
 	},
 	{
 		question: "¿Dónde se guardan los vídeos descargados?",
@@ -126,8 +126,8 @@ export const faqs = [
 export const ui = {
   "ogAlt": "ClipDock: descargador de vídeos para iPhone, iPad y Android",
   "eyebrow": "iPhone · iPad · Android",
-  "heroLine1": "Copia el enlace.",
-  "heroLine2": "Guarda el vídeo.",
+  "heroLine1": "Descarga vídeos",
+  "heroLine2": "desde un enlace",
   "heroDescription": "Guarda vídeos, imágenes y audio de enlaces compatibles. Organiza archivos y recorta, convierte o redimensiona vídeos locales en iPhone, iPad y Android. Las funciones y fuentes disponibles varían por plataforma.",
   "freeDownload": "Descargar gratis",
   "qrLabel": "Escanea para elegir ClipDock para iPhone, iPad o Android",
@@ -142,8 +142,8 @@ export const ui = {
   "demoSuffix": " · Demostración",
   "progress": "Progreso de reproducción del vídeo",
   "toolsKicker": "Después de descargar",
-  "toolsTitle": "Tus herramientas de vídeo, a mano",
-  "toolsDescription": "Guardar es solo el primer paso. ClipDock también reúne herramientas para recortar, convertir, unir y compartir tus vídeos.",
+  "toolsTitle": "Edita tus vídeos en el móvil",
+  "toolsDescription": "Elige un vídeo de Fotos, Archivos o tus descargas. Recorta el inicio de una grabación o une varias tomas en un solo vídeo.",
   "readTutorial": "Leer tutorial",
   "trustKicker": "Funciones y límites claros",
   "trustTitle": "Descarga con los límites claros.",
@@ -157,9 +157,9 @@ export const ui = {
   "trustLabel3": "Guarda contenido que puedas usar",
   "trustText3": "No elude DRM, pagos, controles de acceso ni restricciones de las plataformas.",
   "faqKicker": "Preguntas frecuentes",
-  "faqTitle": "Resuelve tus dudas antes de descargar.",
-  "closingKicker": "¿Tienes otro enlace para guardar?",
-  "closingTitle": "Tus vídeos, siempre a mano.",
+  "faqTitle": "Enlaces, descargas y archivos guardados",
+  "closingKicker": "App Store y Google Play",
+  "closingTitle": "Elige tu versión de ClipDock",
   "closingDescription": "Disponible gratis en App Store y Google Play, con compras dentro de la app. Los límites gratuitos y las funciones varían por plataforma.",
   "storeDownload": "Descargar en el App Store",
   "closingQr": "Escanea para elegir ClipDock para iPhone, iPad o Android"

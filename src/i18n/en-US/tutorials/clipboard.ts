@@ -1,7 +1,7 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "copy-link-auto-download-iphone": {
-    "title": "Download videos by copying links on iPhone, without switching apps",
+    "title": "How to download videos as you copy links on iPhone",
     "description": "Set up automatic downloads from copied links in ClipDock on iPhone. Check the floating window, paste permission and task status.",
     "intro": "To queue videos from different accounts as you browse, keep ClipDock’s Picture in Picture window open and use Copy link on each post. Try one link first and check Manager before copying the next.",
     "overview": {
@@ -13,7 +13,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Several posts from one creator",
-          "text": "Use Batch to select posts from a profile in one place.",
+          "text": "If Batch appears under Extract, paste the creator’s profile link there and tap Load list to choose several posts at once.",
           "link": {
             "href": "/articles/batch-download-tiktok-profile-iphone/",
             "label": "Choose Instagram or TikTok posts"
@@ -24,7 +24,7 @@ export const copy: Record<string, TutorialCopy> = {
     "tips": [
       {
         "title": "Nothing appears in Manager",
-        "text": "If you denied paste access, return to Extract → Video and tap Paste yourself. Check the address and tap Extract. If manual extraction works, check paste permission and the three switches before trying again."
+        "text": "If you denied access, open ClipDock in iOS Settings and check Paste from Other Apps. To test a single link, touch and hold the input field in Extract and choose Paste from the system menu."
       }
     ],
     "faq": [
@@ -40,18 +40,18 @@ export const copy: Record<string, TutorialCopy> = {
     "steps": [
       {
         "title": "Enable the three switches",
-        "text": "Open Extract → Video. Turn on Fill from Clipboard, Auto-download Links and Detect in Background. Allow pasting if iOS asks."
+        "text": "Open Extract. Choose Video if you see tabs, then expand Clipboard Settings if the switches are hidden. Turn on Fill from Clipboard, Auto-download Links and Detect in Background. Allow pasting if iOS asks."
       },
       {
         "title": "Leave the floating window open",
-        "text": "Switch to the app with your video. Look for ClipDock’s Picture in Picture window. If it disappears, reopen ClipDock before trying again."
+        "text": "Switch to the app with your video. Look for “Copy a link to download” in ClipDock’s Picture in Picture window. If it disappears, reopen ClipDock before trying again."
       },
       {
         "title": "Copy one link",
-        "text": "Open the post’s share menu and tap Copy link. Wait for the task to appear before copying another link."
+        "text": "Tap Copy link in the post’s share menu. Wait for the floating window to show that a download has started before copying another link."
       },
       {
-        "title": "Check Manager",
+        "title": "Check the first download in Manager",
         "text": "Open Active to see the queue or Done to play the file. If the task appears under Failed, open it to read the error."
       }
     ],
@@ -60,7 +60,7 @@ export const copy: Record<string, TutorialCopy> = {
       "kind": "clipboard",
       "shot": "clipboard-demo",
       "title": "Watch one link go into the queue",
-      "note": "Look for the floating window when the app changes. If you close it, return to ClipDock to paste the link manually."
+      "note": "After Copy link, look for the download notification. Near the end of the recording, Manager shows the new tasks. To confirm that a download finished, open the file in Done."
     }
   },
   "copy-tiktok-links-background": {

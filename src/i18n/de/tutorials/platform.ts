@@ -3,13 +3,13 @@ export const copy: Record<string, TutorialCopy> = {
   "download-tiktok-video-iphone": {
     "title": "Videos von Twitter (X), Instagram, TikTok und Facebook auf dem iPhone speichern",
     "description": "So kopierst du den Link zu einem Beitrag, wählst das Video in ClipDock aus und speicherst es in der Fotos-App.",
-    "intro": "Kopiere den Link zum Beitrag und füge ihn in ClipDock unter „Extraktion“ → „Video“ ein. Öffne den fertigen Download und tippe auf „In Fotos speichern“. Lade nur eigene Videos oder solche mit Erlaubnis herunter.",
+    "intro": "Kopiere den Link zum Beitrag und füge ihn in ClipDock unter „Extraktion“ ein. Öffne den fertigen Download und tippe auf „In Fotos speichern“. Lade nur eigene Videos oder solche mit Erlaubnis herunter.",
     "overview": {
       "title": "Den richtigen Beitrag teilen",
       "sections": [
         {
-          "title": "Twitter (X)",
-          "text": "Öffne bei Zitaten den Originalbeitrag mit dem Video. Kopiere den Link über „Teilen“ und prüfe das Vorschaubild.",
+          "title": "X (Twitter)",
+          "text": "Öffne bei Zitaten den Originalbeitrag mit dem Video. Im abgebildeten Teilen-Menü steht „Copy Link“ unten links. „Set up“ gehört zu X Chat.",
           "illustration": {
             "id": "x-copy-orange",
             "label": "Teilen-Menü in X ansehen"
@@ -25,7 +25,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Facebook",
-          "text": "Kopiere über „Teilen“ den Link zum Video. Falls Fotos die WebM-Datei ablehnt, wähle eine verfügbare MP4-Version oder konvertiere die Datei.",
+          "text": "Kopiere über „Teilen“ den Link zum Video. Im Beispiel liegt 1080p als WebM vor, 720p als MP4. Wenn Fotos die WebM-Datei ablehnt, probiere die MP4-Version.",
           "illustration": {
             "id": "facebook-select-quality",
             "label": "Verfügbare Formate vergleichen"
@@ -50,7 +50,7 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "question": "Kann ich einen Profillink verwenden?",
-        "answer": "Für ein einzelnes Video brauchst du den Link zum Beitrag. Für mehrere Beiträge eines unterstützten Profils verwende „Stapel“."
+        "answer": "Für ein einzelnes Video brauchst du den Link zum Beitrag. Wenn du den Reiter „Stapel“ siehst, kannst du dort auch den Link eines unterstützten Profils einfügen und mehrere Beiträge auswählen."
       }
     ],
     "steps": [
@@ -60,11 +60,11 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Video in ClipDock auswählen",
-        "text": "Tippe unter „Extraktion“ → „Video“ auf „Einfügen“ und dann auf „Extrahieren“. Vergleiche bei mehreren Treffern Vorschaubild, Format und Dateigröße."
+        "text": "Tippe unter „Extraktion“ auf „Einfügen“ und dann auf „Extrahieren“. Vergleiche bei mehreren Treffern Vorschaubild, Format und Dateigröße."
       },
       {
         "title": "Fortschritt prüfen",
-        "text": "Öffne die Verwaltung. Sobald der Download abgeschlossen ist, findest du die Datei unter „Abgeschlossen“ (Done)."
+        "text": "Öffne „Verwaltung“. Sobald der Download abgeschlossen ist, findest du die Datei unter „Fertig“ (Done)."
       },
       {
         "title": "Video in Fotos sichern",
@@ -348,31 +348,31 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots zeigen Bilibili in der englischen App-Oberfläche; die Quellinhalte können anderssprachig sein. Sie zeigen die Speicherfunktion, keinen erfolgreichen Speichervorgang in Fotos. Medien, Format und Qualität hängen vom Link ab. Das Beispiel lädt über b23.tv ein einzelnes Video, dessen Titel „背景音乐版“ (Version mit Hintergrundmusik) enthält. Der Download aller Teile wird nicht gezeigt."
   },
   "download-youtube-video-iphone": {
-    "title": "YouTube-Videos auf dem iPhone herunterladen und in Fotos speichern",
-    "description": "Speichere eigene oder freigegebene YouTube-Videos direkt in Fotos oder Dateien auf iPhone und iPad: Auflösungen vergleichen, laden und offline sichern.",
-    "intro": "Öffne das Video, das du mit Erlaubnis speichern möchtest. Kopiere den Link über „Teilen“ und füge ihn in ClipDock unter „Video“ ein. Prüfe vor dem Speichern die Tonspur.",
+    "title": "Ein YouTube-Video auf dem iPhone laden und in Fotos sichern",
+    "description": "So vergleichst du in ClipDock die verfügbaren Auflösungen eines YouTube-Videos, prüfst den Ton und speicherst den Download in Fotos.",
+    "intro": "Bei „Qualität auswählen“ siehst du, wie viel Platz das Video voraussichtlich braucht. Ob der Ton stimmt, hörst du erst beim Abspielen. Öffne dazu den fertigen Download in ClipDock, bevor du ihn in Fotos sicherst.",
     "overview": {
-      "title": "Einzelvideo oder Playlist?",
+      "title": "Welche Version des Videos soll ich laden?",
       "sections": [
         {
-          "title": "YouTube-App-Cache vs. Videodatei in Apple Fotos",
-          "text": "Heruntergeladene Videos in der YouTube-App lassen sich weder in der Fotos-App ablegen noch in Schnittprogrammen öffnen. ClipDock speichert erlaubte öffentliche Videos zuerst lokal unter „Verwaltung“, sodass du Bild und Ton prüfen kannst, bevor du sie nach Fotos oder „Dateien“ exportierst. DRM-geschützte Inhalte, Mitgliedschaften oder private Videos werden nicht umgangen."
+          "title": "Den Link zum Video wählen",
+          "text": "Öffne ein eigenes öffentliches Video oder eines, das du mit Erlaubnis herunterladen darfst. Für ClipDock brauchst du den Link aus dem Teilen-Menü von YouTube. DRM-geschützte Inhalte, Mitgliedschaften oder private Videos werden nicht umgangen."
         },
         {
-          "title": "Auflösung wählen und auf Tonspuren achten",
-          "text": "Unter „Qualität auswählen“ (Select Quality) siehst du Auflösung, Dateiformat und geschätzte Größe für genau diesen Link. Höhere Stufen sind schärfer, belegen aber mehr Speicher; erwischst du bei einem Video einmal eine Spur ohne Ton, wähle beim nächsten Versuch eine andere kombinierte Variante in der Liste."
+          "title": "Wie viel Platz spart 720p?",
+          "text": "Für das Video im Bild schätzt ClipDock die Größe der MP4-Datei bei 1080p auf 85 MB, bei 720p auf 37,7 MB. Wenn du Platz sparen willst, lohnt sich hier die kleinere Variante. Für feine Schrift im Bild kann die höhere Auflösung wichtiger sein. Der blaue Haken markiert deine Wahl. Über die Tonspur sagt er nichts aus."
         },
         {
-          "title": "Einzelvideo vs. komplette YouTube-Playlist",
-          "text": "Dieser Ablauf lädt genau ein Video pro Link. Möchtest du mehrere Folgen einer Reihe oder eines Kurses zusammen herunterladen, füge den Playlist-Link einfach im Stapel-Tab ein.",
+          "title": "Mehrere Folgen auswählen",
+          "text": "Wenn du in „Extraktion“ den Reiter „Stapel“ siehst, kannst du dort den Link zur Playlist einfügen und mehrere Folgen markieren.",
           "link": {
-            "label": "Eine ganze YouTube-Playlist im Stapel laden",
+            "label": "Videos aus einer YouTube-Playlist auswählen",
             "href": "/de/articles/download-youtube-playlist-iphone/"
           }
         },
         {
-          "title": "Nur Untertitel oder die Tonspur gesucht?",
-          "text": "Wenn du lediglich das Gesprochene als Textdatei brauchst, ziehst du vorhandene Untertitel direkt über die URL als SRT oder VTT – ganz ohne Videodownload.",
+          "title": "Das Gesprochene mitlesen",
+          "text": "Für eine Textdatei mit Zeitangaben genügt der Videolink. Falls deine Version den Reiter „Untertitel“ hat, siehst du dort, welche Sprachen und Formate für das Video verfügbar sind.",
           "link": {
             "label": "YouTube-Untertitel als SRT oder VTT extrahieren",
             "href": "/de/articles/extract-youtube-subtitles-iphone/"
@@ -382,40 +382,40 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Das heruntergeladene YouTube-Video hat keinen Ton",
-        "text": "Manche hochauflösenden Streams trennen Bild und Ton. Extrahiere den Link erneut und wähle unter „Qualität auswählen“ eine andere tatsächlich verfügbare Videoquelle mit Ton – oder kombiniere Video und eigene Audiospur nachträglich über „Audio und Video zusammenführen“."
+        "title": "Das Video bleibt stumm",
+        "text": "Suche in YouTube eine Stelle, an der jemand spricht. Spiele dieselbe Stelle in ClipDock ab und prüfe die Wiedergabelautstärke. Hörst du nur auf YouTube etwas, rufe den Link erneut auf und probiere eine andere verfügbare Auflösung. Prüfe auch diese Datei vor dem Speichern."
       }
     ],
     "faq": [
       {
-        "question": "Kann ich so auch einen ganzen YouTube-Kanal oder eine Playlist herunterladen?",
-        "answer": "Nein, „Extraktion“ → „Video“ verarbeitet jeweils einen einzelnen Videolink. Für mehrere Videos auf einmal kopiere den Playlist-Link und wechsle zu „Extraktion“ → „Stapel“."
+        "question": "Warum startet der Download ohne Auswahl?",
+        "answer": "Wenn du eine Standardqualität festgelegt hast, aktiviere in den „Download-Einstellungen“ wieder „Nach Qualität für manuelle Downloads fragen“. Füge den Link von Hand ein und lass ClipDock geöffnet. Automatische Downloads verwenden weiter die Standardqualität."
       },
       {
-        "question": "Stehen bei jedem YouTube-Video 1080p oder HD bereit?",
-        "answer": "Nein. Welche Auflösungen und Formate unter „Qualität auswählen“ erscheinen, hängt immer von der hochgeladenen Quelle, der Plattform-Antwort und den Zugriffsbedingungen des konkreten Videos ab."
+        "question": "Woran erkenne ich, dass ClipDock Bild und Ton noch zusammenfügt?",
+        "answer": "Liefert die Quelle Bild und Ton getrennt, lädt ClipDock beide Spuren und fügt sie automatisch zusammen. Währenddessen steht beim Auftrag „Zusammenführen“. Warte, bis das Video unter „Fertig“ erscheint."
       }
     ],
     "steps": [
       {
-        "title": "Freigabelink des YouTube-Videos kopieren",
-        "text": "Öffne das Video in der YouTube-App oder in Safari, tippe auf „Teilen“ (Share) und wähle „Link kopieren“ (Copy link). Für eine ganze Serie kopiere stattdessen die Playlist-Adresse."
+        "title": "Den Videolink kopieren",
+        "text": "Öffne das Video auf YouTube und wähle „Teilen“ → „Link kopieren“. Läuft es gerade in einer Playlist, nutze die Teilen-Taste am Video selbst."
       },
       {
-        "title": "Link in ClipDock unter „Extraktion“ → „Video“ einfügen",
-        "text": "Wechsle zu ClipDock, öffne „Extraktion“ (Extract) → „Video“, tippe unter „Aus Link extrahieren“ (Extract from Link) auf „Einfügen“ (Paste) und bestätige mit „Extrahieren“ (Extract)."
+        "title": "Den Link in ClipDock einfügen",
+        "text": "Füge unter „Extraktion“ den Link zum einzelnen Video ein. Ist der falsche Link eingetragen, kopiere ihn in YouTube erneut. Tippe dann auf „Extrahieren“."
       },
       {
-        "title": "Auflösung, Format und geschätzte Größe vergleichen",
-        "text": "Prüfe unter „Qualität auswählen“ (Select Quality) das Vorschaubild und vergleiche Auflösung, Containerformat und Dateigröße der angebotenen Optionen. Tippe auf die passende Variante und auf „Herunterladen“ (Download)."
+        "title": "Die Auflösung nur für diesen Download wählen",
+        "text": "Vergleiche unter „Qualität auswählen“ (Select Quality) die angebotenen Varianten. Tippe auf die gewünschte Auflösung. Lass den Schalter über „Herunterladen“ aus, wenn du beim nächsten Video wieder wählen möchtest. Starte den Download."
       },
       {
-        "title": "Download-Fortschritt in „Verwaltung“ ansehen",
-        "text": "Tippe auf „Aufgabe anzeigen“ (View Task) oder öffne „Verwaltung“ (Manager), um Fortschritt, Tempo und Restzeit bis zum Abschluss abzuwarten."
+        "title": "Den Auftrag öffnen",
+        "text": "Tippe auf „Aufgabe anzeigen“ oder öffne „Verwaltung“ (Manager). Unter „Fertig“ (Done) findest du den Download anhand von Titel und Vorschaubild."
       },
       {
-        "title": "Bild sowie Ton prüfen und in Fotos sichern",
-        "text": "Spiele das Video unter „Verwaltung“ → „Abgeschlossen“ (Done im Screenshot) kurz an, damit Bild und Ton stimmen. Falls automatisches Speichern aus ist, tippe auf „In Fotos speichern“ (Save to Photos) und erlaube beim ersten Mal den Mediathek-Zugriff."
+        "title": "Bild und Ton prüfen und das Video sichern",
+        "text": "Tippe auf die Wiedergabetaste. Achte bei einer gesprochenen Passage darauf, ob Bild und Ton synchron sind. Falls automatisches Speichern aus ist, tippe auf „In Fotos speichern“ (Save to Photos) und erlaube beim ersten Mal den Mediathek-Zugriff."
       }
     ],
     "exampleNote": "Die Screenshots zeigen den YouTube-Ablauf in der englischen App-Oberfläche; die Quellinhalte können anderssprachig sein. Zu sehen ist die Speicherfunktion, kein erfolgreicher Speichervorgang in Fotos. Verfügbare Medien, Formate und Qualität hängen von deinem Link ab."
@@ -491,28 +491,28 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "download-x-twitter-video-iphone": {
     "title": "Videos von X (Twitter) auf dem iPhone herunterladen",
-    "description": "Speichere eigene oder freigegebene Videos aus X-Beiträgen direkt in Apple Fotos auf iPhone oder iPad: richtigen Post-Link kopieren, Auflösung wählen und laden.",
+    "description": "So findest du bei einem Zitat auf X den Beitrag mit dem Video, vergleichst die MP4-Versionen in ClipDock und sicherst den Download in Fotos.",
     "intro": "Bei einem Zitat auf X kann das Video im Originalbeitrag stecken. Öffne diesen Beitrag und kopiere den Link über „Teilen“. Vergleiche die Vorschau in ClipDock mit dem Original.",
     "overview": {
-      "title": "Den Beitrag mit dem Video finden",
+      "title": "Welchen Link brauche ich auf X?",
       "sections": [
         {
-          "title": "Warum sich X-Videos nicht einfach gedrückt halten lassen",
-          "text": "Anders als bei Fotos erlaubt iOS auf X kein direktes Sichern von Videostreams aus der Timeline. ClipDock holt öffentliche Videobeiträge, die du speichern darfst, als reguläre Videodatei in den Bereich „Verwaltung“ und von dort in deine Mediathek."
+          "title": "Zitat und Original unterscheiden",
+          "text": "Schau nach, in welchem Beitrag das Vorschaubild steht. Gehört das Video zum zitierten Beitrag, tippe zuerst auf dessen Text, um ihn zu öffnen. Nutze dann das Teilen-Menü dieses Beitrags. Lade nur eigene Videos oder solche herunter, die du speichern darfst."
         },
         {
-          "title": "„Copy Link“ unten links statt „Set up“ in der Mitte (X Chat)",
-          "text": "Im Teilen-Menü von X sitzt genau in der Mitte ein auffälliger „Set up“-Button – der gehört allerdings zu X Chat. Die eigentliche Taste „Link kopieren“ (Copy Link) liegt unten links; achte bei Zitat-Posts außerdem darauf, den Link des Beitrags mit dem tatsächlichen Video zu kopieren."
+          "title": "Wo steht „Link kopieren“?",
+          "text": "Im abgebildeten Teilen-Menü findest du „Copy Link“ unten links. Die große Schaltfläche „Set up“ in der Mitte richtet X Chat ein. Je nach App-Version kann das Menü anders aussehen."
         },
         {
-          "title": "Mehrere MP4-Auflösungen unter „Qualität auswählen“ abwägen",
-          "text": "X liefert für viele Clips mehrere Qualitätsstufen parallel aus – von kompakten Versionen für schnelle Chats bis zu schärferen HD-Streams. Vergleiche Auflösung, Format und geschätzte Megabyte vor dem Antippen von „Herunterladen“."
+          "title": "Drei MP4-Versionen desselben Beitrags",
+          "text": "Für das Video im Bild schätzt ClipDock 1,2 MB bei 720p, 533 KB bei 480p und 264 KB bei 360p. Wenn im Video kleine Schrift lesbar bleiben soll, nimm hier 720p. Für eine kurze Vorschau kann eine kleinere Datei genügen."
         },
         {
-          "title": "Nur die Tonspur des X-Videos als M4A sichern?",
-          "text": "Sobald der Clip lokal geladen ist, extrahierst du seine Tonspur mit einem Tipp als separate .m4a-Datei in „Dateien“ – praktisch für Sprachmitschnitte oder Musik.",
+          "title": "Nur den Ton weiterverwenden",
+          "text": "Öffne nach dem Download „Verarbeitung“ → „Audio extrahieren“ und wähle das Video aus. Sobald die M4A-Datei fertig ist, kannst du sie über „Datei teilen“ in „Dateien“ sichern.",
           "link": {
-            "label": "Tonspur aus dem gespeicherten Video extrahieren",
+            "label": "Die Tonspur als M4A speichern",
             "href": "/de/articles/extract-audio-iphone/"
           }
         }
@@ -520,40 +520,40 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Der Beitrag wird geladen, enthält aber das falsche oder kein Video",
-        "text": "Kontrolliere, ob du wirklich den Link zum Originalbeitrag mit dem Video kopiert hast – statt einer Antwort, einem Zitat-Post oder einer Profilseite. Geschützte Konten und Beiträge mit Anmeldepflicht lassen sich über öffentliche Links nicht abrufen."
+        "title": "Die Vorschau zeigt einen anderen Clip",
+        "text": "Öffne die kopierte Adresse in deinem Browser und prüfe, ob du bei einer Antwort, einem Zitat oder dem gewünschten Beitrag landest. Enthält der Beitrag mehrere Videos, vergleiche die Vorschaubilder in ClipDock."
       }
     ],
     "faq": [
       {
         "question": "Lassen sich Videos von geschützten oder anmeldepflichtigen X-Konten laden?",
-        "answer": "Nein. Ein kopierter Freigabelink umgeht weder private Follower-Freigaben noch Altersbeschränkungen oder eine Anmeldeschranke auf X."
+        "answer": "Der Link allein gewährt keinen Zugriff auf geschützte Beiträge. Die Freigaben des Kontos, Altersbeschränkungen und Anmeldepflichten auf X gelten weiterhin."
       },
       {
-        "question": "Kann ich aus dem gespeicherten X-Video anschließend nur den Ton exportieren?",
-        "answer": "Ja. Lade das Video zuerst in ClipDock herunter und öffne danach unter „Verarbeitung“ das Werkzeug „Audio extrahieren“, um die Tonspur separat als M4A zu sichern."
+        "question": "Warum fehlt die Auswahl zwischen 720p, 480p und 360p?",
+        "answer": "Die drei Auflösungen gehören zum Beispiel. Welche Varianten du siehst, hängt vom Beitrag ab. Startet der Download ohne Rückfrage, prüfe in den „Download-Einstellungen“, ob „Nach Qualität für manuelle Downloads fragen“ aktiviert ist."
       }
     ],
     "steps": [
       {
-        "title": "Post-Link auf X unten links kopieren",
-        "text": "Öffne auf X den Beitrag mit dem Video, tippe auf Teilen und wähle unten links „Link kopieren“ (Copy Link) – die Schaltfläche „Set up“ in der Mitte gehört zu X Chat."
+        "title": "Den Beitrag auf X teilen",
+        "text": "Tippe beim Beitrag mit dem gewünschten Video auf „Teilen“ und wähle „Link kopieren“ (Copy Link)."
       },
       {
-        "title": "Link in ClipDock übergeben und extrahieren",
-        "text": "Öffne in ClipDock „Extraktion“ (Extract) → „Video“, tippe unter „Aus Link extrahieren“ (Extract from Link) auf „Einfügen“ (Paste) und bestätige mit „Extrahieren“ (Extract)."
+        "title": "Die Adresse einfügen",
+        "text": "Öffne „Extraktion“ in ClipDock. Ist der Reiter „Video“ vorhanden, wähle ihn aus. Füge die Adresse ein und tippe auf „Extrahieren“."
       },
       {
-        "title": "Passende Auflösung unter „Qualität auswählen“ festlegen",
-        "text": "Prüfe Vorschaubild, Auflösung, Format und geschätzte Größe, wähle deine gewünschte Variante und tippe auf „Herunterladen“ (Download)."
+        "title": "Das Vorschaubild mit dem Beitrag vergleichen",
+        "text": "Stimmt die Vorschau unter „Qualität auswählen“ mit dem Video auf X überein? Wähle dann die Auflösung und tippe auf „Herunterladen“."
       },
       {
-        "title": "Download-Status in „Verwaltung“ prüfen",
-        "text": "Tippe auf „Aufgabe anzeigen“ (View Task) oder öffne „Verwaltung“ (Manager), um Fortschritt, Tempo und Restzeit bis zum Abschluss abzuwarten."
+        "title": "Den Download finden",
+        "text": "Tippe auf „Aufgabe anzeigen“, um den Auftrag zu öffnen. Wenn du inzwischen zu X zurückgekehrt bist, findest du das geladene Video später unter „Verwaltung“ → „Fertig“ (Done)."
       },
       {
-        "title": "Video kontrollieren und in Fotos ablegen",
-        "text": "Öffne den fertigen Clip unter „Verwaltung“ → „Abgeschlossen“ (Done im Screenshot), prüfe Bild sowie Ton und sichere ihn über „In Fotos speichern“ (Save to Photos), sofern automatisches Speichern nicht aktiv ist."
+        "title": "Das Video in Fotos sichern",
+        "text": "Spiele den Clip ab und prüfe, ob Bild und Ton zum Beitrag passen. Ist automatisches Speichern ausgeschaltet, tippe auf „In Fotos speichern“ (Save to Photos)."
       }
     ],
     "exampleNote": "Die Screenshots zeigen X in der englischen App-Oberfläche; Quellinhalte können anderssprachig sein. Sie zeigen die Speicherfunktion, keinen erfolgreichen Speichervorgang in Fotos. Medien, Format und Qualität hängen vom Link ab. „Set up“ in der Mitte des Teilen-Menüs gehört zu X Chat; „Copy Link“ befindet sich unten links."

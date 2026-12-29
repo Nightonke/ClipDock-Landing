@@ -2,7 +2,7 @@ export const categories = [
   {
     "id": "platform",
     "name": "下载教程",
-    "description": "保存单条视频、批量选择作品，或导出 YouTube 字幕。"
+    "description": "保存单集时用播放页链接。想从合集选几集，找「批量」入口。从不同平台逐条复制时，可开启自动下载。"
   },
   {
     "id": "clipboard",
@@ -22,7 +22,7 @@ export const categories = [
   {
     "id": "tools",
     "name": "文件处理教程",
-    "description": "裁剪、拼接、调整方向、转换格式，或把视频做成动图。"
+    "description": "视频已经在相册或「文件」里？按要改的部分选工具，比如剪去片头、转正画面或单独保存声音。"
   }
 ];
 export const platformNotes: Record<string, string> = {

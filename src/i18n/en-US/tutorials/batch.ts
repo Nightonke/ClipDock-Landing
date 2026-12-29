@@ -283,15 +283,15 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "download-youtube-playlist-iphone": {
-    "title": "How to batch download YouTube playlists on iPhone and iPad",
-    "description": "Load a YouTube playlist in ClipDock Batch on iPhone or iPad, pick specific episodes and batch quality, and queue the videos you own or have permission to save.",
-    "intro": "Open the playlist itself in YouTube and share its link. In ClipDock, paste the link into Extract → Batch and choose the episodes you have permission to save. You can review the list before you download anything.",
+    "title": "How to download videos from a YouTube playlist on iPhone and iPad",
+    "description": "Choose videos from a YouTube playlist in ClipDock, set a quality for the batch and find each finished download in Manager on iPhone or iPad.",
+    "intro": "Use Share on the playlist itself. If you see Batch under Extract in ClipDock, paste the playlist link there and choose the videos you have permission to save. You can review the list before you download anything.",
     "overview": {
-      "title": "Reading the counts in this playlist",
+      "title": "Which videos are in the queue?",
       "sections": [
         {
           "title": "One page, 24 items",
-          "text": "In step 3, one page returned 24 posts and 24 items. The button reads Add to queue (24) because all 24 are selected. Uncheck an episode to reduce that number."
+          "text": "In step 3, one page contains 24 posts and 24 items. All 24 are checked, so the button reads Add to queue (24). If you uncheck one, look for 23 on the button before you tap it."
         },
         {
           "title": "What Manager counts",
@@ -307,8 +307,8 @@ export const copy: Record<string, TutorialCopy> = {
     ],
     "faq": [
       {
-        "question": "Can I pick just a few episodes?",
-        "answer": "Yes. After Load list, select individual episodes and check the count on Add to queue."
+        "question": "How do I pick just two videos?",
+        "answer": "If all the videos are checked, tap Select loaded to clear the selection. Tap the two rows you want, then look for Add to queue (2)."
       },
       {
         "question": "Where do finished videos go?",
@@ -318,19 +318,19 @@ export const copy: Record<string, TutorialCopy> = {
     "steps": [
       {
         "title": "Copy the playlist link",
-        "text": "Use Share on the playlist page. Look for playlist?list= in the address. In ClipDock, go to Extract → Batch and tap Paste."
+        "text": "Tap Share on the playlist page and copy the link. The address shown here includes playlist?list=. In ClipDock, open Extract → Batch and tap Paste."
       },
       {
         "title": "Tap Load list",
-        "text": "Check the playlist title when the results arrive. Free accounts can load the first two pages. Loading more pages requires VIP."
+        "text": "The heading here is a playlist ID. Match the first few titles to the order on YouTube. The free version loads the first two pages. You need paid VIP to load more."
       },
       {
-        "title": "Choose episodes and quality",
-        "text": "Select loaded checks the items already on screen. Clear any you want to skip, choose Batch quality and check the number on Add to queue before tapping it."
+        "title": "Choose videos and quality",
+        "text": "Use the blue checkmarks to include or skip individual videos. Tap Batch quality to change the preference for this list, or keep Follow download settings. Tap Add to queue when the selection looks right."
       },
       {
-        "title": "Find the downloaded episodes",
-        "text": "Open Manager → Done. Match a title and play the file. In Failed, open the individual task to check its error before you retry."
+        "title": "Find a particular video in Manager",
+        "text": "In Active, Queued means a video is waiting. A percentage shows a transfer in progress. Find the title in Done to play it, or open the task in Failed to read the error."
       }
     ],
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
@@ -441,23 +441,23 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "The screenshots show a running queue, not completion of every download or a successful Photos save. Manager totals include other tasks and are not the result count for this batch. The shown account limits and media counts are examples."
   },
   "batch-download-tiktok-profile-iphone": {
-    "title": "How to batch download Instagram and TikTok videos on iPhone",
+    "title": "How to download several Instagram or TikTok videos on iPhone",
     "description": "Copy a creator’s profile link, filter posts by media type and queue several Instagram or TikTok videos in ClipDock.",
-    "intro": "Open the creator’s profile and copy its link. In ClipDock, go to Extract → Batch, load the list and check the videos you have permission to save. Downloading starts when you tap Add to queue.",
+    "intro": "Copy the creator’s profile link. If Batch appears under Extract in ClipDock, load the profile there and choose the videos you have permission to save. Watch for photos that are still checked when you switch filters.",
     "tips": [
       {
-        "title": "A profile list looks incomplete",
-        "text": "First confirm the creator name, loaded page count and your account’s loading limit. Check whether the missing item is publicly accessible on TikTok. Repeating the same profile submission does not guarantee that unavailable or unreturned posts will appear, and can create duplicate tasks."
+        "title": "A post is missing from the list",
+        "text": "Switch back to All and check the account name and how many pages have loaded. If you see the wrong creator, use Change link. A post you can see on the profile may still be unavailable for download."
       }
     ],
     "faq": [
       {
         "question": "Does loading a profile start downloading?",
-        "answer": "No. Select resources, check quality and count, then tap Add to queue."
+        "answer": "No. Load list shows what’s available. You start the downloads with Add to queue."
       },
       {
-        "question": "Will every post on the profile appear?",
-        "answer": "Not necessarily. Use the resources actually returned; do not treat the list as a complete backup of all historical or restricted content."
+        "question": "Why does Add to queue show more files than I can see?",
+        "answer": "The count includes selections hidden by the current filter. Switch to All to find them. To leave out photos, open Image and clear any blue checkmarks."
       },
       {
         "question": "Why are some items simply called Resource?",
@@ -467,7 +467,7 @@ export const copy: Record<string, TutorialCopy> = {
     "steps": [
       {
         "title": "Copy the profile link",
-        "text": "Check the creator’s name on Instagram or TikTok, then share the profile. The next screens use TikTok."
+        "text": "Start on the creator’s profile. Sharing a single Reel or TikTok video gives you the link to that post. The next screenshots show a TikTok profile."
       },
       {
         "title": "Paste the link in Batch",
@@ -479,37 +479,37 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Choose files and quality",
-        "text": "Filter by Video if you want to skip photos. Check the number on Add to queue before tapping it.",
+        "text": "Under Video, leave a blue checkmark beside each clip you want. Switch back to All to review the full selection, choose Batch quality and tap Add to queue.",
         "sections": [
           {
-            "title": "Filter and select media",
-            "text": "All shows every media type, Video filters videos, and Image filters images. Blue checkmarks show selected items. Adjust them as needed and check the total selection and Add to queue count before submitting, even when using the Video filter."
+            "title": "Recognize a carousel",
+            "text": "In the Instagram example, the rows marked Image · 1/5, 2/5 and 3/5 are separate photos from one post. Each has its own checkmark."
           },
           {
-            "title": "Select loaded and the loaded range",
-            "text": "Select loaded selects items already loaded. Posts and items are different counts because one post can contain several media items. The current list is not necessarily the creator’s entire history. Use Change link to switch to another creator."
+            "title": "Select several videos at once",
+            "text": "Under Video, Select loaded checks the available videos on the pages you’ve loaded, up to your account’s limit. If they’re all checked, the same button clears them."
           },
           {
             "title": "Batch quality",
-            "text": "Follow download settings uses your saved quality preference. Tap Batch quality to see available options, then confirm your selection before adding the items to the queue."
+            "text": "Leave Follow download settings selected to use your usual quality. To set a preference for this group, tap Batch quality and choose a resolution."
           },
           {
-            "title": "Check counts and account limits",
-            "text": "Check the selected count and your account’s available downloads before submitting. Posts counts posts; items counts media files, so the totals may differ. Use Change link to switch sources."
+            "title": "If you can’t check another row",
+            "text": "Compare the selected count with your remaining downloads. If you’ve reached the limit, clear a selection before choosing another video."
           }
         ]
       },
       {
         "title": "Check the queue in Manager",
-        "text": "Open Done to play a file. To keep a copy in Photos, open the video and tap Save to Photos.",
+        "text": "Use the thumbnail and title to find a post from the profile. Manager may also contain downloads from earlier sessions.",
         "sections": [
           {
-            "title": "Queued, downloading, and completed",
-            "text": "Queued means waiting. Open completed files in Done to preview them, and check individual errors in Failed. If a file was not saved automatically, use Save to Photos to keep a copy in Photos."
+            "title": "Follow a video from Active to Done",
+            "text": "Queued means the video is waiting. Once it appears in Done, play it. If you need a copy in your library and it hasn’t saved automatically, tap Save to Photos."
           },
           {
             "title": "Check failed tasks individually",
-            "text": "Open the failed task and read its error. Check the source link and your connection, then retry if appropriate. A total failure count alone does not identify the cause."
+            "text": "Open the entry in Failed and read its error. If a temporary connection problem interrupted one download, retry that item without resubmitting the profile."
           }
         ]
       }
@@ -520,10 +520,10 @@ export const copy: Record<string, TutorialCopy> = {
       "sections": [
         {
           "title": "Instagram",
-          "text": "Open the profile and tap Share profile → Copy link. A link to a Reel opens just one post.",
+          "text": "Open the creator’s profile and tap the three dots. In the menu shown here, tap Copy profile URL.",
           "illustration": {
             "id": "instagram-batch-profile-orange",
-            "label": "See where to share an Instagram profile"
+            "label": "Find Copy profile URL on Instagram"
           }
         },
         {
@@ -532,7 +532,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Why the numbers differ",
-          "text": "In the Instagram example, 12 posts contain 16 items. One carousel can include several photos or videos. Filter by Video before you select the files.",
+          "text": "The Instagram list shows 12 posts and 16 items. A carousel counts as one post even when several photos or videos from it appear in the list.",
           "illustration": {
             "id": "instagram-batch-select-orange",
             "label": "Compare the Instagram post and file counts"
@@ -540,7 +540,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Loading more posts",
-          "text": "Free accounts can load the first two pages. Further pages require VIP. A profile may have more posts than the list shows."
+          "text": "You can load up to two pages for free. Further pages require paid VIP. Your remaining downloads limit how many files you can select, even on a single page."
         }
       ]
     }

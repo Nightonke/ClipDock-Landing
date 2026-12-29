@@ -3,13 +3,13 @@ import type { AndroidProductCopy } from '../android-product';
 export const androidProduct = {
  title: 'ClipDock para Android | Descargador de vídeos y herramientas de edición',
  description: 'Guarda vídeos web compatibles en Android, usa el botón flotante para pegar enlaces y recorta o convierte archivos locales. Consulta el límite gratuito y Premium.',
- heading: 'Guarda el vídeo. Sigue creando.',
- intro: 'ClipDock para Android reúne descargas desde enlaces compatibles, un navegador de vídeos web, una biblioteca multimedia y herramientas locales de vídeo y audio. Elige el contenido, comprueba la calidad disponible y guarda o comparte el resultado.',
+ heading: 'Descarga y edita vídeos en Android',
+ intro: 'Pega un enlace compartido o abre la página en el navegador de ClipDock. Elige entre los formatos y calidades disponibles. Encontrarás el archivo descargado en la biblioteca de la aplicación.',
  requirements: 'Android 8.0 o posterior · Descarga gratuita de la app · Compras dentro de la app',
- featuresTitle: 'De un enlace a un archivo listo para usar',
+ featuresTitle: 'Cómo guardar un vídeo',
  features: [
   { title: 'Descarga desde enlaces compatibles', text: 'Pega un enlace compartido de fuentes compatibles como X, Instagram, Facebook, TikTok, Douyin, Xiaohongshu o Bilibili. También se admiten enlaces directos HTTP/HTTPS a archivos multimedia y determinadas transmisiones HLS bajo demanda. Elige entre las calidades y los formatos que ofrece la fuente; la disponibilidad depende de cada enlace.' },
-  { title: 'Copia y toca el botón flotante', text: 'Con ClipDock abierto, puedes activar el pegado o la descarga automática de enlaces. Para usar un enlace copiado en otra app, activa el control flotante opcional y permite que se muestre sobre otras aplicaciones. Copia el enlace y después toca el botón flotante. Las descargas iniciadas pueden continuar en segundo plano con una notificación visible.' },
+  { title: 'Copia y toca el botón flotante', text: 'Puedes pegar el enlace en ClipDock o activar el pegado o la descarga automáticos dentro de la aplicación. Para seguir en otra app, permite que ClipDock se muestre sobre otras aplicaciones. Copia el enlace y toca el botón flotante. La notificación muestra el progreso de la descarga en segundo plano.' },
   { title: 'Encuentra un vídeo en una página web', text: 'Abre la página en el navegador de vídeos web integrado y reproduce el vídeo. Mantén pulsado un vídeo compatible o abre la lista de vídeos detectados para elegir un recurso. No se admiten contenido protegido con DRM ni emisiones en directo. Puedes guardar páginas como favoritas y volver a abrir direcciones recientes.' },
   { title: 'Organiza y procesa tus archivos', text: 'Previsualiza, renombra, busca, filtra y comparte vídeos, imágenes y audio. Importa archivos locales para recortar, convertir, unir, ajustar el lienzo, girar o modificar el sonido. También hay herramientas para marcas de agua, GIF, Motion Photos y captura de fotogramas. Revisa el resultado antes de guardarlo o compartirlo; las opciones disponibles dependen de la versión de la app y de las compras realizadas.' },
  ],

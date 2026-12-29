@@ -2,26 +2,26 @@ import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "video-to-gif-iphone": {
     "title": "How to convert a video to GIF on iPhone and iPad",
-    "description": "Apple Photos cannot export standalone GIFs. Learn how to turn a short iPhone clip into a lightweight GIF in ClipDock with the right length, frame rate, and width.",
-    "intro": "Choose the shortest part of the clip that shows the whole movement. A six-second loop at 8 fps uses 48 frames. To make a smaller GIF, cut any pause at the beginning or end.",
+    "description": "Turn a short video into a looping GIF on iPhone or iPad. Adjust the frame rate and width in ClipDock and check the file size before sending.",
+    "intro": "Start with one complete movement, like a wave. Cut the pause before the hand goes up and the pause after it drops. Then choose how many frames to keep per second.",
     "overview": {
-      "title": "How many frames will you export?",
+      "title": "How long should the loop be?",
       "sections": [
         {
-          "title": "Why Photos and Shortcuts fall short",
-          "text": "Apple’s built-in Photos editor has no GIF export option, and the Shortcuts “Make GIF” action gives you minimal control over trimming, width, and frame rate. Doing the conversion in a dedicated tool lets you dial in file size before sharing."
+          "title": "Watch the jump back to the start",
+          "text": "The last frame leads straight into the first. For a wave, try starting and ending with the hand in the same position. If the loop seems to pause, look for extra frames at either end."
         },
         {
-          "title": "Why a short GIF can outweigh the original MP4",
-          "text": "Modern iPhone videos use H.264 or HEVC compression that only stores changes between frames. GIF stores each frame separately in a 256-color palette, so extra seconds, higher pixel widths, and higher frame rates multiply file size quickly. Keeping the clip between 2 and 6 seconds usually makes the biggest difference."
+          "title": "Count the frames",
+          "text": "At 8 frames per second, a six-second clip uses 48 frames. Trim the same loop to four seconds and it takes 32 frames. The difference in bytes depends on what’s in those frames."
         },
         {
-          "title": "Practical starting points (free vs. VIP)",
-          "text": "For chat reactions or memes, start with Custom at 8 fps and 360 px width—the tested 6-second example produces roughly 48 frames at an estimated 1.2 MB. For fast movement or UI demos, step up to 12 fps and 540 px; if a messaging app rejects the size, drop to 240 px or 6 fps first. Clips over 10 seconds, 15/24 fps, 720 px width, and the Clear*, Smooth*, and Long* presets require VIP."
+          "title": "Change one setting at a time",
+          "text": "If the gesture looks choppy, try a higher frame rate. If lettering is hard to read, try a larger width. Keeping the clip range the same makes it easier to compare two exports."
         },
         {
-          "title": "When to skip GIF and keep video or Live Photo",
-          "text": "GIF never carries sound and looks banded on gradients. If you want audio or smoother motion on iOS, convert the moment to a Live Photo or trim it as a short MP4 instead.",
+          "title": "When the sound matters",
+          "text": "A GIF is silent. If the moment depends on a laugh or a line of dialogue, keep a short video or make a Live Photo with sound.",
           "link": {
             "label": "Turn a video into a Live Photo with sound",
             "href": "/articles/video-to-live-photo-iphone/"
@@ -31,18 +31,18 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "GIF is too big or arrives as a still image",
-        "text": "Cut the clip shorter first—trimming two seconds saves far more space than dropping quality alone—then lower width or frame rate one step at a time. If the recipient only sees a frozen frame, send the file via Share File as a GIF document instead of taking a screenshot or letting a chat app re-encode it."
+        "title": "The GIF looks like a still image in chat",
+        "text": "Open the .gif file and check whether it moves. If it plays there, try Share File and send it as an attachment. Some apps show a still preview until the recipient opens the file."
       }
     ],
     "faq": [
       {
-        "question": "Can I keep audio when converting a video to GIF?",
-        "answer": "No. The GIF format does not support audio tracks. If the reaction depends on sound, export a trimmed video or a Live Photo instead."
+        "question": "Where can I check the finished GIF’s size?",
+        "answer": "In Process, tap the clock icon to open Export History. Find the .gif file and read the size beside its date. If it’s over your upload limit, shorten the clip or lower the width setting."
       },
       {
         "question": "Which Video to GIF options are free and which need VIP?",
-        "answer": "Custom mode with clips up to 10 seconds, 6/8/12 fps, and 240/360/540 px widths is free. Options marked with a star—clips longer than 10 seconds, 15 or 24 fps, 720 px width, and the Clear*, Smooth*, and Long* presets—require VIP."
+        "answer": "In Custom, you can make a GIF up to 10 seconds long at 6, 8 or 12 fps and choose 240, 360 or 540 for Width. Longer clips, 15 or 24 fps, width 720 and the Clear, Smooth and Long presets require VIP."
       }
     ],
     "steps": [
@@ -52,94 +52,94 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Import the clip from Photos or Files",
-        "text": "On Select Video, pick Choose from Photos for camera-roll clips or Choose from Files for saved recordings. You do not need to download anything through ClipDock first."
+        "text": "Tap Choose from Photos or Choose from Files. Pick the recording that contains the movement you want to repeat."
       },
       {
-        "title": "Isolate the exact motion in Clip Range",
-        "text": "Scrub the preview and tighten Clip Range around the moment you actually want looping. The example uses Custom mode and trims the clip down to about 6 seconds.",
+        "title": "Set the start and end of the loop",
+        "text": "Play the source clip to find the action. In this example the video is already six seconds long, so Clip Range covers the whole clip.",
         "sections": [
           {
-            "title": "Custom mode vs. starred presets",
-            "text": "Stay on Custom to adjust every parameter yourself without a subscription. Clear*, Smooth*, and Long* are VIP presets tuned for sharper frames, higher frame rates, or longer durations."
+            "title": "Choose Custom",
+            "text": "Custom lets you set the frame rate and width separately. A star marks a VIP option."
           },
           {
-            "title": "Trim dead seconds before touching quality",
-            "text": "Drag both round handles so the loop starts right on the action and ends cleanly. The selected start time, end time, and total duration appear above the timeline. Staying at or under 10 seconds keeps the export free and much easier to share."
+            "title": "Set Clip Range",
+            "text": "Drag the round handles to the first and last moments you want. Check the times and duration next to Clip Range."
           }
         ]
       },
       {
-        "title": "Balance frame rate, width, and estimated size",
-        "text": "Scroll down to set Frame Rate and Width, watch the live frame-count and size estimate update, then tap Start Processing. The example runs at 8 fps and 360 px wide, estimating 48 frames and about 1.2 MB.",
+        "title": "Set Frame Rate and Width",
+        "text": "Try the settings in the screenshot first. Choose 8 fps and 360, read the estimate below Width, then tap Start Processing.",
         "sections": [
           {
-            "title": "Frame Rate (6 to 24* fps)",
-            "text": "6 fps feels choppy but shrinks file size dramatically for static scenes. 8 fps is a reliable default for reactions, while 12 fps handles quick gestures and screen recordings better. 15* and 24* fps require VIP and generate much larger files."
+            "title": "Adjust motion",
+            "text": "For the same six seconds, 6 fps gives 36 frames and 12 fps gives 72. Try 12 fps if the hand seems to jump between positions."
           },
           {
-            "title": "Width (240 to 720* px)",
-            "text": "360 px looks crisp in mobile chat bubbles; 540 px is better when small text or UI elements must stay legible. 720* px requires VIP, and picking a width larger than the source video will not add real sharpness."
+            "title": "Check small details",
+            "text": "If text is hard to read with Width set to 360, try 540. If you only need to show a broad gesture, compare the result at 240."
           },
           {
-            "title": "Treat the size preview as a ballpark figure",
-            "text": "Total frames equal duration times frame rate (6 seconds × 8 fps ≈ 48 frames), but final GIF size also depends on how much color and motion change across frames. Check the actual exported file if your target platform enforces strict upload limits."
+            "title": "Read the estimate",
+            "text": "This screen estimates 1.2 MB for 48 frames. A different scene at the same settings can produce a different file size. Check the exported GIF before relying on that estimate."
           }
         ]
       },
       {
-        "title": "Save to Photos or share the .gif directly",
-        "text": "Once Processing Complete appears, tap Save to Photos to keep the animation in your library or Share File to send the .gif directly to Messages, Slack, Discord, or Files. Tapping Done closes the dialog without saving."
+        "title": "Save or send the GIF",
+        "text": "When Processing Complete appears, tap Save to Photos to keep the animation in your library or Share File to send the .gif. Done closes the dialog."
       }
     ],
     "exampleNote": "Screenshots use the English app interface on an iPhone 17 Pro Max simulator running iOS 26.0. Example settings and access limits refer to that version. The example exported a roughly six-second GIF with Custom, 8 fps, and width 360. Paid preset settings were not verified."
   },
   "video-to-live-photo-iphone": {
     "title": "How to turn a video into a Live Photo on iPhone",
-    "description": "Apple Photos cannot convert a regular video into a Live Photo. Pick a 3-second clip, set the still cover frame and sound, and save directly to iPhone Photos with ClipDock.",
-    "intro": "Apple’s Photos app lets you turn a Live Photo into a video, but it has no built-in way to go the other direction—turning an ordinary MP4 or screen recording into a Live Photo with motion and optional sound. ClipDock converts clips right on your device, lets you choose the exact still cover image separately from the motion window, and saves straight to your Photos library.",
+    "description": "Turn a video into a Live Photo on iPhone with ClipDock. Choose a short stretch of motion, pick the still image and decide whether to keep the sound.",
+    "intro": "Set Clip Range first, then choose a Cover Frame within that range. For a portrait, you could start the motion just before someone smiles and use their full smile as the still image.",
     "overview": {
-      "title": "Before you convert: length limits, cover frames, and Live Photo vs. GIF",
+      "title": "Which moment should the photo show?",
       "sections": [
         {
-          "title": "Live Photo vs. GIF vs. keeping a regular video",
-          "text": "Live Photos keep Apple’s smooth video compression and can carry audio, then play back on long-press inside Photos or iMessage. GIFs work across Discord and Slack without Apple hardware, but strip audio and drop to 256 colors.",
+          "title": "Decide how you’ll share it",
+          "text": "Choose a Live Photo if you want a still image that moves when you press and hold it in Photos. For a silent loop you can send as a file, try a GIF.",
           "link": {
-            "label": "Convert a video to a shareable GIF instead",
+            "label": "Make a looping GIF",
             "href": "/articles/video-to-gif-iphone/"
           }
         },
         {
-          "title": "Free 3-second cap and quality tiers (Balanced vs. HD* / Original*)",
-          "text": "Standard Live Photos only hold a couple of seconds of motion around a shutter click. In ClipDock, clips up to 3 seconds on Balanced quality (tested with Keep Sound in the example below) are free; durations past 3 seconds plus HD* and Original* quality require VIP. If your favorite moment sits inside a longer recording, trim it down first.",
+          "title": "Find the action in a longer recording",
+          "text": "You can choose a short range directly in Video to Live Photo. If the moment is hard to find on a long timeline, trim the video to the scene first.",
           "link": {
             "label": "Trim a longer clip before converting",
             "href": "/articles/trim-video-iphone/"
           }
         },
         {
-          "title": "Motion range and still Cover Frame are independent",
-          "text": "Clip Range decides which few seconds animate when someone presses and holds the Live Photo, whereas Cover Frame picks the single frame shown in your Photos grid or on your lock screen. Setting them separately keeps motion blur off your still thumbnail."
+          "title": "Pick a still from that range",
+          "text": "Moving Cover Frame changes the still image without moving the start or end of the clip. If you adjust the range afterward, check the cover again. It has to stay inside the new range."
         },
         {
-          "title": "Wallpaper support and preserving Live Photo motion when sharing",
-          "text": "Whether a Live Photo animates on your iPhone lock screen depends on your iOS version and framing. When sending a Live Photo to friends, share through AirDrop or iMessage with Live enabled—social apps often flatten Live Photos into static JPEGs."
+          "title": "If someone receives a still image",
+          "text": "Press and hold the original in Photos. If it moves there, check whether the sharing app supports Live Photos. Send the short video when the recipient needs to see the motion with sound."
         }
       ]
     },
     "tips": [
       {
-        "title": "The still thumbnail looks great, but the animation or sound feels off",
-        "text": "Open the saved Live Photo in Apple Photos and press and hold it with volume up. Because Cover Frame only sets the resting image, verify the start cut, end cut, and audio independently—and use AirDrop or iMessage rather than screenshot-style sharing to keep Live data intact."
+        "title": "The photo starts or ends too soon",
+        "text": "Change Clip Range to include the missing action. Moving Cover Frame alone won’t add time. If the motion looks right but you hear nothing, check the original audio and the Sound setting."
       }
     ],
     "faq": [
       {
-        "question": "Can I set the exported Live Photo as an animated iPhone lock-screen wallpaper?",
-        "answer": "Lock-screen Live Photo animation depends on your iPhone model, iOS version, and whether iOS detects clean motion framing. After saving, test it inside Settings → Wallpaper on your device."
+        "question": "Will it move on my Lock Screen?",
+        "answer": "Try the saved Live Photo in Settings → Wallpaper and check the preview on your iPhone. The save confirmation in ClipDock doesn’t tell you whether the wallpaper will animate."
       },
       {
-        "question": "What are the free vs. VIP limits in Video to Live Photo?",
-        "answer": "Converting up to 3 seconds using Balanced quality is free, with your choice of Keep Sound or Remove Sound. Clips longer than 3 seconds and the HD* or Original* quality tiers require VIP."
+        "question": "Which settings need VIP?",
+        "answer": "Balanced quality is free for clips up to three seconds, with either sound setting. Longer clips and the HD and Original quality settings require VIP."
       }
     ],
     "steps": [
@@ -149,65 +149,65 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Pick your source clip from Photos or Files",
-        "text": "On Select Video, tap Choose from Photos for camera-roll clips or Choose from Files for saved recordings—there is no need to download a file through ClipDock first."
+        "text": "Tap Choose from Photos or Choose from Files and select the recording. Here the source video runs for six seconds."
       },
       {
-        "title": "Set the Clip Range and still Cover Frame",
-        "text": "Tighten Clip Range around the exact few seconds of movement, then pick a sharp still frame in Cover Frame. The tested run uses 00:00–00:03.",
+        "title": "Choose the motion and cover",
+        "text": "The example uses 00:00–00:03 for the motion and 00:00 for the cover. To show a later moment as the still, move the Cover Frame slider to the right.",
         "sections": [
           {
-            "title": "Clip Range (up to 3 seconds free)",
-            "text": "Drag the start and end handles to isolate a short, steady burst of action and check the duration readout above the bar. Clips exceeding three seconds require VIP."
+            "title": "Clip Range",
+            "text": "Drag the round handles around the movement you want to keep. The times on the right show the start, end and length of your selection."
           },
           {
-            "title": "Cover Frame: pick a clean key photo",
-            "text": "Slide Cover Frame across the timeline until faces, text, or subjects look crisp with no closed eyes or blur. Changing the cover image does not shift your Clip Range boundaries."
+            "title": "Cover Frame",
+            "text": "Watch the small thumbnail as you move the slider. For a portrait, pause on a sharp frame with the person’s eyes open."
           }
         ]
       },
       {
         "title": "Choose Sound and Live Photo Quality",
-        "text": "Scroll down to Sound and Live Photo Quality, then tap Start Processing. The tested example keeps audio on Balanced quality.",
+        "text": "The example uses Keep Sound and Balanced. Choose your settings and tap Start Processing.",
         "sections": [
           {
-            "title": "Keep Sound vs. Remove Sound",
-            "text": "Keep Sound preserves ambient audio or speech during the long-press playback; Remove Sound strips the soundtrack for a quiet visual loop."
+            "title": "Sound",
+            "text": "Use Keep Sound if you want to hear the original clip when the photo plays. Choose Remove Sound to leave out background noise or speech."
           },
           {
-            "title": "Balanced vs. HD* and Original*",
-            "text": "Balanced works well for everyday Live Photos without a subscription. HD* and Original* are VIP tiers—though neither can sharpen detail that was missing from a low-resolution source clip."
+            "title": "Live Photo Quality",
+            "text": "Try Balanced first. If the cover looks blurry, look for a sharper frame in the source before trying a higher quality setting."
           }
         ]
       },
       {
-        "title": "Verify playback inside Apple Photos",
-        "text": "Wait for the Live Photo saved to Photos confirmation, tap OK, then open Apple Photos and press and hold the new Live Photo to inspect its cover frame, motion start/end, and sound."
+        "title": "Check the saved Live Photo",
+        "text": "When “Live Photo saved to Photos” appears, tap OK. Open the new photo in Photos, look at the still image, then press and hold to check motion and sound."
       }
     ],
     "exampleNote": "Screenshots use the English app interface on an iPhone 17 Pro Max simulator running iOS 26.0. Example settings and access limits refer to that version. The example used a three-second range and Balanced quality and reached the app’s save confirmation. Long-press playback in Photos was not verified."
   },
   "transcode-video-iphone": {
     "title": "How to convert and compress videos on iPhone and iPad",
-    "description": "Apple Photos has no video format or bitrate converter. Transcode MP4, MOV, or M4V clips locally on iPhone with ClipDock—balance H.264/HEVC, resolution, quality, and sound.",
-    "intro": "If a file is too large to send, try lowering the bitrate. If the recipient can’t play it, check which container and codec their player accepts before converting the clip.",
+    "description": "Convert video to MP4, MOV or M4V locally on iPhone or iPad. Try a smaller export in ClipDock and check file size and playback before uploading.",
+    "intro": "If the video is too large to send, start with Smaller Size under Output Quality and leave Bitrate on Auto. If the recipient can’t play the file, check which format and codec their player accepts.",
     "overview": {
       "title": "What needs to change?",
       "sections": [
         {
-          "title": "Container (MP4, MOV, M4V) vs. Codec (H.264, HEVC*)",
-          "text": "Output Format chooses the file wrapper: MP4 plays reliably across browsers, Windows, Android, and iOS; MOV and M4V suit Apple software and legacy media players. Inside that wrapper, Codec controls compression—H.264 offers the broadest compatibility across older apps and TVs, whereas HEVC* (VIP) compresses detail into smaller files when the receiving device supports it."
+          "title": "The file won’t play",
+          "text": "MP4 is a file format. H.264 and HEVC are ways of encoding the video inside it. If a player rejects an MP4 encoded with HEVC, try MP4 with H.264."
         },
         {
-          "title": "How resolution, quality preset, and bitrate shrink file size",
-          "text": "Lowering Resolution (such as 720p or 480p) or switching Output Quality to Smaller Size reduces file size far more reliably than re-encoding at the same dimensions. Bitrate controls data rate per second: Auto adjusts automatically, while Target Size* and Custom Bitrate* let VIP users aim for strict upload caps."
+          "title": "The file is too large",
+          "text": "For a screen recording, see whether you can still read the smallest text after compression. If the file is still too large, go back to the source and try 720p or 480p."
         },
         {
-          "title": "Free controls vs. starred VIP options",
-          "text": "Without a subscription, you can convert between MP4, MOV, and M4V using H.264, Original (non-HD) / 720p / 480p resolution, High Quality / Standard / Smaller Size presets, Keep Sound or Mute, and Auto bitrate—matching the tested 6-second 640×338 run below. 1080p*, original high resolution, HEVC*, Target Size*, and Custom Bitrate* require VIP."
+          "title": "Original resolution asks for VIP",
+          "text": "Original requires VIP if the longer side exceeds 1280 pixels or the shorter side exceeds 720. The 640×338 clip here is below both limits. For a larger video, try 720p or 480p to export without VIP."
         },
         {
-          "title": "Cut dead footage first to save more space without losing clarity",
-          "text": "Trimming off unused seconds shrinks a video faster than heavy compression, and cropping/padding canvas belongs in Resize / Canvas rather than Transcode Video.",
+          "title": "Only part of the recording matters",
+          "text": "If you’re sending one answer from an interview, trim the recording to that answer first. Check the shorter file’s size before reducing picture quality.",
           "link": {
             "label": "Trim unwanted seconds before compressing",
             "href": "/articles/trim-video-iphone/"
@@ -217,18 +217,18 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Compressed output looks blocky or barely shrunk",
-        "text": "Always keep your original video and test settings on a short clip first. Re-transcoding an already compressed clip repeatedly smears text and dark gradients without saving much space—lower resolution one step (e.g., to 720p or 480p) or trim dead seconds instead."
+        "title": "Text looks blocky after compression",
+        "text": "Go back to the original file, keep the resolution and try Standard or High Quality. Pause on a frame with small text and compare it with the same frame in the original."
       }
     ],
     "faq": [
       {
-        "question": "Why did my transcoded video barely shrink—or turn out slightly larger?",
-        "answer": "If the source clip was already heavily compressed or low bitrate, choosing High Quality or keeping Original dimensions with H.264 can allocate as much or more data than the original file. Switch Output Quality to Smaller Size, step Resolution down to 720p or 480p, or use VIP Target Size* / HEVC*."
+        "question": "Why did the file get bigger?",
+        "answer": "A video may already use very little data per second. Encoding it again at a higher bitrate can make the file larger. If the original plays and fits the upload limit, keep it."
       },
       {
-        "question": "Will picking 720p or 1080p* make a low-resolution video look sharper?",
-        "answer": "No. Upscaling a 640×338 or 480p clip only creates more pixels around the same blurry detail while increasing file size. Keep Original resolution (or step down when shrinking HD footage) and judge the actual playback preview."
+        "question": "Will 720p make the 640×338 example sharper?",
+        "answer": "No. The 720p setting limits the longer side to 1280 pixels. A clip that’s already smaller stays at its original dimensions, so the 640×338 source gains no detail."
       }
     ],
     "steps": [
@@ -238,55 +238,55 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Import a video from Photos or Files",
-        "text": "On Select Video, choose Choose from Photos or Choose from Files to pick your clip. Local clips work right away even if your ClipDock download list is empty."
+        "text": "Tap Choose from Photos or Choose from Files. Note the original file size if you want to measure how much space you save."
       },
       {
-        "title": "Set Output Format, Output Quality, Resolution, and Sound",
-        "text": "Configure Output Format, Output Quality, Resolution, and Sound to match where the file is going—for example, MP4, Standard, Original, and Keep Sound.",
+        "title": "Choose the format, quality and resolution",
+        "text": "The screenshot shows MP4, Standard, Original and Keep Sound. To compare compression settings, export once with Standard and again from the same source with Smaller Size.",
         "sections": [
           {
-            "title": "Output Format: MP4 vs. MOV vs. M4V",
-            "text": "Pick MP4 for everyday web uploads, messaging apps, and cross-platform sharing. Choose MOV or M4V only when a specific editor or Apple workflow asks for those containers."
+            "title": "Output Format",
+            "text": "Select MP4 unless the app you’re using asks for MOV or M4V. You’ll choose the video codec lower on the same screen."
           },
           {
-            "title": "Output Quality: High Quality, Standard, or Smaller Size",
-            "text": "High Quality prioritizes crisp text and fine textures, Standard balances clarity and size (used in the tested run), and Smaller Size pushes compression harder for email or chat limits. Final size still depends on motion and source complexity."
+            "title": "Output Quality",
+            "text": "For everyday sharing, try Standard. Choose Smaller Size if the file is too large or High Quality if you need to preserve more detail."
           },
           {
-            "title": "Resolution (Original, 720p, 480p, 1080p*) and Sound",
-            "text": "Original preserves source dimensions—640×338 in the tested example—while 720p and 480p downscale larger footage to save space; 1080p* and original HD/4K export require VIP. Set Sound to Keep Sound or Mute if you want a silent clip."
+            "title": "Resolution and Sound",
+            "text": "Original keeps the source dimensions. The 720p and 480p settings can scale down larger videos. Choose Keep Sound for speech or Mute for a silent copy."
           }
         ]
       },
       {
-        "title": "Select Codec and Bitrate, then review the summary",
-        "text": "Scroll down to Codec, Bitrate, and the output summary card to verify every parameter before tapping Start Processing.",
+        "title": "Review Codec and Bitrate",
+        "text": "Scroll to the bottom. Read the summary under Bitrate before tapping Start Processing.",
         "sections": [
           {
-            "title": "Codec: H.264 (free) vs. HEVC* (VIP)",
-            "text": "Use H.264 when universal playback across Android, Windows, browsers, and older players matters most. HEVC* requires VIP and saves extra space at similar visual quality, though older apps may not accept HEVC MP4s."
+            "title": "Codec",
+            "text": "The example uses H.264. If you choose HEVC*, check that the receiving app can play it. HEVC and the 1080p resolution setting require VIP."
           },
           {
-            "title": "Bitrate: Auto vs. Target Size* and Custom Bitrate*",
-            "text": "Auto chooses a bitrate suited to your chosen resolution and quality preset. Target Size* and Custom Bitrate* are VIP controls for hitting strict file-size caps—note that forcing too low a bitrate introduces visible blocking."
+            "title": "Bitrate",
+            "text": "Auto works with your quality setting. With VIP, Target Size* estimates a bitrate from the duration and requested size. Custom Bitrate* lets you set the rate directly. The finished file can still exceed an upload limit."
           },
           {
-            "title": "What was tested in the illustrated version",
-            "text": "The tested run used free settings—MP4 container, H.264 codec, Original resolution (640×338), Standard quality, Keep Sound, and Auto bitrate—exporting a roughly six-second video. VIP options (HEVC*, 1080p*, original high resolution, Target Size*, and Custom Bitrate*) were not run."
+            "title": "What to look for in the summary",
+            "text": "For the example, the summary ends with Keep Sound and Auto Bitrate. If you see Mute and the clip needs dialogue, change Sound before starting."
           }
         ]
       },
       {
-        "title": "Verify playback and save or chain another tool",
-        "text": "Compare the exported video’s file size and picture quality against your original—checking sharp text, dark shadows, and fast movement—before saving.",
+        "title": "Check playback and file size",
+        "text": "Play the result. Listen for speech that’s out of sync and look for lost detail in moving subjects.",
         "sections": [
           {
-            "title": "Preview first, then Save to Photos",
-            "text": "Play the result from start to finish to confirm audio sync and duration, then tap Save to Photos (granting Photos permission on first save) and confirm the new copy appears in Apple Photos."
+            "title": "Keep a copy",
+            "text": "Tap Save to Photos and allow access if asked, or use Share File → Save to Files. When saving two versions to Files, include the quality setting in each name."
           },
           {
-            "title": "Keep Processing, Share File, or Done",
-            "text": "Tap Keep Processing to feed the transcoded clip straight into Resize, Trim, or Video to GIF, or Share File to send the file to Files, AirDrop, or another app. Done closes the screen without saving to Photos."
+            "title": "Compare exports in ClipDock",
+            "text": "Tap Done and return to Process. Open Export History with the clock icon. Compare the sizes beside the two exports and check the smaller file against your upload limit."
           }
         ]
       }
@@ -295,22 +295,22 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "trim-video-iphone": {
     "title": "How to trim a video on iPhone and keep the part you need",
-    "description": "Trim a video in iPhone Photos or ClipDock. Keep a middle segment, understand start and end times, and save a separate clip before further editing.",
+    "description": "Trim a video in iPhone Photos or ClipDock. Keep a single passage, save a shorter copy or cut out the middle and join the two ends.",
     "intro": "You can shorten a video directly in Photos. Use ClipDock’s Trim Video when the source is in Files or when you want to send the selected segment into another processing tool. Set both ends of the range to keep the middle of a recording.",
     "tips": [
       {
-        "title": "This trims time, not the canvas",
-        "text": "Trim Video chooses which moments to retain. Use Resize / Canvas to adjust aspect ratio or canvas layout."
+        "title": "Need to cut off the edges of the picture?",
+        "text": "Use Resize / Canvas to change the frame shape. The handles in Trim Video change when the clip starts and stops."
       }
     ],
     "faq": [
       {
-        "question": "How do I keep a segment from the middle?",
-        "answer": "Move the left handle to the first moment you want and the right handle to the last. For example, 00:10–00:16 retains six seconds. Check the displayed range, then play the export to catch an action or word cut off at either edge."
+        "question": "Why do the handles look almost on top of each other?",
+        "answer": "The bar represents the whole recording. Six seconds occupy only a small part of the 02:26 video shown here. Read the times beside Trim Range to check exactly which part you selected."
       },
       {
-        "question": "Why does Even Split open VIP?",
-        "answer": "Even Split requires VIP. Use Select Segment to keep one time range."
+        "question": "Can I cut a recording into equal parts?",
+        "answer": "Yes. Even Split divides the recording into separate clips and requires VIP. For a single clip, choose Select Segment."
       }
     ],
     "steps": [
@@ -319,38 +319,38 @@ export const copy: Record<string, TutorialCopy> = {
         "text": "In ClipDock, open the Process tab and tap Trim Video. Have the original video ready in Photos or Files."
       },
       {
-        "title": "Choose the video to process",
-        "text": "In Select Video, tap Choose from Photos or Choose from Files and select your video. You can import a video even when the download list is empty."
+        "title": "Find the original recording",
+        "text": "Tap Choose from Photos or Choose from Files. If you’ve already cut a shorter copy, check the length to make sure you picked the full recording."
       },
       {
         "title": "Choose the trim mode and time range",
-        "text": "Select Segment under Trim Mode, then move the two Trim Range handles.",
+        "text": "Choose Select Segment under Trim Mode. Drag the left handle to the start and the right handle to the end.",
         "sections": [
           {
-            "title": "Select Segment exports the chosen range",
-            "text": "The left handle sets the start and the right sets the end. Times and selected duration appear above, with the export range repeated below. This example keeps 00:00–00:06 and produces a roughly six-second clip. The selected duration is the end time minus the start time."
+            "title": "Read the three times",
+            "text": "In the screenshot, 00:00 is the start and 00:06 is the end. The last number is the duration, also 00:06. The sentence above Start Processing repeats the range."
           },
           {
-            "title": "The preview duration is not the trim range",
-            "text": "The preview card shows the original video duration. Trim Range identifies what will be retained. Check that you have not cut off the start of an action or the final words."
+            "title": "Check the source length",
+            "text": "The 02:26 below the preview is the length of the original recording. You can keep just the opening six seconds even though the preview still shows the full length."
           },
           {
             "title": "Even Split* divides the whole video",
-            "text": "Even Split divides the full video into equal pieces and exports them together. It requires VIP. Use Select Segment to keep a single range."
+            "text": "Use this VIP option when you want a series of equal parts. It divides the entire recording."
           }
         ]
       },
       {
-        "title": "Check the result, then save or keep processing",
-        "text": "Tap Start Processing, then play the exported clip to check its start and end. Save it or use Keep Processing to open it in another tool.",
+        "title": "Play both ends of the cut",
+        "text": "Tap Start Processing and listen to the first and last words in the result. If a word gets cut off, go back to the original and move that handle a little farther out.",
         "sections": [
           {
-            "title": "Preview and save",
-            "text": "Play the result and check picture, duration, and sound, then tap Save to Photos. The first save may require permission to add photos and videos. After the success message, check the file in Photos."
+            "title": "Save your clip",
+            "text": "Tap Save to Photos to add the shorter clip to your library. Allow access if prompted, then check the new clip’s length."
           },
           {
-            "title": "What the other buttons do",
-            "text": "Keep Processing takes the result into tool selection. Share File opens sharing options. Done closes the result page; it does not save to Photos."
+            "title": "Use the cut in another edit",
+            "text": "Tap Keep Processing to open the shorter clip in another tool. For example, choose Extract Audio to keep just the sound from that passage."
           }
         ]
       }
@@ -369,11 +369,11 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Keep one continuous range in ClipDock",
-          "text": "Use Process → Trim Video → Select Segment. The example below exports 00:00–00:06 as a roughly six-second video. To keep a middle section such as 00:10–00:16, move both handles and confirm the six-second selected duration before processing."
+          "text": "Suppose the passage you want starts ten seconds in and ends at sixteen seconds. Set the handles to 00:10 and 00:16. That gives you six seconds, the same length as the opening clip in the screenshots."
         },
         {
           "title": "Removing a section from the middle takes two clips",
-          "text": "Select Segment keeps one continuous range. To remove a middle section and keep both sides, export the portion before it and the portion after it separately, then join those clips in order. Even Split is a different, VIP mode for equal divisions.",
+          "text": "Export the part before the unwanted section. Go back to the original and export the part after it. In Stitch Videos, pick the earlier clip first and add the later one.",
           "link": {
             "label": "Join the retained clips",
             "href": "/articles/join-videos-iphone/"
@@ -384,30 +384,30 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "join-videos-iphone": {
     "title": "How to join several videos on iPhone and iPad",
-    "description": "Apple Photos cannot merge multiple clips into one video. Combine videos sequentially on iPhone with ClipDock’s Stitch Videos—set clip order, check dimensions and audio, and save to Photos.",
+    "description": "Join videos on iPhone or iPad with ClipDock. Choose the opening shot, arrange the remaining clips and check each cut for changes in framing or sound.",
     "intro": "Arrange the clips in playback order. If one is vertical and the next is horizontal, preview the cut and check what happens to the edges of the frame.",
     "overview": {
       "title": "Mixing portrait and landscape clips",
       "sections": [
         {
-          "title": "How Stitch Videos orders your clips (Main + appended list)",
-          "text": "Unlike multi-track timelines where every clip slides freely, Stitch Videos locks the first video you pick as the opening clip, then plays appended clips (Clip 2, Clip 3, and so on) in top-to-bottom order. Choosing your true opening scene first saves having to rebuild the list later."
+          "title": "Start with the opening shot",
+          "text": "The first clip sets the frame for the joined video. It also stays at the top. You can reorder the other clips with arrows."
         },
         {
-          "title": "Matching resolution and aspect ratio before joining",
-          "text": "Stitch Videos does not include crop, padding, or canvas-sizing controls—its main preview only displays the opening source’s pixel dimensions (640×338 in the tested example). If you are mixing vertical iPhone clips with horizontal footage, normalize their aspect ratio first so subjects aren’t mismatched.",
+          "title": "What happens to a vertical clip?",
+          "text": "If the first clip is horizontal, ClipDock fits a vertical clip into that wide frame and centers it. Expect space on both sides. To control how that space looks, prepare the clips in Resize / Canvas first.",
           "link": {
             "label": "Match aspect ratios first with Resize / Canvas",
             "href": "/articles/resize-video-iphone/"
           }
         },
         {
-          "title": "Audio handling, transitions, and rounded clip durations",
-          "text": "Clips join back-to-back with their existing audio tracks and no crossfade transitions or background music overlay. Each row in the appended list rounds clip length to whole seconds (for example, 02:26 + 05:11 + 04:10 produced an 11:46 total), so always scrub across the join points in the preview before saving."
+          "title": "Listen across each cut",
+          "text": "Stitch Videos plays the clips back to back with their existing sound. Play a few seconds on either side of a cut to catch a sudden change in volume or a word split between takes."
         },
         {
-          "title": "Need to cut mistakes out of clips before merging?",
-          "text": "Stitch Videos joins whole files end-to-end. If any clip has dead lead-in or unwanted middle sections, trim the clean segments first and stitch only the keepers together.",
+          "title": "Remove pauses before you join",
+          "text": "If one recording ends with a long pause and the next starts with one, both pauses will play. Trim each clip to the action you need.",
           "link": {
             "label": "Trim individual clips before joining",
             "href": "/articles/trim-video-iphone/"
@@ -417,30 +417,30 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Mixing portrait and landscape clips or mismatched sizes",
-        "text": "Because Stitch Videos has no built-in canvas, crop, or background-fill controls, run mismatched clips through Resize / Canvas beforehand so every clip shares the same framing, then inspect the stitched result across every cut."
+        "title": "The picture changes size between shots",
+        "text": "Check the shape of the first clip. A wide opening title can make every later portrait shot appear small. If you want a vertical final video, prepare that title on a portrait canvas first."
       },
       {
-        "title": "Do not tap Quick Edit after arranging appended clips",
-        "text": "The magic-wand icon next to the main clip opens Quick Edit. Returning to Stitch Videos from Quick Edit can clear your appended clip list—either make quick edits before adding clips, or recheck your appended list before tapping Start Processing."
+        "title": "The added clips disappeared after Quick Edit",
+        "text": "In the version shown, tapping the magic wand and returning from Quick Edit reset the list. Make edits to the first clip before adding the others, then check the list again."
       }
     ],
     "faq": [
       {
-        "question": "Why does 2 clips added produce three videos joined together?",
-        "answer": "The added counter only counts clips appended via Add Video, excluding your opening main video. One main clip plus two appended clips equals three clips in the final timeline."
+        "question": "Why does “2 clips added” give me three clips?",
+        "answer": "The counter only includes videos you picked with Add Video. The opening clip is already in place."
       },
       {
-        "question": "Why can’t I move Clip 2 above the main video?",
-        "answer": "The up and down arrows only reorder the appended list, so the first appended clip’s up arrow stays disabled. To put a different video at the very beginning, go back and reselect the main video first."
+        "question": "Why is the up arrow gray beside Clip 2?",
+        "answer": "Clip 2 is already first in the list of added clips. To put it before the opening shot, go back and select it as your first video."
       },
       {
-        "question": "Can I add fade transitions, background music, or pick output resolution here?",
-        "answer": "No. Stitch Videos focuses strictly on sequential joining and clip order, with no transition effects, music tracks, or independent resolution/quality pickers on that screen."
+        "question": "Can I add a fade or background music here?",
+        "answer": "Stitch Videos makes a direct cut between each pair of clips. To add fades or music, open the joined video in an editor with those controls."
       },
       {
-        "question": "Why wasn’t my joined video saved to Apple Photos after tapping Done?",
-        "answer": "Done closes the result screen without exporting. Tap Save to Photos separately, grant Photos permission on first use, and wait for the Saved to Photos confirmation."
+        "question": "I tapped Done. Where’s the joined video?",
+        "answer": "Tap the clock icon in Process to open Export History. Open the joined video and tap Save to Photos to add it to your library."
       }
     ],
     "steps": [
@@ -449,84 +449,84 @@ export const copy: Record<string, TutorialCopy> = {
         "text": "Switch to ClipDock’s Process tab at the bottom and tap Stitch Videos. Stitching runs locally on your iPhone or iPad."
       },
       {
-        "title": "Select and verify the opening main video",
-        "text": "In Select Video, tap Choose from Photos (or Choose from Files) to pick the clip that should open your merged video, then inspect the main clip card on the setup screen.",
+        "title": "Choose the opening shot",
+        "text": "Tap Choose from Photos or Choose from Files. Pick the clip that should play first.",
         "sections": [
           {
-            "title": "Check filename, playback, and opening duration",
-            "text": "Tap the center play button to confirm you picked the right take. The 02:26 timestamp shown in the example is just this main clip’s duration—not the final stitched length."
+            "title": "Check the take",
+            "text": "Tap Play to confirm the opening. The 02:26 below the preview is the length of this clip alone."
           },
           {
-            "title": "Read the pixel readout (640×338)",
-            "text": "Dimensions such as 640×338 report the opening video’s resolution rather than a quality selector. Stitch Videos offers no separate resolution, frame-rate, or bitrate picker."
+            "title": "Check the frame",
+            "text": "The first clip here is 640×338, a wide frame. Stitch Videos has no separate resolution picker."
           },
           {
-            "title": "Why the badge starts at 0 clips added",
-            "text": "0 clips added means you have only picked the opening main video so far. You need to append at least one additional clip under Processing Options to merge."
+            "title": "Look for Add Video",
+            "text": "The counter starts at 0 clips added. You’ll need at least one more clip to start stitching."
           }
         ]
       },
       {
-        "title": "Append the rest of your clips with Add Video",
-        "text": "Tap Add Video under Processing Options to open Select Videos to Stitch, then pick the remaining clips—the tested example continues with Choose from Photos.",
+        "title": "Add the remaining clips",
+        "text": "Under Processing Options, tap Add Video. The Select Videos to Stitch menu lets you choose where to look.",
         "sections": [
           {
-            "title": "Combine clips from Downloads, Photos, or Files",
-            "text": "You can pull clips from Choose from Downloads (videos saved in ClipDock), Choose from Photos (your Camera Roll), or Choose from Files. Camera-roll clips do not need to be downloaded again."
+            "title": "Mix sources",
+            "text": "Choose from Downloads opens videos saved in ClipDock. To add a camera recording as well, tap Add Video again and select Choose from Photos."
           },
           {
-            "title": "Multi-select in Photos and avoid duplicates",
-            "text": "Tap multiple thumbnails in Photos—numbered badges show your selection order—then tap the top-right blue checkmark to import. Run Add Video again if you need clips from another source, and make sure you did not accidentally re-add the main video."
+            "title": "Choose several clips in Photos",
+            "text": "Tap the thumbnails in order and confirm your selection. Check that you haven’t included the opening shot a second time."
           }
         ]
       },
       {
-        "title": "Verify the clip count and reorder appended clips",
-        "text": "Confirm the total—2 clips added means three clips overall—and arrange Clip 2, Clip 3, and beyond in top-to-bottom playback order.",
+        "title": "Arrange the list",
+        "text": "Read the rows from top to bottom. The screenshot shows Clip 2 at 05:11 followed by Clip 3 at 04:10.",
         "sections": [
           {
-            "title": "Reordering with the up and down arrows",
-            "text": "Tap the up and down arrows beside any appended clip to swap positions. The top appended clip cannot move higher and the bottom clip cannot move lower; both arrows stay disabled if only one clip is appended."
+            "title": "Swap two shots",
+            "text": "Tap the down arrow beside Clip 2 to move it below Clip 3. Check the thumbnails to confirm the new order."
           },
           {
-            "title": "Replacing the opening main video",
-            "text": "Because the main video sits outside the appended sorting list, changing which clip plays first requires going back to Select Video to pick a new main clip and re-adding the rest."
+            "title": "Change the opening shot",
+            "text": "If the wrong clip is in the large preview, return to Select Video, pick the opening shot and add the others again."
           },
           {
-            "title": "Inspect thumbnails, durations, and remove extras",
-            "text": "Use each row’s thumbnail, filename, and duration to double-check sequence and remove duplicates with the red trash icon. The tested run chains Main 02:26 → Clip 2 05:11 → Clip 3 04:10."
+            "title": "Remove a duplicate",
+            "text": "If two thumbnails look alike, compare the filenames and durations. Tap the red trash icon beside the extra row."
           }
         ]
       },
       {
-        "title": "Start stitching and monitor progress",
-        "text": "Tap Start Processing once the order looks right, then wait for the Processing video percentage bar to finish and load the result screen.",
+        "title": "Join the clips",
+        "text": "Tap Start Processing. The percentage in the progress window shows how much of the export is complete.",
         "sections": [
           {
-            "title": "Completion alerts and switching away during long merges",
-            "text": "Longer exports show a Notify me when complete toggle—turn it on and allow notifications if prompted. While ClipDock attempts to keep running in the background, iOS can pause long background tasks, so stay in the app for large multi-minute merges when possible."
+            "title": "Get a completion alert",
+            "text": "For a longer video, turn on Notify me when complete and allow notifications if asked. If you switch apps, ClipDock will try to continue in the background."
           },
           {
-            "title": "Cancel aborts the merge",
-            "text": "Tapping Cancel terminates the export completely rather than hiding the progress sheet. Leave the dialog open until processing completes."
+            "title": "Stop the export",
+            "text": "Cancel stops the export. If you just need to leave the app for a moment, switch apps without tapping it."
           }
         ]
       },
       {
-        "title": "Scrub the join points and save to Apple Photos",
-        "text": "Play the finished export (11:46 in the example) to confirm clip sequence, framing, and audio transitions before exporting.",
+        "title": "Check the cuts and save",
+        "text": "In the order shown in step 4, the first cut is around 02:26 and the second around 07:37. Play across both points and check the framing and sound.",
         "sections": [
           {
-            "title": "Check each cut and final duration",
-            "text": "Because individual input rows round durations to whole seconds, verify the true length on the output player and scrub straight to the join timestamps (around 02:26 and 07:37 in the example) to inspect framing and sound."
+            "title": "Read the final duration",
+            "text": "The three displayed lengths add up to 11:47. The result player shows 11:46. Use the clip times to locate the cuts and the finished file to check the total length."
           },
           {
-            "title": "Tap Save to Photos and confirm Saved to Photos",
-            "text": "Tap Save to Photos, approve Photos access on first run, wait for the Saved to Photos confirmation banner, and verify the merged file in Apple Photos."
+            "title": "Save a copy to Photos",
+            "text": "Tap Save to Photos and allow access if asked. Look for the joined video in your library after the confirmation."
           },
           {
-            "title": "Keep Processing, Share File, or Done",
-            "text": "Use Keep Processing to send the merged video into Transcode, Resize, or Trim without exporting an intermediate copy, or Share File to send it elsewhere. Done dismisses the screen without saving to Photos."
+            "title": "Send the file or edit it again",
+            "text": "Use Share File to send the video to another app. If it’s too large to share, tap Keep Processing and choose Transcode Video."
           }
         ]
       }
@@ -690,77 +690,77 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Screenshots use the English app interface on an iPhone 17 Pro Max simulator running iOS 26.0. Example settings and access limits refer to that version. The example exported a muted 2×2 grid at Original Video Size. For the roughly six-second input, the estimate was about two seconds and the whole-second result label read about one second; neither is a frame-accurate measurement."
   },
   "resize-video-iphone": {
-    "title": "How to change video aspect ratio and canvas on iPhone and iPad",
-    "description": "Change a video’s aspect ratio on iPhone or iPad. Compare Fit and Fill, keep the full picture with borders, and distinguish canvas size from pixel resolution.",
-    "intro": "To fit a wide video into a portrait post, start with a 9:16 canvas. Check the edges for cropped faces or captions before exporting.",
+    "title": "How to change a video’s aspect ratio on iPhone and iPad",
+    "description": "Fit a wide video into a square or vertical frame on iPhone or iPad. Choose whether to keep the edges or crop them to fill the canvas.",
+    "intro": "To make a square post from a wide video, choose 1:1 in Resize / Canvas. Fit keeps the full picture with space above and below. Fill crops the sides to cover the square.",
     "tips": [
       {
-        "title": "Decide whether edge cropping is acceptable",
-        "text": "Try Fit first when text or important subjects are near the edges. Try Fill for full coverage, and inspect important frames."
+        "title": "A caption disappears partway through",
+        "text": "Check a frame with the longest line of text. If Fill cuts off the first or last words, switch to Fit and check the same line again."
       }
     ],
     "faq": [
       {
         "question": "Does changing the ratio stretch the picture?",
-        "answer": "Fit preserves proportions and adds background where needed. Preview other layouts before exporting to check for cropping or stretching."
+        "answer": "Both Fit and Fill keep the original proportions. Fit leaves space around the picture when the shapes differ. Fill zooms in until the picture covers the canvas."
       },
       {
         "question": "How do I change pixel resolution?",
-        "answer": "This tool focuses on canvas ratio and layout. See the Resolution choices in Transcode Video for size and format conversion."
+        "answer": "Open Transcode Video and look under Resolution. Canvas Ratio sets the shape of the frame."
       }
     ],
     "steps": [
       {
         "title": "Open Resize / Canvas in Process",
-        "text": "Open Process, then tap Resize / Canvas."
+        "text": "In ClipDock’s Process tab, tap Resize / Canvas. You’ll choose the shape first and then decide how much of the image to keep."
       },
       {
-        "title": "Choose the video to process",
-        "text": "In Select Video, tap Choose from Photos or Choose from Files and select your video. You can import a video even when the download list is empty."
+        "title": "Choose the original video",
+        "text": "Tap Choose from Photos or Choose from Files. Look for a shot with a person or a caption near one edge so you can judge how much of the picture you’ll keep."
       },
       {
         "title": "Choose the canvas ratio",
-        "text": "Select Canvas Ratio, then check Layout and background color. The example uses 1:1, Fit, and black.",
+        "text": "Under Canvas Ratio, tap 1:1 for the square shown here. The preview above shows how your picture sits inside the canvas.",
         "sections": [
           {
             "title": "Original, 16:9, 9:16, 1:1, 4:3, and 3:4",
-            "text": "Original keeps the source ratio. 16:9 is a common landscape ratio, 9:16 portrait, and 1:1 square. A ratio describes width relative to height, rather than a pixel resolution such as 1080p."
+            "text": "Choose Original to keep the source shape. For a wide frame try 16:9 or 4:3. For an upright frame try 9:16 or 3:4."
           },
           {
             "title": "Background Color*",
-            "text": "#000000 is black. When Fit places a differently shaped picture inside the canvas, the remaining area shows this background. Changing the color requires VIP."
+            "text": "The default is black (#000000). With Fit, this color shows in the space the picture leaves around it. Changing the color requires VIP."
           }
         ]
       },
       {
         "title": "Choose Fit, Fill, or another layout",
-        "text": "Open Layout, select a mode, then return to confirm the summary and tap Start Processing.",
+        "text": "Tap Layout. Select a mode, return to the preview and check the frame before tapping Start Processing.",
         "sections": [
           {
             "title": "Fit keeps the whole picture",
-            "text": "Fit scales the entire picture proportionally, potentially leaving background areas. Use it when subjects, subtitles, or edge details must remain visible."
+            "text": "Try Fit for a group shot. Even the people at the far left and right should remain in view."
           },
           {
             "title": "Fill covers the canvas",
-            "text": "Fill scales proportionally to cover the canvas and may crop edges when the ratios differ. Check subtitles, heads, and side edges in the preview."
+            "text": "Try Fill if your subject stays near the center. Play through any movement toward the edges before deciding."
           },
           {
             "title": "Starred blur and multi-panel layouts",
-            "text": "Blur 1:1*, Double 1:1*, Symmetric Double 1:1*, Triple 1:1*, and Triple Blur 1:1* are VIP blur-background or multi-panel layouts."
+            "text": "The starred layouts require VIP. Blur adds a blurred background. Double and Triple arrange multiple copies of the picture."
           }
         ]
       },
       {
-        "title": "Check the result, then save or keep processing",
-        "text": "Preview the output and check the canvas shape, edges, and background. With Fit, make sure the full picture remains visible before saving.",
+        "title": "Check the new frame in motion",
+        "text": "Play the result through a scene change. In the example, the view shifts from the sea to people outdoors. Check both shots before saving.",
         "sections": [
           {
-            "title": "Preview and save",
-            "text": "Play the result and check picture, duration, and sound, then tap Save to Photos. The first save may require permission to add photos and videos. After the success message, check the file in Photos."
+            "title": "Keep the square version",
+            "text": "Tap Save to Photos and allow access if asked. Check that the new video is square and that the background looks the way you intended."
           },
           {
-            "title": "What the other buttons do",
-            "text": "Keep Processing takes the result into tool selection. Share File opens sharing options. Done closes the result page; it does not save to Photos."
+            "title": "Try another layout",
+            "text": "To compare Fit with Fill, start again with the original wide video. If you use Keep Processing on the square copy, the borders are already part of that picture."
           }
         ]
       }
@@ -770,24 +770,24 @@ export const copy: Record<string, TutorialCopy> = {
       "title": "Fill the screen or keep the edges?",
       "sections": [
         {
-          "title": "Aspect ratio and resolution answer different questions",
-          "text": "A 9:16 canvas is taller than it is wide; 16:9 is wider than it is tall. Neither ratio specifies the number of pixels. Use Resize / Canvas for the shape and layout. If your goal is a smaller file, another format, or a different output resolution, start with Transcode Video.",
+          "title": "Choose the shape for your post",
+          "text": "A square uses 1:1. A tall, full-screen post may call for 9:16. If you’ve been given a file size limit or a resolution instead, check the settings in Transcode Video.",
           "link": {
             "label": "Change format, resolution, or file size",
             "href": "/articles/transcode-video-iphone/"
           }
         },
         {
-          "title": "Fit preserves the picture; Fill prioritizes coverage",
-          "text": "For a landscape recording on a portrait canvas, Fit keeps the full frame and leaves background above and below it. Fill covers the portrait canvas by cropping the sides. Check a frame with faces or captions near the edges before choosing; a full canvas does not mean the full original picture is visible."
+          "title": "How much would a square crop remove?",
+          "text": "The source is 640×338. With Fill, a centered square would keep the middle 338 pixels across and crop 151 pixels from each side. Use Fit if you need those edges."
         },
         {
-          "title": "What the illustrated result shows",
-          "text": "The example below uses a six-second landscape clip, a 1:1 canvas, Fit, and the default black background. The result preview shows the landscape picture surrounded by background rather than stretched into a square. This is the illustrated output; it is not a before-and-after demonstration of every available layout."
+          "title": "What the square looks like with Fit",
+          "text": "The screenshots show Fit. The wide picture sits in the middle of the square with black above and below. The surrounding player is wider than the square, which can make the borders hard to judge."
         },
         {
-          "title": "Decide which change you actually need",
-          "text": "If the video is sideways, rotating it may solve the problem without adding a new canvas. Resize changes the surrounding shape; rotation changes the picture’s orientation. Check the result again before saving to Photos.",
+          "title": "If the picture is sideways",
+          "text": "Rotate the picture first. Once the subject is upright, you can decide whether the frame still needs a different shape.",
           "link": {
             "label": "Rotate a sideways video",
             "href": "/articles/rotate-video-iphone/"
@@ -798,51 +798,51 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "rotate-video-iphone": {
     "title": "How to rotate videos on iPhone and iPad",
-    "description": "Fix a sideways or upside-down video from Photos, Files, or downloads on iPhone and iPad. Turn clips 90° or 180° locally in ClipDock and save a properly oriented copy.",
-    "intro": "Look at the top of the subject’s head. If it points left, rotate the frame 90° to the right. If it points down, choose 180°.",
+    "description": "Fix a sideways or upside-down clip on iPhone or iPad. Choose the right direction from the preview and save a rotated copy locally in ClipDock.",
+    "intro": "Look at the top of the subject’s head. If it points left, rotate the frame 90° to the right. If it points right, turn the frame to the left. If it points down, choose 180°.",
     "overview": {
       "title": "Which way should the frame turn?",
       "sections": [
         {
-          "title": "When to use ClipDock instead of Apple Photos",
-          "text": "If a video lives in your iPhone Photos library and only needs a quick turn, Photos → Edit → Crop handles it natively. Use ClipDock when the source sits in the Files app, came from a ClipDock download, or needs another edit right afterward—such as trimming or transcoding—in a single workflow."
+          "title": "For a clip already in Photos",
+          "text": "Open Edit → Crop in Photos for a quick turn. To work with a recording from Files or a ClipDock download, open Process → Rotate Video in ClipDock."
         },
         {
-          "title": "Rotation vs. Mirror vs. Resize / Canvas",
-          "text": "Rotate turns the whole picture clockwise (90°), counterclockwise (-90°), or upside down (180°), swapping landscape and portrait dimensions on 90° turns. If signs or selfie captions read backward left-to-right, use Mirror Video instead; if you want to place a horizontal clip inside a vertical 9:16 frame, use Resize / Canvas.",
+          "title": "If the picture is upright but the letters run backward",
+          "text": "Use H Flip in Mirror Video to swap left and right. Rotating an upright scene will tip the people and the lettering together.",
           "link": {
             "label": "Flip backward text with Mirror Video",
             "href": "/articles/mirror-video-iphone/"
           }
         },
         {
-          "title": "Preview black bars do not mean black bars in the export",
-          "text": "When a rotated portrait clip sits inside ClipDock’s landscape preview container, dark margins appear on the sides of the preview card. That is only the viewer padding—your exported file adopts the rotated aspect ratio cleanly without baking letterbox bars into the video unless you add them in Resize / Canvas.",
+          "title": "If the picture needs to fit a vertical post",
+          "text": "A quarter turn also turns the subject. To keep the horizon level and put a wide shot in a tall frame, choose a 9:16 canvas instead.",
           "link": {
-            "label": "Change aspect ratio or add canvas borders intentionally",
+            "label": "Fit a wide shot into a vertical frame",
             "href": "/articles/resize-video-iphone/"
           }
         },
         {
-          "title": "Original files stay untouched",
-          "text": "Exporting saves a brand-new rotated video rather than overwriting your source clip. You can also pass the rotated output straight into another ClipDock tool before saving to Photos."
+          "title": "Keep the original",
+          "text": "ClipDock creates a separate rotated copy. If you choose the wrong direction, start again from the original so you only need one turn."
         }
       ]
     },
     "tips": [
       {
-        "title": "Text still looks backwards after rotating 180°",
-        "text": "Rotating turns the frame around its center, so mirrored selfie text stays mirrored even when right-side up. Run the clip through Mirror Video (H Flip) instead of rotating again."
+        "title": "The sky is on the right in the preview",
+        "text": "In the screenshot, Rotate Right 90 puts the sky on the right and the sea on the left. That shows what a clockwise turn does. To correct a source that already looks like this, choose Rotate Left 90."
       }
     ],
     "faq": [
       {
-        "question": "Which rotation setting fixes an upside-down iPhone recording?",
-        "answer": "Select 180 under Rotation and check the preview frame to confirm subjects and captions appear upright before tapping Start Processing."
+        "question": "What if the phone turned halfway through a recording?",
+        "answer": "A rotation applies to the whole clip. Use Trim Video to separate the sections, rotate the part that needs it, then join the clips in order with Stitch Videos."
       },
       {
         "question": "Does rotating a video alter its length or cut off the sides?",
-        "answer": "No. Rotation keeps the full frame and original duration intact—for instance, the roughly six-second landscape clip in the example remains six seconds after a 90° clockwise turn."
+        "answer": "Rotate Video turns the whole frame and keeps the original duration. A quarter turn swaps width and height."
       }
     ],
     "steps": [
@@ -852,33 +852,33 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Load the sideways or upside-down clip",
-        "text": "Tap Choose from Photos for camera-roll videos or Choose from Files for clips saved in iCloud Drive or On My iPhone. Clips do not have to be in your ClipDock downloads first."
+        "text": "Tap Choose from Photos or Choose from Files. Check which edge of the original picture should be at the top."
       },
       {
         "title": "Select Rotate Right 90, 180, or Rotate Left 90",
-        "text": "Tap the rotation direction under Rotation and watch the preview update before starting. The tested example selects Rotate Right 90.",
+        "text": "Under Rotation, tap a direction and watch the preview. Use a face, doorway or horizon to judge the result.",
         "sections": [
           {
-            "title": "90° clockwise, 180°, and 90° counterclockwise",
-            "text": "Rotate Right 90 turns a clip a quarter turn clockwise; Rotate Left 90 turns a quarter turn counterclockwise; 180 flips an upside-down recording upright. Quarter turns swap width and height between landscape and portrait."
+            "title": "Choose the direction",
+            "text": "Rotate Right 90 brings the left edge to the top. Rotate Left 90 brings the right edge up. Use 180 if the bottom edge should be at the top."
           },
           {
-            "title": "Ignore viewer bars around portrait previews",
-            "text": "Because the preview box is wider than tall, a rotated vertical frame shows dark side margins inside the interface. Check the exported dimensions in Photos rather than mistaking viewer padding for encoded borders."
+            "title": "Check the dark margins",
+            "text": "A tall picture can leave space on both sides in the wide preview. To see whether a border is part of the video, open the exported file in Photos and compare its edges with the original."
           }
         ]
       },
       {
-        "title": "Verify orientation, then save or chain another edit",
-        "text": "Tap Start Processing and play the result to verify that subjects, horizons, and on-screen text sit upright before exporting.",
+        "title": "Play the rotated copy",
+        "text": "Tap Start Processing. Check that people are upright and the horizon stays level throughout the clip.",
         "sections": [
           {
-            "title": "Save a new copy to Photos or share",
-            "text": "Tap Save to Photos (approving photo-library permission if asked for the first time) to store the rotated clip without modifying the original, or tap Share File to send it to another app."
+            "title": "Save or share",
+            "text": "Tap Save to Photos to keep the rotated copy. Allow access if prompted. To send the video to another app, tap Share File."
           },
           {
-            "title": "Chain another tool or dismiss without saving",
-            "text": "Tap Keep Processing to pass the rotated video directly into Trim, Resize / Canvas, or Transcode Video without creating extra intermediate files. Tapping Done simply closes the completion screen without saving to Photos."
+            "title": "Continue editing",
+            "text": "If the video needs a shorter opening, tap Keep Processing and choose Trim Video. Done closes the preview without adding a copy to Photos."
           }
         ]
       }
@@ -886,63 +886,63 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Screenshots use the English app interface on an iPhone 17 Pro Max simulator running iOS 26.0. Example settings and access limits refer to that version. The example rotated a roughly six-second clip 90 degrees right; the change appeared in the preview and export."
   },
   "mirror-video-iphone": {
-    "title": "How to flip a video on iPhone: horizontal or vertical",
-    "description": "Flip an iPhone video in Photos, or use ClipDock for H Flip and V Flip. Compare the methods and check text, orientation, and the saved result.",
-    "intro": "For a simple left-to-right flip, use the iPhone Photos app. In ClipDock, H Flip swaps left and right and V Flip swaps top and bottom. Both change the picture; neither makes the action play backward.",
+    "title": "How to flip a video horizontally or vertically on iPhone",
+    "description": "Flip a video in Photos or ClipDock on iPhone. Follow one corner of the frame to tell a horizontal flip, a vertical flip and a 180° turn apart.",
+    "intro": "To fix backward lettering in a selfie, try a horizontal flip in Photos or H Flip in ClipDock. To swap the sky and ground while keeping the left and right sides in place, use V Flip.",
     "tips": [
       {
-        "title": "Text may reverse as well",
-        "text": "Mirroring affects the entire picture. Check whether reversed text is acceptable for your clip."
+        "title": "The sign looks right but the subtitles are backward",
+        "text": "A flip changes everything in the picture. If you still have the uncaptioned recording, flip it first and add the subtitles afterward."
       }
     ],
     "faq": [
       {
-        "question": "Which mode swaps left and right?",
-        "answer": "H Flip swaps left and right; V Flip swaps top and bottom. Use an object at the left edge as a reference: after H Flip it should appear at the right edge. A 180-degree rotation changes both directions."
+        "question": "How do I tell a vertical flip from a half turn?",
+        "answer": "Imagine a logo in the top left. V Flip moves it to the bottom left. A 180° turn moves it to the bottom right."
       },
       {
         "question": "Does mirroring play the action backward?",
-        "answer": "No. Use Reverse Video to reverse time order."
+        "answer": "No. The video still plays from start to finish. To change the order of the action, use Reverse Video."
       }
     ],
     "steps": [
       {
         "title": "Open Mirror Video in Process",
-        "text": "In ClipDock, open the Process tab and tap Mirror Video. Follow these steps when you want to select a flip mode or continue with another ClipDock tool afterward."
+        "text": "Open the Process tab in ClipDock and tap Mirror Video."
       },
       {
-        "title": "Choose the video to process",
-        "text": "In Select Video, tap Choose from Photos or Choose from Files and select your video. You can import a video even when the download list is empty."
+        "title": "Find a reference point",
+        "text": "Tap Choose from Photos or Choose from Files. Pick a video with a recognizable detail near one edge, such as a doorway on the left."
       },
       {
         "title": "Preview the mirror effect",
-        "text": "After importing, Mirror Mode shows the selected mode. This example uses H Flip. Inspect left-right details in the preview before opening the mode list."
+        "text": "The example uses H Flip. The sun sits near the center, so the clouds on the right are an easier reference. Compare them with the same frame in the original."
       },
       {
-        "title": "Distinguish flips from symmetry modes",
-        "text": "Open Mirror Mode to see the options, choose one, return, and tap Start Processing.",
+        "title": "Choose Mirror Mode",
+        "text": "Tap Mirror Mode, select an option and check the preview. Tap Start Processing when the picture faces the way you want.",
         "sections": [
           {
             "title": "H Flip, V Flip, and 180",
-            "text": "H Flip swaps left and right. V Flip swaps top and bottom. 180 turns the picture half a turn. Check text or a clear landmark to distinguish the effects."
+            "text": "H Flip swaps the sides. V Flip swaps the top and bottom. Choose 180 to change both at once."
           },
           {
             "title": "Side Sym*, Top Sym*, and Center Sym*",
-            "text": "These VIP modes create symmetry effects rather than simply flipping the full picture. Check the preview when choosing a mode."
+            "text": "These VIP modes repeat part of the picture. For example, Side Sym reflects the left half into the right half."
           }
         ]
       },
       {
-        "title": "Check the result, then save or keep processing",
-        "text": "Preview the mirrored video and check left-right or top-bottom details. Text, logos, and embedded subtitles flip with the rest of the picture.",
+        "title": "Compare the same frame",
+        "text": "Pause the result at a moment you remember from the original. A doorway on the left should now be on the right after H Flip.",
         "sections": [
           {
-            "title": "Preview and save",
-            "text": "Play the result and check picture, duration, and sound, then tap Save to Photos. The first save may require permission to add photos and videos. After the success message, check the file in Photos."
+            "title": "Save the flipped copy",
+            "text": "Check a frame with a sign or a logo. If it reads the way you intended, tap Save to Photos and allow access if asked."
           },
           {
-            "title": "What the other buttons do",
-            "text": "Keep Processing takes the result into tool selection. Share File opens sharing options. Done closes the result page; it does not save to Photos."
+            "title": "If you flipped the wrong way",
+            "text": "Open the original and choose the other mode. Applying V Flip to a copy you’ve already flipped horizontally gives you a half turn."
           }
         ]
       }
@@ -953,7 +953,7 @@ export const copy: Record<string, TutorialCopy> = {
       "sections": [
         {
           "title": "Horizontal flip in Photos",
-          "text": "Open your video in Photos, enter Edit, choose Crop, then tap the Flip icon and save with Done. This is enough for a left-right mirror effect without installing another app.",
+          "text": "Open the video in Photos, tap Edit, choose Crop and tap the Flip icon. Tap Done to keep the change.",
           "link": {
             "label": "Apple’s guide to flipping photos and videos",
             "href": "https://support.apple.com/guide/iphone/iph0f3ebb1dd/ios"
@@ -961,11 +961,11 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Horizontal or vertical flip in ClipDock",
-          "text": "Open Process → Mirror Video, import a video, and choose H Flip or V Flip under Mirror Mode. The screenshots below show H Flip and the resulting left-right reversal. Use a recognizable object near an edge to check the direction before saving."
+          "text": "Open Process → Mirror Video and choose a mode. Try H Flip for a reflection in a shop window or V Flip for a reflection in water."
         },
         {
-          "title": "Check lettering before you export",
-          "text": "A flip affects the whole frame, including signs, logos, and burned-in subtitles. If the video is sideways, rotate it instead; a mirror effect will not correct a 90-degree orientation problem.",
+          "title": "A sideways subject needs a turn",
+          "text": "If the top of someone’s head points to a side of the frame, a flip can move it to the opposite side. Use a quarter turn to bring it to the top.",
           "link": {
             "label": "Rotate a sideways video",
             "href": "/articles/rotate-video-iphone/"
@@ -976,30 +976,30 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "reverse-video-iphone": {
     "title": "How to reverse a video on iPhone and iPad",
-    "description": "Apple Photos and iMovie for iOS cannot play a video backward. Reverse any iPhone clip locally in ClipDock, pick the right audio mode, and save it to Photos.",
-    "intro": "The final frame becomes the first when you reverse a clip. Trim off the moment you put the phone down, then decide whether the sound should run forward, play backward or stay muted.",
+    "description": "Play a video backward locally on iPhone or iPad with ClipDock. Mute the sound, keep it playing forward or reverse the order of the audio.",
+    "intro": "Play the last few seconds of your original clip first. That’s where the reversed video will start. Then decide whether you want the sound to change direction too.",
     "overview": {
-      "title": "What happens to the audio?",
+      "title": "Choose what happens to the sound",
       "sections": [
         {
-          "title": "Why you cannot reverse a video in iPhone Photos or iMovie",
-          "text": "Apple Photos lets you trim, rotate, and mirror a video, while iMovie only offers a Reverse toggle on macOS—not on iPhone or iPad. Reversing requires re-encoding frames from the end back to the start, which is why a dedicated local tool is needed."
+          "title": "Keep a spoken explanation clear",
+          "text": "With Keep Audio, narration plays forward while the picture runs backward. If the speaker points to something on screen, check that the words still make sense with the new timing."
         },
         {
-          "title": "Trim awkward lead-in and endings before reversing",
-          "text": "When you reverse a clip, the very last second of your original recording becomes the opening shot. If you lower the phone or step out of frame at the end, that shake will open your reversed video. Trimming to the exact 3–10 second action first also speeds up processing.",
+          "title": "Isolate one action",
+          "text": "For a splash, start just before the object hits the water and stop when the ripples settle. Trim that passage before reversing so the action is easy to follow.",
           "link": {
             "label": "Trim the clip before reversing it",
             "href": "/articles/trim-video-iphone/"
           }
         },
         {
-          "title": "Choosing Mute, Keep Audio, or Reverse Audio",
-          "text": "Mute (used in the tested example below) is usually cleanest when you plan to add music in Instagram Reels or TikTok, because reversed speech sounds garbled. Keep Audio plays your original soundtrack forward over backward visuals, while Reverse Audio flips the sound too for comedic or surreal effects. Since the example run was tested muted, listen to the export whenever you keep or reverse audio."
+          "title": "Listen for a distinct sound",
+          "text": "Suppose you clap once near the start of a recording. Keep Audio leaves the clap near the start. Reverse Audio plays short sections of audio in reverse order, moving the clap toward the end. The screenshots show only the muted version."
         },
         {
-          "title": "Reverse vs. Mirror vs. Rotate",
-          "text": "Reverse changes time direction—in the 6-second example, a clip that originally starts on a sea view and ends on people outdoors plays from the outdoor scene back to the sea. If your clip simply looks flipped left-to-right or sideways, use Mirror Video or Rotate Video instead.",
+          "title": "If the picture faces the wrong way",
+          "text": "Reversing changes when something happens. To move something from the left side of the picture to the right, flip the frame.",
           "link": {
             "label": "Flip a video left-to-right with Mirror Video",
             "href": "/articles/mirror-video-iphone/"
@@ -1010,17 +1010,17 @@ export const copy: Record<string, TutorialCopy> = {
     "tips": [
       {
         "title": "Your reversed clip opens with camera shake",
-        "text": "Remember that the original ending becomes frame one. Run the clip through Trim Video to shave off the moment you tapped Stop Recording, then reverse the trimmed clip so the backward motion starts immediately."
+        "text": "If you lowered the phone before you stopped recording, trim that part off the original and reverse the shorter clip."
       }
     ],
     "faq": [
       {
-        "question": "Can I reverse a video in the built-in iPhone Photos app?",
-        "answer": "No. iPhone Photos can trim, rotate, and flip horizontally, and it can apply Bounce to a Live Photo, but it cannot export a standard video running backward."
+        "question": "How can I tell whether the video reversed?",
+        "answer": "Compare the opening frames in steps 3 and 4. The source starts at sea and the result starts with people outdoors. Play your own clip through a recognizable movement to check its direction."
       },
       {
         "question": "Why does my reversed video have no sound?",
-        "answer": "Mute is selected in the default example to avoid garbled reversed speech. Switch Sound to Keep Audio or Reverse Audio before tapping Start Processing, and play back the result to make sure the audio fits."
+        "answer": "Look under Sound. If Mute was selected, go back to the original and choose an audio option. Check that the source itself has sound before exporting again."
       }
     ],
     "steps": [
@@ -1030,33 +1030,33 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Pick a clip from Photos or Files",
-        "text": "Tap Choose from Photos or Choose from Files to load the recording you want to play backward. Clips shot with the iPhone camera work directly without any prior download."
+        "text": "Tap Choose from Photos or Choose from Files. If you trimmed the recording first, check the duration so you pick the shorter copy."
       },
       {
-        "title": "Select how to handle the soundtrack",
+        "title": "Choose a sound setting",
         "text": "Under Sound, pick Mute, Keep Audio, or Reverse Audio, then tap Start Processing. The example uses Mute.",
         "sections": [
           {
-            "title": "When Mute is the safest pick",
-            "text": "Choose Mute if you only want the visual rewind effect or intend to overlay music in another editor. Reversed dialogue and wind noise are rarely usable on their own."
+            "title": "For a silent rewind",
+            "text": "Choose Mute if the movement is all you need or you plan to add a voiceover later."
           },
           {
-            "title": "When to try Keep Audio or Reverse Audio",
-            "text": "Keep Audio leaves narration or background music running forward while the picture rewinds. Reverse Audio flips sound effects like splashes or footsteps backward. Play the finished clip with volume up before saving."
+            "title": "For a clip with sound",
+            "text": "Try Keep Audio for narration or Reverse Audio for a sound effect. Listen for abrupt changes, especially in speech."
           }
         ]
       },
       {
         "title": "Check the first frame and save your reversed clip",
-        "text": "Scrub the result preview to verify the old ending now appears at the start and that the motion reads cleanly backward.",
+        "text": "Play the result and compare the first shot with the end of the original. If you kept the sound, listen for any distracting mismatch with the action.",
         "sections": [
           {
             "title": "Save to your Photos library",
-            "text": "Tap Save to Photos and allow photo-library access if prompted for the first time. Your original forward clip stays untouched; the reversed version saves as a new video."
+            "text": "Tap Save to Photos and allow access if prompted. The reversed clip saves as a separate video."
           },
           {
-            "title": "Chain another edit or export elsewhere",
-            "text": "Tap Keep Processing to send the reversed clip straight into Trim, Rotate, or Video to GIF without saving an intermediate file. Use Share File to send it to another app, or Done to dismiss the screen without saving."
+            "title": "Make a loop or send the video",
+            "text": "For a silent loop, tap Keep Processing and choose Video to GIF. To send the video as it is, tap Share File."
           }
         ]
       }
@@ -1335,30 +1335,30 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "extract-audio-iphone": {
     "title": "How to extract audio from a video on iPhone and iPad",
-    "description": "Apple Photos cannot export audio-only tracks from a video. Pull the sound from any iPhone or iPad video as a clean M4A file in ClipDock and save it to Files.",
-    "intro": "Select the video in Extract Audio. Play the result before saving the audio file to Files so you can check that it starts and ends where you expect.",
+    "description": "Extract the sound from a video on iPhone or iPad with ClipDock. Save the M4A file to Files, listen back and find it again if you already tapped Done.",
+    "intro": "Play the original video and listen for the part you want. ClipDock starts extracting as soon as you select a video. To hear the result, use Share File → Save to Files and open the .m4a file there.",
     "overview": {
-      "title": "Where to save the audio file",
+      "title": "Choose the recording before you start",
       "sections": [
         {
-          "title": "Why Photos cannot save audio—and why ClipDock exports .m4a",
-          "text": "iOS Photos only handles images and video containers, so you will not see an Audio Only export option there. Extract Audio starts immediately as soon as you pick a video and outputs an .m4a file—Apple’s native AAC audio format that opens cleanly in Files, Voice Memos, iMovie, and GarageBand without a format menu."
+          "title": "Keep the whole soundtrack",
+          "text": "Extract Audio takes the sound from the full video. If the recording mixes speech and background music, the audio file will contain both."
         },
         {
-          "title": "Save to Files, not Apple Photos",
-          "text": "Because .m4a contains no video frames, Apple Photos cannot store it, so ClipDock shows Share File instead of Save to Photos when extraction finishes. Use Save to Files inside the iOS share sheet to keep a permanent copy in iCloud Drive or On My iPhone."
+          "title": "Check which copy you’re using",
+          "text": "If you have an original and a muted edit, play both at the same point. Choose the one where you can hear the sound you want."
         },
         {
-          "title": "Want just one quote or song snippet? Trim the video first",
-          "text": "Extract Audio processes the entire selected video immediately without a timeline scrubber. If you only need a ten-second soundbite from a longer recording, shorten the video in Trim Video first and then extract the audio from that trimmed clip.",
+          "title": "Keep just one line",
+          "text": "For one quote from a long interview, use Trim Video first. Leave a little room on each side of the sentence, then select the shorter clip in Extract Audio.",
           "link": {
-            "label": "Trim a video down to the soundbite you want",
+            "label": "Trim the video to a single passage",
             "href": "/articles/trim-video-iphone/"
           }
         },
         {
-          "title": "Extracting audio from an online video link",
-          "text": "Extract Audio works on local files already on your device. If the soundtrack lives in a YouTube video or social post you have permission to save, download the video into ClipDock first, then run Extract Audio on the saved clip.",
+          "title": "Start from a link",
+          "text": "Extract Audio works on local files already on your device. If you have permission to save an online video, download it first and choose the finished video in ClipDock.",
           "link": {
             "label": "Download a YouTube video to your device first",
             "href": "/articles/download-youtube-video-iphone/"
@@ -1368,26 +1368,26 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "The extracted .m4a file is silent",
-        "text": "Play the original video with your iPhone side mute switch off and volume up to confirm it actually contains an audio track. Screen recordings made with the microphone off or muted exports have no sound data to extract, and extraction will not boost quiet speech."
+        "title": "ClipDock says the video has no extractable audio track",
+        "text": "Try the original recording. A silent copy may have no audio track at all. If extraction succeeds but you hear silence, compare the same passage in the source and the saved M4A with the volume up."
       },
       {
-        "title": "You do not need prior downloads inside ClipDock",
-        "text": "Seeing an empty ClipDock downloads list only means no web downloads are stored inside the app yet. Tap Choose from Photos or Choose from Files on Select Video to pull audio directly from your camera roll or iCloud Drive."
+        "title": "The downloaded videos list is empty",
+        "text": "The message in step 2 refers to ClipDock downloads. The Photos and Files buttons above it still let you choose a recording."
       }
     ],
     "faq": [
       {
-        "question": "Can I export MP3 or WAV instead of M4A in Extract Audio?",
-        "answer": "No. Extract Audio outputs an .m4a file directly with no format selector. Most Apple apps and modern media players play .m4a natively."
+        "question": "Can I export MP3 or WAV?",
+        "answer": "Extract Audio creates an M4A file. If your editor needs MP3 or WAV, convert the audio file before importing it. Changing the filename alone won’t convert it."
       },
       {
         "question": "Why is there no Save to Photos button on the result screen?",
-        "answer": "Apple Photos only accepts photos and videos, not standalone audio tracks. Tap Share File and choose Save to Files to keep the .m4a track on your device or in iCloud Drive."
+        "answer": "The result is an audio file. Use Share File to save it in Files or send it to an app that accepts M4A."
       },
       {
-        "question": "Can I paste a YouTube or TikTok URL straight into Extract Audio?",
-        "answer": "No—Extract Audio reads local video files from Photos or Files. Download an authorized video through Extract → Video first, or import a recording you already saved on your iPhone."
+        "question": "I tapped Done. Do I have to extract the audio again?",
+        "answer": "Open Process and tap the clock icon at the top right for Export History. If the .m4a file is still there, tap its entry and choose Share File."
       }
     ],
     "steps": [
@@ -1397,15 +1397,15 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Select the video from Photos or Files",
-        "text": "On Select Video, tap Choose from Photos for camera-roll videos or Choose from Files for saved recordings. Extraction begins the instant you confirm the video—there is no extra settings screen or Start button."
+        "text": "Tap Choose from Photos or Choose from Files. Once you confirm the video, extraction starts without a separate Start button."
       },
       {
-        "title": "Wait for the .m4a file and open Share File",
-        "text": "When Processing Complete appears showing the new .m4a output, tap Share File to export the track. Tapping Done dismisses the dialog without saving the audio anywhere."
+        "title": "Tap Share File",
+        "text": "The Processing Complete dialog shows the filename ending in .m4a. Tap Share File to open the iOS share sheet. Done closes the dialog."
       },
       {
-        "title": "Save to Files or send to another app",
-        "text": "In the iOS share sheet, tap Save to Files to pick an iCloud Drive or On My iPhone folder, or send the .m4a directly to Voice Memos, Notes, or an audio editor. Open the saved file afterward to confirm duration and sound."
+        "title": "Save to Files and listen back",
+        "text": "Tap Save to Files, shown with a folder icon here. The share sheet uses your device language. Choose a folder, save the file and open it in Files. Listen to the beginning and end to check the cut."
       }
     ],
     "exampleNote": "Screenshots use the English app interface on an iPhone 17 Pro Max simulator running iOS 26.0. Example settings and access limits refer to that version. Selecting the source generated M4A directly without a format menu. The screenshots reach the share sheet, not a completed Files save. System sharing labels may follow the device language."

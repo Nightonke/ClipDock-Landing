@@ -708,7 +708,7 @@ export const screenshotCopy: Record<string, { title: string; brief: string }> = 
     "brief": "三段视频实际拼接过程。"
   },
   "join-result": {
-    "title": "预览拼接结果，再点击保存到相册保存到相册",
+    "title": "预览拼接结果，再点「保存到相册」",
     "brief": "结果时长 11:46，已验证播放和保存成功提示。"
   }
 };

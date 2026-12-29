@@ -2,27 +2,27 @@ export const categories = [
   {
     "id": "platform",
     "name": "ダウンロード",
-    "description": "動画の保存、一括ダウンロード、YouTube字幕の書き出し。"
+    "description": "投稿のリンクから動画を1本選び、iPhoneの「写真」に保存します。"
   },
   {
     "id": "clipboard",
     "name": "コピーでダウンロード",
-    "description": "バックグラウンド認識を有効にすると、リンクのコピーでタスクを作成でき、アプリの切り替えを減らせます。"
+    "description": "ほかのアプリで動画を見ながら、リンクのコピーでダウンロードを始めます。"
   },
   {
     "id": "batch",
     "name": "一括ダウンロード",
-    "description": "チャンネル、プロフィール、再生リストから動画をまとめて保存。"
+    "description": "「一括」タブがある場合は、YouTubeの再生リストやショートの一覧から複数の動画を選べます。"
   },
   {
     "id": "subtitles",
     "name": "字幕抽出",
-    "description": "YouTubeの既存の字幕を抽出し、言語と形式を選んで保存・共有。"
+    "description": "「字幕」タブがある場合は、YouTube動画の字幕を言語別に書き出せます。"
   },
   {
     "id": "tools",
     "name": "ファイルの編集",
-    "description": "動画の切り取り、結合、形式の変換、GIFの作成。"
+    "description": "動画の一部を切り出す、複数の動画をつなぐ、GIFやLive Photoを作るなど、目的に合わせて選べます。"
   }
 ];
 export const platformNotes: Record<string, string> = {

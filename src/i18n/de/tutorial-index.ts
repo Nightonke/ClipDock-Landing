@@ -2,7 +2,7 @@ export const categories = [
   {
     "id": "platform",
     "name": "Downloads",
-    "description": "Einzelne Videos laden, Folgen auswählen oder YouTube-Untertitel speichern."
+    "description": "Für ein Video kopierst du den Link zum Beitrag. Für mehrere Folgen brauchst du den Link zur Playlist und den Reiter „Stapel“."
   },
   {
     "id": "clipboard",
@@ -22,7 +22,7 @@ export const categories = [
   {
     "id": "tools",
     "name": "Dateien bearbeiten",
-    "description": "Videos schneiden, verbinden, umwandeln oder als GIF speichern."
+    "description": "Wähle eine Datei aus „Fotos“, „Dateien“ oder deinen Downloads. Hier findest du Anleitungen zum Schneiden, Zusammenfügen und Umwandeln."
   }
 ];
 export const platformNotes: Record<string, string> = {

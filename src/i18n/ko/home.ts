@@ -64,7 +64,7 @@ export const featureSections = [
     "video": "web-long-press",
     "kicker": "재생하면 다운로드할 리소스 감지",
     "title": "웹 동영상을 재생하고\n길게 눌러 다운로드",
-    "description": "‘웹 동영상’에서 원하는 페이지를 열고 동영상을 재생하세요. 광고가 있다면 건너뛰거나 끝날 때까지 기다린 뒤 동영상을 길게 눌러 다운로드할 리소스를 선택하세요. 하단 감지 버튼으로 찾은 동영상을 확인할 수도 있습니다. 다운로드 가능 여부는 웹사이트와 접근 조건에 따라 달라집니다.",
+    "description": "웹 동영상 탭이 보이면 그 안에서 페이지를 여세요. 광고가 끝나고 본편이 재생될 때 동영상을 길게 누르세요. 목록에 여러 항목이 나오면 미리보기로 확인하세요.",
     "points": [
       "페이지의 다운로드 가능한 동영상 감지",
       "감지 목록에서 필요한 리소스 선택",
@@ -78,7 +78,7 @@ export const featureSections = [
     "video": "batch-playlist",
     "kicker": "일괄 다운로드",
     "title": "목록에서 골라\n한 번에 다운로드",
-    "description": "지원되는 채널, 프로필, 재생목록, 해시태그 페이지 링크를 붙여넣으세요. 목록을 불러온 뒤 필요한 동영상이나 이미지를 골라 대기열에 추가합니다. 목록은 페이지별로 불러오며 무료 버전은 처음 2페이지까지 가능합니다. 실제 반환된 범위만 다운로드할 수 있고 모든 게시물이 포함되는 것은 아닙니다.",
+    "description": "일괄 다운로드 메뉴가 보이면 채널이나 재생목록 링크를 붙여넣고 저장할 항목을 골라 대기열에 추가하세요. 무료로는 처음 두 페이지까지 불러올 수 있습니다. 이후 페이지는 유료 VIP가 필요합니다.",
     "points": [
       "일괄 다운로드 지원 범위 보기"
     ],
@@ -90,7 +90,7 @@ export const featureSections = [
     "number": "05",
     "kicker": "YouTube 자막 추출",
     "title": "동영상 자막을\n파일로 따로 저장",
-    "description": "YouTube 동영상 링크를 붙여넣어 이미 있는 자막을 추출하세요. 언어와 파일 형식을 고른 뒤 파일에 저장하거나 다른 앱으로 공유해 읽고 정리할 수 있습니다.",
+    "description": "자막 탭이 보이면 YouTube 동영상 링크를 붙여넣으세요. 동영상에 있는 자막 중 언어를 고르고 재생 앱에서 지원하는 형식으로 저장하세요.",
     "points": [
       "기존 자동 생성 자막과 여러 언어 트랙 지원",
       "자막 다중 선택 및 SRT·VTT 등 7가지 형식",
@@ -202,7 +202,7 @@ export const tools = [
     "mark": "FRAMES",
     "slug": "capture-video-frames-iphone",
     "title": "동영상 스크린샷",
-    "description": "한 프레임을 추출하거나 일괄·스마트 캡처·미리보기 시트 모드를 사용하세요."
+    "description": "한 장은 무료로 저장할 수 있습니다. 일괄 캡처, 스마트 캡처, 미리보기 시트는 VIP 기능입니다."
   },
   {
     "mark": "MD5",
@@ -214,11 +214,11 @@ export const tools = [
 export const faqs = [
   {
     "question": "ClipDock은 어떤 링크를 지원하나요?",
-    "answer": "ClipDock은 YouTube, Sora(OpenAI), Instagram(스토리 포함), X(Twitter), TikTok, Threads, Facebook, Vimeo, afreecatv, Tumblr, Triller, Likee, Twitch, Pinterest, Snapchat, Reddit, VK, Dailymotion, SoundCloud, Lemon8, Suno, AcFun, Bilibili, Tmall, Xianyu, Dazhong Dianping, UC Video, Qutoutiao, Pipixia, Pipigaoxiao, Weibo, Miaopai, Oasis, Xiaokaxiu, Meitu, Meipai, NetEase Cloud Music, CCTV, Xinhua, Huxiu, Huya, Douyu, Tangdou, Ximalaya, Momo, Inke, Xunlei, WIDE, Zuiyou, Eyepetizer, Kuran, Jianying, Qiushibaike, Pear Video 등을 지원합니다. 실제 다운로드 가능 여부는 링크 추출 결과에 따라 달라집니다."
+    "answer": "동영상 하나를 저장할 때는 해당 게시물의 공유 링크를 복사하세요. 프로필이나 재생목록 링크는 일괄 다운로드 메뉴가 있을 때 사용할 수 있습니다."
   },
   {
     "question": "일부 링크가 인식되지 않는 이유는 무엇인가요?",
-    "answer": "페이지 구조 변경, 로그인 상태, 지역 제한, 네트워크 환경, 만료된 리소스, DRM 및 접근 제어로 인식이 실패할 수 있습니다. 링크가 정상적으로 열리는지 확인한 뒤 다시 시도하세요."
+    "answer": "브라우저에서 링크를 열어 보세요. 프로필이 열리면 게시물에서 링크를 다시 복사하세요. 로그인이 필요하거나 지역 제한이 있는 동영상, 삭제된 게시물은 가져오지 못할 수 있습니다."
   },
   {
     "question": "다운로드한 동영상은 어디에 저장되나요?",
@@ -240,8 +240,8 @@ export const faqs = [
 export const ui = {
   "ogAlt": "ClipDock｜iPhone, iPad 및 Android용 동영상 다운로더",
   "eyebrow": "iPhone · iPad · Android",
-  "heroLine1": "링크 하나로",
-  "heroLine2": "동영상을 내 손에",
+  "heroLine1": "링크로 동영상 저장",
+  "heroLine2": "휴대폰에서 바로 편집",
   "heroDescription": "지원되는 링크에서 동영상, 이미지 및 오디오를 저장하세요. iPhone, iPad 및 Android에서 파일을 관리하고 기기의 동영상을 자르거나 변환하고 크기를 조절하세요. 기능과 지원 소스는 플랫폼마다 다릅니다.",
   "freeDownload": "무료 다운로드",
   "qrLabel": "스캔하여 iPhone, iPad 또는 Android 버전 선택",
@@ -256,8 +256,8 @@ export const ui = {
   "demoSuffix": " 사용 예시",
   "progress": "동영상 재생 진행률",
   "toolsKicker": "다운로드 다음 단계",
-  "toolsTitle": "손안의 동영상 도구함",
-  "toolsDescription": "저장은 시작일 뿐입니다. 자르기, 변환, 이어 붙이기, 공유에 필요한 기능도 ClipDock에서 사용하세요.",
+  "toolsTitle": "저장한 동영상 편집",
+  "toolsDescription": "사진이나 파일에서 동영상을 고르세요. 화면 녹화 앞부분을 잘라 내거나 따로 찍은 영상을 이어 붙일 수 있습니다.",
   "readTutorial": "사용 방법 보기",
   "trustKicker": "기능과 한계를 알고 사용하세요",
   "trustTitle": "가능한 기능과\n알아둘 제한",
@@ -271,9 +271,9 @@ export const ui = {
   "trustLabel3": "사용 권한이 있는 콘텐츠 저장",
   "trustText3": "DRM, 유료 콘텐츠, 접근 제어, 플랫폼 제한을 우회하지 않습니다.",
   "faqKicker": "자주 묻는 질문",
-  "faqTitle": "다운로드 전에\n궁금한 점을 확인하세요",
-  "closingKicker": "다음 링크도 저장해 볼까요?",
-  "closingTitle": "동영상을 언제나 가까이",
+  "faqTitle": "다운로드 방법과 저장 위치",
+  "closingKicker": "App Store 및 Google Play",
+  "closingTitle": "기기에 맞는 ClipDock 다운로드",
   "closingDescription": "App Store와 Google Play에서 무료로 다운로드할 수 있으며 앱 내 구매가 포함됩니다. 무료 이용 한도와 기능은 플랫폼마다 다릅니다.",
   "storeDownload": "App Store에서 다운로드",
   "closingQr": "스캔하여 iPhone, iPad 또는 Android 버전 선택"

@@ -64,7 +64,7 @@ export const featureSections = [
     "video": "web-long-press",
     "kicker": "再生して、保存できる動画を検出",
     "title": "Web動画を再生して\n長押しで選択",
-    "description": "「Web動画」で対象ページを開き、動画を再生します。広告がある場合はスキップするか終了を待ち、動画を長押しして保存するリソースを選びます。画面下部の検出ボタンから一覧を開くこともできます。ダウンロードできるかどうかは、サイトやアクセス条件によって異なります。",
+    "description": "「Web動画」がある場合は、そこでページを開きます。広告が終わって本編が始まったら動画を長押しします。候補が複数あるときはプレビューで内容を確認してください。",
     "points": [
       "ページ内のダウンロード可能な動画を検出",
       "検出リストから必要なリソースを選択",
@@ -78,7 +78,7 @@ export const featureSections = [
     "video": "batch-playlist",
     "kicker": "一括ダウンロード",
     "title": "リストから選んで\nまとめて保存",
-    "description": "対応するチャンネル、プロフィール、再生リスト、ハッシュタグのリンクを貼り付けます。リストを読み込み、必要な動画や画像を選んでダウンロードキューに追加します。リストはページごとに読み込まれ、無料版は最初の2ページまでです。取得できる範囲は返された結果によって決まり、すべての投稿が含まれるとは限りません。",
+    "description": "「一括」が表示されている場合は、チャンネルや再生リストのリンクを貼り付けます。一覧から保存する項目を選んでキューに追加します。無料で読み込めるのは最初の2ページまでです。続きは有料 VIP が必要です。",
     "points": [
       "一括ダウンロードの対応範囲を見る"
     ],
@@ -90,7 +90,7 @@ export const featureSections = [
     "number": "05",
     "kicker": "YouTube字幕抽出",
     "title": "字幕を選んで\nファイルに保存",
-    "description": "YouTubeの動画リンクを貼り付けて、既存の字幕を抽出します。必要な言語と形式を選び、「ファイル」に保存するか、ほかのアプリで共有できます。読み返したり、整理したりするときに便利です。",
+    "description": "「字幕」が表示されている場合は、YouTube 動画のリンクを貼り付けます。動画に用意された字幕から言語を選び、再生アプリが読み込める形式で保存します。",
     "points": [
       "既存の自動生成字幕や複数言語のトラックに対応",
       "複数選択が可能。SRT・VTTなど7形式に対応",
@@ -124,13 +124,13 @@ export const tools = [
     "mark": "MIX",
     "slug": "interleave-videos-iphone",
     "title": "クロススプライシング",
-    "description": "複数の動画を区切り、異なる素材を交互につなぐ。"
+    "description": "2本の動画を短く区切り、A→B→A→B の順に交互につなぎます。"
   },
   {
     "mark": "GRID",
     "slug": "segment-grid-video-iphone",
-    "title": "セグメント化された宮殿のグリッド",
-    "description": "1本の動画の異なる時間帯を、分割画面に並べる。"
+    "title": "分割グリッド",
+    "description": "1本の動画から複数の場面を切り出し、同じ画面に並べて再生。"
   },
   {
     "mark": "SIZE",
@@ -202,7 +202,7 @@ export const tools = [
     "mark": "FRAMES",
     "slug": "capture-video-frames-iphone",
     "title": "動画のスクリーンショット",
-    "description": "1枚の画像を切り出すほか、一括・スマート撮影・プレビュー画像にも対応。"
+    "description": "1コマの保存は無料です。一括撮影、スマート撮影、プレビュー画像には VIP が必要です。"
   },
   {
     "mark": "MD5",
@@ -214,11 +214,11 @@ export const tools = [
 export const faqs = [
   {
     "question": "どのリンクに対応していますか？",
-    "answer": "ClipDockはYouTube、Sora（OpenAI）、Instagram（ストーリーズを含む）、X（Twitter）、TikTok、Threads、Facebook、Vimeo、afreecatv、Tumblr、Triller、Likee、Twitch、Pinterest、Snapchat、Reddit、VK、Dailymotion、SoundCloud、Lemon8、Suno、AcFun、Bilibili、天猫、闲鱼、大众点评、UC 视频、趣头条、皮皮虾、皮皮搞笑、Weibo、秒拍、绿洲、小咖秀、美图秀秀、美拍、网易云音乐、CCTV、新华网、虎嗅、虎牙、斗鱼、糖豆、喜马拉雅、陌陌、映客、迅雷、WIDE 短视频、最右、开眼、酷燃、剪映、糗事百科、梨视频などに対応しています。ダウンロードできる内容は、リンクの解析結果によって異なります。"
+    "answer": "動画を1本だけ保存する場合は、投稿の共有メニューからリンクをコピーします。再生リストや投稿者のページは「一括」が表示される場合に使えます。"
   },
   {
     "question": "リンクを認識できないのはなぜですか？",
-    "answer": "ページ構造の変更、ログイン状態、地域制限、ネットワーク、リソースの失効、DRMやアクセス制御などが原因になります。まずリンクを開けることを確認してから、もう一度お試しください。"
+    "answer": "ブラウザでリンクを開き、目的の動画が表示されるか確認してください。ログインが必要な動画や、地域制限のある動画、公開が終了した動画は取得できないことがあります。"
   },
   {
     "question": "ダウンロードした動画はどこにありますか？",
@@ -240,8 +240,8 @@ export const faqs = [
 export const ui = {
   "ogAlt": "ClipDock｜iPhone・iPad・Android 向け動画ダウンローダー",
   "eyebrow": "iPhone · iPad · Android",
-  "heroLine1": "リンクひとつで",
-  "heroLine2": "動画を手元に。",
+  "heroLine1": "リンクから動画を保存",
+  "heroLine2": "端末で編集",
   "heroDescription": "対応リンクから動画、画像、音声を保存。iPhone、iPad、Android でファイルを管理し、端末内の動画をトリミング、変換、リサイズできます。機能と対応する取得元はプラットフォームによって異なります。",
   "freeDownload": "無料ダウンロード",
   "qrLabel": "スキャンして iPhone、iPad、Android 版を選択",
@@ -256,8 +256,8 @@ export const ui = {
   "demoSuffix": "操作デモ",
   "progress": "動画の再生位置",
   "toolsKicker": "保存した、その先も",
-  "toolsTitle": "動画ツールを、\n手元に。",
-  "toolsDescription": "トリミング、変換、結合、共有まで。保存した素材に必要な操作を、ClipDockで続けられます。",
+  "toolsTitle": "撮影した動画を編集",
+  "toolsDescription": "「写真」や「ファイル」から動画を選べます。画面収録の冒頭をカットしたり、別々に撮った動画をつないだりできます。",
   "readTutorial": "使い方を見る",
   "trustKicker": "使える範囲を、わかりやすく",
   "trustTitle": "できることと、\n利用条件。",
@@ -271,9 +271,9 @@ export const ui = {
   "trustLabel3": "権利のあるコンテンツを保存",
   "trustText3": "DRM、有料コンテンツ、アクセス制御、プラットフォームの制限を回避しません。",
   "faqKicker": "よくある質問",
-  "faqTitle": "使い始める前に。",
-  "closingKicker": "次のリンクを、保存しませんか？",
-  "closingTitle": "動画を、\nいつも手元に。",
+  "faqTitle": "リンクの種類と動画の保存先",
+  "closingKicker": "App Store・Google Play",
+  "closingTitle": "端末に合う ClipDock を選ぶ",
   "closingDescription": "App Store と Google Play で無料ダウンロード。アプリ内購入があります。無料枠と機能はプラットフォームによって異なります。",
   "storeDownload": "App Storeからダウンロード",
   "closingQr": "スキャンして iPhone、iPad、Android 版を選択"

@@ -1,15 +1,15 @@
 import type { TutorialCopy } from "../../types";
 export const copy: Record<string, TutorialCopy> = {
   "download-tiktok-video-iphone": {
-    "title": "How to save Twitter (X), Instagram, TikTok and Facebook videos on iPhone",
+    "title": "How to save TikTok, Instagram, Facebook and X (Twitter) videos on iPhone",
     "description": "Copy a link from X, Instagram Reels, TikTok or Facebook, preview the file in ClipDock and save it to iPhone Photos.",
-    "intro": "Copy the link to a post you own or have permission to save. Paste it into Extract → Video in ClipDock. Once the download finishes, open Manager → Done and tap Save to Photos.",
+    "intro": "Start on the post itself. On Instagram, look for the paper plane. On TikTok, use the share arrow beside the video. Copy the link to a post you own or have permission to save.",
     "overview": {
       "title": "Where to find the link",
       "sections": [
         {
           "title": "Twitter (X)",
-          "text": "If a post quotes another video, open the original post first. Tap Share → Copy link. Check the thumbnail in ClipDock before downloading.",
+          "text": "For a quoted video, open the original post. Tap Share, then Copy Link. In this screenshot it’s at the lower left. The Set up button in the middle is for X Chat.",
           "illustration": {
             "id": "x-copy-orange",
             "label": "See the share menu in X"
@@ -17,7 +17,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Instagram Reels",
-          "text": "Open the Reel and tap the paper plane, then Copy link. A profile link opens a list of posts in Batch.",
+          "text": "Tap the paper plane on the Reel, then Copy link. If the address opens a profile, return to the Reel and share it from there.",
           "illustration": {
             "id": "instagram-copy-orange",
             "label": "Find Copy link on a Reel"
@@ -25,7 +25,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Facebook",
-          "text": "Open the video or Reel and tap Share → Copy link. If Photos won’t accept a WebM file, choose MP4 when offered or convert your local copy.",
+          "text": "Open the video or Reel and tap Share → Copy link. In this example the 1080p file is WebM. If Photos won’t accept it, try the 720p MP4.",
           "illustration": {
             "id": "facebook-select-quality",
             "label": "Compare the Facebook file formats"
@@ -33,7 +33,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "TikTok",
-          "text": "Tap the share arrow on the right of the video. The screenshots below follow one TikTok clip from its share menu to Photos."
+          "text": "Tap the share arrow on the right of the video and choose Copy link. The screenshots below show where to find Save to Photos for this clip."
         }
       ]
     },
@@ -46,21 +46,21 @@ export const copy: Record<string, TutorialCopy> = {
     "faq": [
       {
         "question": "Why is the video in Done but missing from Photos?",
-        "answer": "Done means the file is in ClipDock. Open it and tap Save to Photos. Check photo permissions if the save fails."
+        "answer": "Done confirms the download in ClipDock. If saving to Photos fails, check photo permissions and the file format. For the Facebook example above, try the MP4 option."
       },
       {
         "question": "How do I save several posts from one account?",
-        "answer": "In Batch, paste a supported creator profile link. Load the list and select the posts you have permission to keep."
+        "answer": "If you see Batch in Extract, paste the creator’s profile link there. Tap Load list and select the posts you have permission to keep."
       }
     ],
     "steps": [
       {
         "title": "Copy the post link",
-        "text": "Tap Copy link on the post. If the link opens a creator’s profile, go back and share the individual clip."
+        "text": "Open the video you want and use its share menu. In the TikTok example, tap Copy link."
       },
       {
-        "title": "Paste it in Extract → Video",
-        "text": "Tap Paste, check the address, then tap Extract. If you see several versions, compare the thumbnail, format and size before choosing one."
+        "title": "Paste the post link in ClipDock",
+        "text": "Open Extract and choose Video if you see tabs. Paste the link and tap Extract. Compare the formats offered for this post and tap Download."
       },
       {
         "title": "Check the queue",
@@ -68,7 +68,7 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Save the file to Photos",
-        "text": "Play a few seconds to check picture and sound. Tap Save to Photos and allow access if prompted. If automatic saving is on, check Photos first."
+        "text": "Tap Save to Photos below the video and allow ClipDock to add it to your library. If it saved automatically, open Photos to check the copy."
       }
     ],
     "exampleNote": "The screenshots illustrate the TikTok workflow with English app controls. Source content may use another language. They show the save action, not a completed Photos save. Available media, formats, and quality depend on your link."
@@ -213,18 +213,18 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "download-xiaohongshu-video-iphone": {
     "title": "How to download Xiaohongshu (RedNote) videos on iPhone and iPad",
-    "description": "Save a Xiaohongshu (RedNote) video post to iPhone Photos with ClipDock. Paste the full share text with its short link, preview multi-item results, and export cleanly.",
-    "intro": "Paste the whole share message from Xiaohongshu (RedNote), including the caption. ClipDock looks for the xhslink.com address in the text. If the post contains several files, check which one is on screen before saving it.",
+    "description": "Save a Xiaohongshu (RedNote) video to Photos on iPhone or iPad. Paste the full share message into ClipDock and match the preview to the post.",
+    "intro": "The text you copy from Xiaohongshu (RedNote) can include a caption and a short link. Paste the whole message into ClipDock. You can check the source link under the finished video before saving it to Photos.",
     "overview": {
-      "title": "Which file will Photos get?",
+      "title": "How to recognize the right video",
       "sections": [
         {
-          "title": "Read the counter",
-          "text": "The preview in step 4 shows a car and the counter 1/2. That clip runs for 31 seconds and is listed as 4.06 MB. Use the arrows to see the second file."
+          "title": "Match the picture and duration",
+          "text": "The preview in step 4 shows a car on a tree-lined road. The clip runs for 31 seconds and the file size is 4.06 MB."
         },
         {
-          "title": "Check the destination",
-          "text": "Done means the file is in ClipDock. Tap Save to Photos on the preview you want, then check the Photos app."
+          "title": "Compare the links",
+          "text": "Look for Source Link below the file size. The example uses the short domain xhslink.cn. Compare the rest of the address with the one in your share message."
         }
       ]
     },
@@ -240,8 +240,8 @@ export const copy: Record<string, TutorialCopy> = {
         "answer": "Yes. The complete short URL works on its own or with the surrounding caption."
       },
       {
-        "question": "Why does a single post have two results?",
-        "answer": "One post can contain several media files. The counter refers to the files in the preview."
+        "question": "What does 1/2 mean above the video?",
+        "answer": "You’re looking at the first of two files in the current Manager list. They may come from different posts. Tap the arrow to see the next file and its Source Link."
       },
       {
         "question": "Why is the file in Done but missing from Photos?",
@@ -254,12 +254,12 @@ export const copy: Record<string, TutorialCopy> = {
         "text": "Open a post you have permission to save. Tap Share, then Copy link."
       },
       {
-        "title": "Paste the message in Extract → Video",
-        "text": "If the caption and short link already appear, check the address and tap Extract. Otherwise, tap Paste first.",
+        "title": "Paste the message in Extract",
+        "text": "Look for Extract from Link. If you see tabs, choose Video. Tap Paste unless the caption and short link are already there, then tap Extract.",
         "sections": [
           {
             "title": "Keep the short link intact",
-            "text": "In the screenshot, the post title and link share the same field. If you edit the text, keep the path after xhslink.com/ intact."
+            "text": "In the screenshot, only part of the address fits in the field. Copy the original share message so the address includes everything after the domain."
           }
         ]
       },
@@ -268,12 +268,12 @@ export const copy: Record<string, TutorialCopy> = {
         "text": "Open View Task or go to Manager → Active. Wait for the file to appear in Done."
       },
       {
-        "title": "Compare the previews",
-        "text": "Open the completed item. Play the clip and check the sound. Tap Save to Photos and allow access if prompted.",
+        "title": "Save the matching video",
+        "text": "Open the video in Done. Look below the playback controls for the RedNote link. Once you’ve found the right clip, tap Save to Photos.",
         "sections": [
           {
-            "title": "Choose another file",
-            "text": "Tap the right arrow to move from 1/2 to 2/2. Check each preview before saving."
+            "title": "If the picture doesn’t match",
+            "text": "Check the title and Source Link before you save. If neither preview matches your post, copy the link again from the post itself."
           },
           {
             "title": "Check for an existing copy",
@@ -362,30 +362,30 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "download-youtube-video-iphone": {
     "title": "How to download YouTube videos on iPhone and iPad",
-    "description": "Save a YouTube video you own or have permission to keep onto iPhone or iPad with ClipDock. Compare available resolutions and formats, download locally, and export to Photos.",
+    "description": "Save a YouTube video you own or have permission to download on iPhone or iPad. Compare MP4 sizes and check the sound in ClipDock before saving to Photos.",
     "intro": "To save one video you own or have permission to download, copy its link from the YouTube player. Paste it into Extract → Video, choose a file and check the sound before exporting to Photos.",
     "overview": {
-      "title": "Video links, playlists and quality",
+      "title": "What Select Quality tells you",
       "sections": [
         {
-          "title": "YouTube offline cache vs. saving to Photos",
-          "text": "Downloading inside the official YouTube app never puts an MP4 in your Camera Roll or lets you open the clip in editors. ClipDock saves eligible public videos into its local Manager first, letting you verify picture and audio before exporting to Apple Photos or Files. It does not bypass DRM, memberships, or private-video gates."
+          "title": "Compare the MP4 options",
+          "text": "For the video in step 3, ClipDock estimates 85 MB at 1080p, 37.7 MB at 720p and 22 MB at 480p. The finished file in step 5 shows 76.95 MB. Use the estimates to compare choices and check the actual size in Done."
         },
         {
-          "title": "Choosing resolution and checking audio streams",
-          "text": "After extraction, Select Quality lists the video formats and estimated sizes returned for that specific link. Higher resolutions look sharper for editing or full-screen playback but take more storage; if you ever pick a stream that plays without sound, check the other available resource entries in Select Quality before re-downloading."
+          "title": "Check sound in the finished file",
+          "text": "The rows in this example show resolution and file type. Neither tells you whether you’ll hear sound. When the source supplies separate video and audio tracks as a pair, ClipDock downloads both and tries to combine them automatically."
         },
         {
-          "title": "Single videos vs. full playlists and captions",
-          "text": "This guide handles one video at a time. If you want to queue multiple clips from a series or course list together, load the playlist link in Batch instead; if you need the spoken transcript or subtitles as SRT or VTT, use the dedicated YouTube captions extractor.",
+          "title": "For several videos",
+          "text": "If Batch appears in Extract, use the playlist’s own Share button to get a link for the list.",
           "link": {
-            "label": "Batch download a YouTube playlist",
+            "label": "Choose videos from a YouTube playlist",
             "href": "/articles/download-youtube-playlist-iphone/"
           }
         },
         {
-          "title": "Need the transcript or audio track separately?",
-          "text": "Once a YouTube clip is downloaded, you can also extract an M4A soundtrack locally in ClipDock or pull available caption tracks directly from the video URL without downloading the video file at all.",
+          "title": "For captions or audio alone",
+          "text": "If you see Subtitles in Extract, use the video link to look for existing captions. For an M4A file, open Process → Extract Audio and select the downloaded video.",
           "link": {
             "label": "Extract YouTube subtitles as SRT or VTT",
             "href": "/articles/extract-youtube-subtitles-iphone/"
@@ -395,40 +395,40 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "The downloaded YouTube file plays without sound",
-        "text": "Some high-resolution streams on YouTube are packaged without an embedded audio track. Re-extract the link and select a combined video-and-audio option in Select Quality, or pair the clip with an audio track you already own using Merge Audio and Video."
+        "title": "The video in Done is silent",
+        "text": "Play a passage with speech or music in YouTube. Turn up the media volume and check the same passage in Done. If only the download is silent, try another available quality and compare before saving to Photos."
       }
     ],
     "faq": [
       {
-        "question": "Can I download an entire YouTube playlist or channel with a single video link?",
-        "answer": "No. Extract → Video processes one video URL at a time. To load multiple videos from a curated playlist, copy the playlist’s share link and paste it into Extract → Batch."
+        "question": "What if the download appears in Failed?",
+        "answer": "Open the task to read the error. If the selected quality is unavailable, tap “Check Again and Choose Quality” when offered. For a temporary problem, “Retry Current Quality” keeps the same resolution."
       },
       {
-        "question": "Why don’t all YouTube videos offer 1080p or 4K in Select Quality?",
-        "answer": "The resolution and format options shown in Select Quality reflect what the source upload and platform response make available for that specific link. Older uploads, Shorts, and restricted streams may offer fewer choices."
+        "question": "Why did the download start without asking about quality?",
+        "answer": "Manual downloads can skip the picker. To get it back, open Download Settings and turn on Ask for Quality for Manual Downloads. Automatic downloads use Default Download Quality."
       }
     ],
     "steps": [
       {
         "title": "Copy the YouTube video’s share link",
-        "text": "Open the video in the YouTube app or Safari, tap Share, and choose Copy link. If you intend to save an entire series, copy the playlist URL instead and switch to the playlist batch guide."
+        "text": "Open the individual video, tap Share and choose Copy link. ClipDock does not bypass DRM, memberships or restrictions on private videos."
       },
       {
         "title": "Paste the URL in Extract → Video",
-        "text": "Switch to ClipDock’s Extract → Video screen, tap Paste under Extract from Link (or verify the auto-filled clipboard URL), and tap Extract to fetch available video options."
+        "text": "Find Extract from Link and tap Paste if the field is empty. Check that the address matches the video and tap Extract."
       },
       {
-        "title": "Pick your resolution and format",
-        "text": "In Select Quality, confirm the thumbnail and compare each option’s resolution, container format, and estimated file size. Select the version that fits your storage and playback needs, tap Download, and only enable the default-quality toggle if you want future links to skip this picker."
+        "title": "Choose a version if prompted",
+        "text": "Check the title and thumbnail in Select Quality. Tap the row you want and then Download. Leave the default switch off to compare sizes again next time."
       },
       {
-        "title": "Track transfer progress in Manager",
-        "text": "Tap View Task or open Manager’s Active tab to watch download speed, percentage, and remaining time until the task moves into Done."
+        "title": "Wait for the file to reach Done",
+        "text": "Tap View Task to follow the download in Manager. If ClipDock is still combining tracks, wait until the video appears in Done."
       },
       {
-        "title": "Verify playback and save to Apple Photos",
-        "text": "Open the finished entry under Manager’s Done tab and play a few seconds to confirm both picture and audio match your expectations. Tap Save to Photos (unless Auto-Save Completed Downloads to Photos is already turned on) and grant Photos permission if asked."
+        "title": "Listen before saving to Photos",
+        "text": "In Done, listen for a cue you remember from the original, such as the first line of speech. If the sound matches, tap Save to Photos unless ClipDock has already saved a copy."
       }
     ],
     "exampleNote": "The screenshots illustrate the YouTube workflow with English app controls. Source content may use another language. They show the save action, not a completed Photos save. Available media, formats, and quality depend on your link."
@@ -508,26 +508,26 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "download-x-twitter-video-iphone": {
     "title": "How to download X (Twitter) videos on iPhone",
-    "description": "Save a video from an X (Twitter) post to iPhone Photos using ClipDock. Copy the exact post link, pick your resolution, and export the MP4 cleanly.",
+    "description": "Find the original video in an X (Twitter) thread, compare MP4 sizes in ClipDock and save a copy to iPhone Photos.",
     "intro": "If a post on X quotes another post, open the one that contains the video. Copy its link from Share, then check the thumbnail in ClipDock before choosing a resolution.",
     "overview": {
-      "title": "Which post contains the clip?",
+      "title": "How to check the post and the file",
       "sections": [
         {
-          "title": "Why X has no native Save Video option on iOS",
-          "text": "X only lets you share a post link or bookmark it inside the app unless you subscribe to specific creator download toggles. Extracting through ClipDock gives you a local MP4 file for posts you own or have permission to save."
+          "title": "Start with the original post",
+          "text": "If you have permission to save the clip, check the post’s own menu for a download option. To use ClipDock, open the post where the author attached the video and copy its link."
         },
         {
-          "title": "Copy the video’s post URL—not a quote tweet or X Chat prompt",
-          "text": "When you tap Share on X, the central Set up button belongs to X Chat, while Copy Link sits in the lower-left action row. Also make sure you copy the link of the post actually holding the video rather than a quote-post commentary that embeds someone else’s clip."
+          "title": "Find Copy Link in the share menu",
+          "text": "In the screenshot, Copy Link is at the lower left. The large Set up button in the middle belongs to X Chat."
         },
         {
-          "title": "Comparing returned resolutions in Select Quality",
-          "text": "X commonly serves multiple MP4 variants for the same clip—for example, a lightweight version for fast messaging and a sharper HD stream for editing or full-screen playback. Review the resolution and estimated size in Select Quality before tapping Download."
+          "title": "Compare three MP4 versions",
+          "text": "For this clip, the estimated sizes are 1.2 MB at 720p, 533 KB at 480p and 264 KB at 360p. If you need to read small lettering, try the highest resolution and pause on a line of text."
         },
         {
-          "title": "Need only the audio or saving multiple clips from X?",
-          "text": "After saving an X clip, you can strip out its soundtrack as an M4A file in one step, or turn on background clipboard detection if you are gathering multiple clips while scrolling your timeline.",
+          "title": "Keep the sound on its own",
+          "text": "If the part you need is a spoken quote, you can trim the downloaded video to that passage before extracting the audio.",
           "link": {
             "label": "Extract M4A audio from a downloaded video",
             "href": "/articles/extract-audio-iphone/"
@@ -537,7 +537,7 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "ClipDock extracts the wrong media or finds nothing",
+        "title": "The thumbnail shows the wrong clip",
         "text": "Confirm you copied the link to the exact post containing the video—not a profile page or a separate reply—and check that the post is public. Protected accounts and age-gated media requiring sign-in cannot be fetched via a public link."
       }
     ],
@@ -548,29 +548,29 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "question": "Can I save just the sound from an X video?",
-        "answer": "Yes. Download the video into ClipDock first, then run Process → Extract Audio on the saved clip to export its audio track as an M4A file into Files."
+        "answer": "Yes. Select the saved video in Process → Extract Audio. When the .m4a file is ready, tap Share File → Save to Files."
       }
     ],
     "steps": [
       {
         "title": "Copy the X post’s link",
-        "text": "Open the post holding the video in X, tap the Share icon below the media, and tap Copy Link at the lower left (ignore the central X Chat Set up button)."
+        "text": "Tap Share below the video in X, then Copy Link."
       },
       {
-        "title": "Submit the post URL in ClipDock",
-        "text": "Open Extract → Video in ClipDock, tap Paste under Extract from Link (or check the auto-filled URL), verify it points to your X post, and tap Extract."
+        "title": "Paste the link into ClipDock",
+        "text": "Open Extract in ClipDock. If there are tabs, choose Video. Paste the address of the post you opened in X and tap Extract."
       },
       {
         "title": "Choose a resolution in Select Quality",
-        "text": "Check the preview thumbnail alongside each resolution, file format, and estimated size. Pick the variant you prefer, tap Download, and leave the default-quality switch off if you want to compare sizes on future posts."
+        "text": "Match the thumbnail to the clip you saw on X. If the picture is wrong, go back to the quoted post before you choose a resolution and tap Download."
       },
       {
         "title": "Follow progress in Manager",
-        "text": "Tap View Task or switch to Manager to track download speed and completion status while the file transfers."
+        "text": "Tap View Task. If the transfer fails, open the entry in Manager → Failed and read the error before retrying."
       },
       {
-        "title": "Inspect playback and export to Photos",
-        "text": "Open the completed video in Manager’s Done list to make sure picture and sound play cleanly, then tap Save to Photos (if Auto-Save is off) and approve Photos access on first run."
+        "title": "Save the video to Photos",
+        "text": "Find the post in Manager → Done. Play the opening seconds to check which of the two clips you saved. With Auto-Save off, tap Save to Photos."
       }
     ],
     "exampleNote": "The screenshots illustrate the X workflow with English app controls. Source content may use another language. They show the save action, not a completed Photos save. Available media, formats, and quality depend on your link. The central Set up button in the sharing image belongs to X Chat; Copy Link is at the lower left."

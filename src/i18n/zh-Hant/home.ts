@@ -28,7 +28,7 @@ export const featureSections = [
 		kicker: "不必貼上，只需複製",
 		title: "複製連結\n背景下載",
 		description:
-			"開啟「自動下載剪貼簿鏈接」和「後台識別並下載」，並保持子母畫面執行。在 YouTube、TikTok、X 等平台複製支援的分享連結，影隨存就會在背景建立下載任務。開啟下載通知並允許通知權限後，可收到完成或失敗提醒。",
+			"開啟「後台識別並下載」，確認剪貼簿連結的自動填入與自動下載都已啟用，並讓子母畫面繼續播放。在 YouTube、TikTok、X 等平台複製支援的分享連結，影隨存就會在背景建立下載任務。開啟下載通知並允許通知權限後，可收到完成或失敗提醒。",
 		points: ["開啟後，不必切回 App 貼上", "子母畫面可滑到螢幕邊緣收起"],
 		placeholder: "下載任務畫面截圖",
 		tone: "lime",
@@ -39,7 +39,7 @@ export const featureSections = [
 		kicker: "播放後偵測可下載資源",
 		title: "播放網頁影片\n長按選擇下載",
 		description:
-			"進入「網頁影片」，開啟目標頁面並播放影片。如有廣告，請跳過或等待廣告結束，再長按影片選擇可下載資源；也可以透過底部偵測按鈕檢視已偵測到的影片。資源是否可下載取決於網站和存取條件。",
+			"若底部有「網頁影片」，請在這裡開啟網頁。等廣告結束、正片開始播放後再長按影片。偵測到多支影片時，可先查看預覽。",
 		points: ["偵測頁面中的可下載影片", "從偵測清單選擇需要的資源", "長按定位正在播放的影片"],
 		placeholder: "內建瀏覽器影片下載畫面截圖",
 		tone: "coral",
@@ -49,7 +49,7 @@ export const featureSections = [
 		video: "batch-playlist",
 		kicker: "批次下載",
 		title: "選好清單\n批次下載",
-		description: "貼上支援的頻道、個人頁面、播放清單或話題頁連結，載入清單後選擇需要的影片或圖片，再加入下載佇列。清單按頁載入，免費版最多可載入前 2 頁；可下載範圍以實際回傳結果為準，不一定包含全部作品。",
+		description: "若畫面有批次下載功能，貼上頻道、個人首頁或播放清單連結，再勾選要下載的檔案。免費版最多載入前兩頁，繼續載入需要付費 VIP。",
 		points: ["檢視批次下載支援範圍"],
 		platformDetails: "支援 YouTube（頻道、Shorts、話題頁、播放清單）、Instagram（作者個人頁面、話題頁）、TikTok（作者個人頁面、話題頁）、抖音（個人頁面、合集）、嗶哩嗶哩（個人頁面、合集），以及 X（Twitter）、微博、好看視頻等平台的個人頁面。不同平台支援的連結類型和可載入範圍有所不同。",
 		placeholder: "頻道、個人頁面與播放清單批次下載畫面截圖",
@@ -60,7 +60,7 @@ export const featureSections = [
 		number: "05",
 		kicker: "YouTube 字幕提取",
 		title: "影片字幕\n單獨儲存",
-		description: "貼上 YouTube 影片連結，提取已有字幕。選好需要的語言與檔案格式，儲存到檔案或分享給其他 App，方便閱讀、整理和後續使用。",
+		description: "若畫面有「字幕」，貼上單支 YouTube 影片的連結，選擇現有的字幕語言。不同字幕軌可用的格式可能不同。",
 		points: ["支援已有的自動產生字幕與多語言軌道", "可多選字幕，支援 SRT、VTT 等七種格式", "儲存到「檔案」，或直接分享"],
 		carousel: true,
 		tutorial: "extract-youtube-subtitles-iphone",
@@ -69,7 +69,7 @@ export const featureSections = [
 ];
 
 export const tools = [
-	{ mark: "CUT", slug: "trim-video-iphone", title: "影片裁切", description: "擷取需要的影片片段，留下精彩部分。" },
+	{ mark: "CUT", slug: "trim-video-iphone", title: "影片裁切", description: "拖曳時間軸兩端，選取要保留的片段。" },
 	{ mark: "CONV", slug: "transcode-video-iphone", title: "影片轉碼", description: "為不同用途轉換影片格式。" },
 	{ mark: "JOIN", slug: "join-videos-iphone", title: "視訊拼接", description: "把多個片段按順序合成為一部影片。" },
 	{ mark: "MIX", slug: "interleave-videos-iphone", title: "交叉拼接", description: "將多個影片分段，交替拼接不同素材。" },
@@ -85,7 +85,7 @@ export const tools = [
 	{ mark: "MARK", slug: "add-watermark-video-iphone", title: "添加浮水印", description: "為自己的影片新增文字或影像標記。" },
 	{ mark: "GIF", slug: "video-to-gif-iphone", title: "影片轉 GIF", description: "把影片片段轉換為便於分享的動圖。" },
 	{ mark: "LIVE", slug: "video-to-live-photo-iphone", title: "影片轉實況", description: "將影片轉換為實況照片（Live Photo）。" },
-	{ mark: "FRAMES", slug: "capture-video-frames-iphone", title: "影片截圖", description: "提取單張影片畫面，也可使用批次、智慧截圖和預覽大圖模式。" },
+	{ mark: "FRAMES", slug: "capture-video-frames-iphone", title: "影片截圖", description: "單張截圖免費。批次截圖、智慧截圖和預覽大圖需要 VIP。" },
 	{ mark: "MD5", slug: "change-video-md5-iphone", title: "修改 MD5", description: "修改影片檔案的 MD5 值。" },
 ];
 
@@ -93,17 +93,17 @@ export const faqs = [
 	{
 		question: "影隨存支援哪些連結？",
 		answer:
-			`影隨存支援 ${supportedPlatforms}。`,
+			"儲存一支影片時，請從影片的分享選單複製連結。作者首頁或播放清單要用「批次下載」。同一平台上，每支影片可選的畫質也可能不同。",
 	},
 	{
 		question: "為什麼有些連結無法辨識？",
 		answer:
-			"頁面結構變化、登入狀態、地區限制、網路環境、資源失效或 DRM 與存取控制都可能導致辨識失敗。你可以確認連結能夠正常開啟後再重新嘗試。",
+			"先用瀏覽器開啟連結。如果只看到作者首頁，請回到原貼文重新複製。需要登入、受地區限制或已下架的影片可能無法擷取。",
 	},
 	{
 		question: "下載完成的影片儲存在哪裡？",
 		answer:
-			"下載完成後，可在「資源管理」的「已完成」清單中預覽、搜尋、排序或分享影片。點一下「儲存到相簿」可手動儲存；也可在「下載設定」中開啟「下載完成後自動儲存到相簿」。儲存需要相簿權限和支援的檔案格式。",
+			"下載完成後，可在「資源管理」的「完成」清單中預覽、搜尋、排序或分享影片。點一下「儲存到相簿」可手動儲存；也可在「下載設定」中開啟「下載完成後自動儲存到相簿」。儲存需要相簿權限和支援的檔案格式。",
 	},
 	{
 		question: "可以在背景下載嗎？",
@@ -126,8 +126,8 @@ export const faqs = [
 export const ui = {
   "ogAlt": "ClipDock 影隨存｜iPhone、iPad 與 Android 影片下載工具",
   "eyebrow": "iPhone · iPad · Android",
-  "heroLine1": "連結交給影隨存",
-  "heroLine2": "影片圖片輕鬆存",
+  "heroLine1": "用連結下載影片",
+  "heroLine2": "直接在手機剪輯",
   "heroDescription": "從支援的連結儲存影片、圖片或音訊，管理檔案，並裁剪、轉碼或調整本機影片比例。支援 iPhone、iPad 和 Android；功能與可用來源依平台而異。",
   "freeDownload": "免費下載",
   "qrLabel": "掃碼選擇 iPhone、iPad 或 Android 版本",
@@ -142,8 +142,8 @@ export const ui = {
   "demoSuffix": "操作示範",
   "progress": "影片播放進度",
   "toolsKicker": "下載之後",
-  "toolsTitle": "隨身影片工具箱",
-  "toolsDescription": "下載之後，還能繼續創作。用影隨存裁切、轉換、拼接影片，再分享你的作品。",
+  "toolsTitle": "剪輯和轉檔",
+  "toolsDescription": "從「照片」、「檔案」或下載清單選取影片。剪掉錄影前的空白，或將幾段影片接成一支。",
   "readTutorial": "閱讀教學",
   "trustKicker": "下載前，先了解使用範圍",
   "trustTitle": "安心使用，先了解下載限制。",
@@ -157,9 +157,9 @@ export const ui = {
   "trustLabel3": "儲存有權使用的內容",
   "trustText3": "不繞過 DRM、付費內容、存取控制或平台限制。",
   "faqKicker": "常見問題",
-  "faqTitle": "下載前，你可能想知道",
-  "closingKicker": "準備好儲存下一個連結了嗎？",
-  "closingTitle": "讓影片真正留在手邊。",
+  "faqTitle": "下載方式與儲存位置",
+  "closingKicker": "App Store 與 Google Play",
+  "closingTitle": "選擇裝置，下載影隨存",
   "closingDescription": "可從 App Store 或 Google Play 免費下載，包含 App 內購買。兩個平台的免費額度與功能有所不同。",
   "storeDownload": "在 App Store 下載",
   "closingQr": "掃碼選擇 iPhone、iPad 或 Android 版本"

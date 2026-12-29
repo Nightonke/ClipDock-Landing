@@ -13,7 +13,7 @@ export const copy: Record<string, TutorialCopy> = {
         },
         {
           "title": "Breite und Bildrate",
-          "text": "Im Vergleich ändern sich beide Werte. Um ihren Einfluss einzeln zu sehen, behalte 360 Pixel bei und erhöhe nur die Bildrate von 8 auf 12 fps. Schau dir dabei die Bewegung des Rads an."
+          "text": "Beim größeren GIF ändern sich zwei Werte zugleich. Die Breite steigt von 360 auf 540 Pixel, die Bildrate von 8 auf 12 fps. Wenn du nur den Einfluss der Bildrate sehen willst, exportiere denselben Ausschnitt bei 360 Pixeln einmal mit 8 und einmal mit 12 fps."
         },
         {
           "title": "Größe der Datei",
@@ -34,7 +34,7 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "question": "Welche GIF-Einstellungen sind kostenlos und welche erfordern VIP?",
-        "answer": "„Benutzerdefiniert“ mit bis zu 10 Sekunden Länge, 6/8/12 fps sowie 240/360/540 Pixeln Breite ist kostenlos. Optionen mit Stern – länger als 10 Sekunden, 15 oder 24 fps, 720 Pixel Breite sowie die Voreinstellungen Klar*, Glatt* und Lang* – erfordern VIP."
+        "answer": "Mit „Benutzerdefiniert“ sind bis zu 10 Sekunden, 6, 8 oder 12 fps und Breiten von 240, 360 oder 540 Pixeln kostenlos. Für längere Ausschnitte, 15 oder 24 fps, 720 Pixel Breite und die Voreinstellungen „Klar“, „Glatt“ und „Lang“ brauchst du VIP."
       }
     ],
     "steps": [
@@ -48,15 +48,15 @@ export const copy: Record<string, TutorialCopy> = {
       },
       {
         "title": "Den Ausschnitt festlegen",
-        "text": "Wähle „Benutzerdefiniert“ und stelle unter „Clipbereich“ den Anfang und das Ende ein. Der Ausschnitt im App-Bild dauert rund sechs Sekunden.",
+        "text": "Wähle „Benutzerdefiniert“ und lege unter „Clipbereich“ Anfang und Ende fest. Im Screenshot dauert der Ausschnitt rund sechs Sekunden.",
         "sections": [
           {
-            "title": "Manuelle Auswahl",
-            "text": "Mit „Benutzerdefiniert“ stellst du die Werte selbst ein. Die mit einem Stern markierten Vorgaben erfordern VIP."
+            "title": "Die Länge prüfen",
+            "text": "Achte auf die angezeigte Dauer. Enthält die Auswahl vor der Bewegung noch einen Moment Stillstand, kürze den Anfang."
           },
           {
             "title": "Den Übergang prüfen",
-            "text": "Ziehe die beiden Griffe möglichst nah an die Bewegung. Prüfe, ob die Schleife am Übergang kurz stehen bleibt."
+            "text": "Versuche, Anfang und Ende so zu wählen, dass das Motiv an beiden Stellen eine ähnliche Position hat. Dann fällt der Sprung beim Wiederholen weniger auf."
           }
         ]
       },
@@ -70,7 +70,7 @@ export const copy: Record<string, TutorialCopy> = {
           },
           {
             "title": "Schrift ist kaum lesbar",
-            "text": "Versuche 540 Pixel Breite. Prüfe die exportierte Datei in der Größe, in der andere sie sehen werden."
+            "text": "Probiere unter „Breite“ 540 Pixel. Bei Hochkantvideos begrenzt dieser Wert die längere Seite, also die Höhe. Prüfe die Schrift im fertigen GIF."
           },
           {
             "title": "Die Datei ist zu groß",
@@ -79,8 +79,8 @@ export const copy: Record<string, TutorialCopy> = {
         ]
       },
       {
-        "title": "Die Schleife abspielen und speichern",
-        "text": "Lass das GIF zweimal durchlaufen. Passt der Übergang vom Ende zum Anfang, tippe auf „In Fotos speichern“.",
+        "title": "Das GIF speichern und die Schleife prüfen",
+        "text": "Tippe auf „In Fotos speichern“ (Save to Photos). Öffne das GIF in der Fotos-App und lass es zweimal durchlaufen. Achte darauf, ob die Bewegung beim Übergang vom letzten zum ersten Bild stockt.",
         "sections": []
       }
     ],
@@ -93,122 +93,122 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "video-to-live-photo-iphone": {
     "title": "Video auf dem iPhone in ein Live Photo umwandeln",
-    "description": "Apple Fotos kann kein Video in ein Live Photo verwandeln. So erstellst du mit ClipDock aus bis zu 3 Sekunden Video ein Live Photo samt eigenem Titelbild und Ton für Fotos.",
-    "intro": "Wähle einen kurzen Abschnitt mit Bewegung und ein scharfes Titelbild. Halte nach dem Speichern das Bild in der Fotos-App gedrückt, um den Ausschnitt abzuspielen.",
+    "description": "So erstellst du aus einem Video ein Live Photo, wählst das Titelbild innerhalb des Ausschnitts und entscheidest, ob der Originalton erhalten bleibt.",
+    "intro": "Bei einem Sprung kann das Titelbild den höchsten Punkt zeigen, während die Bewegung schon mit dem Anlauf beginnt. Wähle zuerst den Abschnitt für das Live Photo und dann ein scharfes Bild daraus.",
     "overview": {
-      "title": "Ausschnitt und Titelbild auswählen",
+      "title": "Welches Bild erscheint in Fotos?",
       "sections": [
         {
-          "title": "Live Photo vs. GIF vs. normales Video",
-          "text": "Ein Live Photo bewahrt volle Farben sowie auf Wunsch den Ton und bewegt sich in Fotos, iMessage oder auf dem Sperrbildschirm beim Gedrückthalten. Ein GIF funktioniert plattformübergreifend in WhatsApp, Discord oder Slack, verliert aber jeden Ton und reduziert Farben auf eine 256-Farben-Palette.",
+          "title": "Standbild mit Bewegung oder Endlosschleife?",
+          "text": "Ein Live Photo zeigt in Fotos zunächst ein einzelnes Bild. Hältst du es gedrückt, spielt der kurze Ausschnitt auf Wunsch mit Ton. Soll die Bewegung als stumme Schleife laufen, eignet sich ein GIF.",
           "link": {
-            "label": "Stattdessen ein Video in ein teilbares GIF umwandeln",
+            "label": "Aus dem Video ein GIF machen",
             "href": "/de/articles/video-to-gif-iphone/"
           }
         },
         {
-          "title": "Kostenloses 3-Sekunden-Limit und Qualitätsstufen",
-          "text": "Live Photos halten von Natur aus nur wenige Sekunden rund um den Auslöser. Kostenlos wandelst du in ClipDock Ausschnitte bis 3 Sekunden in der Stufe „Ausgewogen“ (Balanced) um – wie im getesteten Beispiel mit 00:00–00:03 und erhaltenem Ton. Längere Passagen sowie „HD*“ und „Original*“ erfordern VIP; schneide längere Aufnahmen einfach vorab kurz zu.",
+          "title": "Einen kurzen Moment auswählen",
+          "text": "In ClipDock sind bis zu drei Sekunden mit der Qualität „Ausgewogen“ kostenlos. Auch bei einer langen Aufnahme kannst du den gewünschten Moment direkt im Werkzeug markieren. Willst du einen Abschnitt außerdem als Video behalten, speichere ihn separat.",
           "link": {
-            "label": "Längeres Video zuerst auf 3 Sekunden zuschneiden",
+            "label": "Einen Abschnitt als Videoclip speichern",
             "href": "/de/articles/trim-video-iphone/"
           }
         },
         {
-          "title": "Bewegungsbereich und Titelbild unabhängig steuern",
-          "text": "Der „Clipbereich“ legt fest, welche Sekunden sich beim Gedrückthalten bewegen, während der „Abdeckrahmen“ das ruhige Standbild für dein Fotoalbum und den Sperrbildschirm wählt. Weil beide Regler getrennt arbeiten, landet kein verwackeltes Zwischenbild auf dem Vorschaubild."
+          "title": "Das Titelbild wählen",
+          "text": "Der Regler für das Titelbild heißt in der App „Abdeckrahmen“ (Cover Frame). Du kannst ihn innerhalb des gewählten „Clipbereichs“ verschieben, ohne den Anfang zu ändern. Kürzt du den Bereich später, prüfe das Titelbild erneut."
         },
         {
-          "title": "Sperrbildschirm-Nutzung und verlustfreies Teilen",
-          "text": "Ob ein Live Photo als animiertes Sperrbildschirm-Hintergrundbild läuft, hängt vom iPhone-Modell und der iOS-Version ab. Zum Versenden an andere eignen sich AirDrop oder iMessage mit aktivem Live-Symbol – Messenger und soziale Netzwerke flachen Live Photos oft zu normalen Fotos ab."
+          "title": "Die Bewegung beim Teilen erhalten",
+          "text": "Öffne das gespeicherte Live Photo in Fotos und halte es gedrückt. Wenn es sich dort bewegt, beim Empfänger aber nur als Standbild erscheint, prüfe beim erneuten Teilen, ob „Live“ aktiviert ist."
         }
       ]
     },
     "tips": [
       {
-        "title": "Das Titelbild passt, aber Bewegung oder Ton wirken unrund",
-        "text": "Öffne das gesicherte Live Photo in Apple Fotos und halte den Finger mit aufgedrehter Lautstärke gedrückt. Da der „Abdeckrahmen“ nur das Standbild bestimmt, prüfe Anfang, Ende und Ton separat – und verschicke die Datei per AirDrop oder iMessage statt als Screenshot."
+        "title": "Das Titelbild ist scharf, aber die Bewegung beginnt zu spät",
+        "text": "Ziehe den linken Griff im „Clipbereich“ etwas nach links. Bei einer Sprungaufnahme sollte auch der Moment zu sehen sein, in dem die Füße den Boden verlassen. Prüfe danach noch einmal das Titelbild."
       }
     ],
     "faq": [
       {
-        "question": "Kann ich das Live Photo als bewegtes Sperrbildschirm-Hintergrundbild festlegen?",
-        "answer": "Das hängt vom iPhone-Modell, der iOS-Version und davon ab, ob das System die Bewegung sauber für den Sperrbildschirm erkennt. Prüfe nach dem Sichern direkt unter „Einstellungen“ → „Hintergrundbild“, wie die Animation dort wirkt."
+        "question": "Kann ich das Live Photo als bewegtes Hintergrundbild verwenden?",
+        "answer": "Das Speichern in Fotos garantiert keine Animation auf dem Sperrbildschirm. Prüfe in der Vorschau unter „Einstellungen“ → „Hintergrundbild“, ob dein iPhone die Bewegung für dieses Live Photo anbietet."
       },
       {
-        "question": "Was ist bei „Video in Live Photo“ kostenlos und was erfordert VIP?",
-        "answer": "Bis zu 3 Sekunden Laufzeit mit „Ausgewogen“ (sowie wahlweise „Ton behalten“ oder „Sound entfernen“) sind kostenlos. Ausschnitte über 3 Sekunden sowie die Qualitätsstufen „HD*“ und „Original*“ sind VIP-Funktionen."
+        "question": "Brauche ich für ein Live Photo mit Ton VIP?",
+        "answer": "Nein. „Ton behalten“ und „Sound entfernen“ sind beide kostenlos. Für Ausschnitte über drei Sekunden und für die Qualitätsstufen „HD“ oder „Original“ brauchst du VIP."
       }
     ],
     "steps": [
       {
-        "title": "„Video in Live Photo“ in Verarbeitung öffnen",
-        "text": "Wechsle in ClipDock unten zu „Verarbeitung“ (Process) und tippe auf „Video in Live Photo“ (Video to Live Photo). Die Umwandlung läuft komplett lokal auf deinem iPhone oder iPad."
+        "title": "Das Werkzeug öffnen",
+        "text": "Tippe unter „Verarbeitung“ auf „Video in Live Photo“. Die Umwandlung läuft komplett lokal auf deinem iPhone oder iPad."
       },
       {
-        "title": "Quellvideo aus Fotos oder Dateien importieren",
-        "text": "Wähle unter „Video auswählen“ (Select Video) entweder „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files). Eigene Aufnahmen bearbeitest du direkt, ohne dass vorher etwas heruntergeladen sein muss."
+        "title": "Die Aufnahme laden",
+        "text": "Wähle über „Aus Fotos auswählen“ oder „Aus Dateien auswählen“ das Video mit der gewünschten Szene."
       },
       {
-        "title": "Clipbereich und scharfes Titelbild getrennt einstellen",
-        "text": "Grenze unter „Clipbereich“ (Clip Range) die gewünschte Bewegung ein und wähle direkt darunter unter „Abdeckrahmen“ (Cover Frame) das Titelbild. Im getesteten Beispiel steht der Bereich auf 00:00–00:03.",
+        "title": "Die Bewegung und das Titelbild festlegen",
+        "text": "Im abgebildeten Video reicht die Auswahl von 00:00 bis 00:03. Du kannst auch eine Szene aus der Mitte deiner Aufnahme wählen.",
         "sections": [
           {
-            "title": "Clipbereich eingrenzen (bis 3 Sekunden kostenlos)",
-            "text": "Ziehe die beiden runden Griffe genau um die Hauptaktion und kontrolliere die berechnete Dauer darüber. Für Ausschnitte länger als 3 Sekunden wird VIP verlangt."
+            "title": "Den Clipbereich eingrenzen",
+            "text": "Ziehe die beiden Griffe an den Anfang und das Ende der Bewegung. Die Dauer findest du über der Zeitleiste."
           },
           {
-            "title": "Abdeckrahmen: klares Standbild auswählen",
-            "text": "Schiebe den Regler bei „Abdeckrahmen“, bis Motiv oder Gesicht im Vorschaubild links sauber und ohne Bewegungsunschärfe stehen. Das Verschieben des Titelbilds ändert nicht deinen gewählten Bewegungsbereich."
+            "title": "Das Titelbild prüfen",
+            "text": "Bewege den Regler unter der Zeitleiste, bis das Motiv in der kleinen Vorschau scharf zu sehen ist. Bei einem Porträt lohnt es sich, auf die Augen zu achten."
           }
         ]
       },
       {
-        "title": "Tonoption und Live-Photo-Qualität wählen",
-        "text": "Scrolle zu „Sound“ und „Live Photo-Qualität“ (Live Photo Quality) und tippe anschließend auf „Start Verarbeitung“ (Start Processing). Im Beispiel bleibt der Ton erhalten und die Qualität auf „Ausgewogen“ (Balanced).",
+        "title": "Ton und Qualität wählen",
+        "text": "Scrolle zu „Sound“ und „Live Photo-Qualität“. Wähle deine Einstellungen und tippe auf „Start Verarbeitung“.",
         "sections": [
           {
-            "title": "„Ton behalten“ vs. „Sound entfernen“",
-            "text": "„Ton behalten“ (Keep Sound) spielt beim Gedrückthalten den Originalton mit ab; „Sound entfernen“ (Remove Sound) erzeugt ein stummes Live Photo ohne Nebengeräusche."
+            "title": "Soll der Originalton bleiben?",
+            "text": "Mit „Ton behalten“ bleibt etwa der Jubel nach dem Sprung zu hören. Für eine Aufnahme mit störenden Windgeräuschen wähle „Sound entfernen“."
           },
           {
-            "title": "„Ausgewogen“, „HD*“ und „Original*“",
-            "text": "„Ausgewogen“ reicht für den Alltag ohne Abo völlig aus. „HD“ und „Original“ sind VIP-Optionen – können aber keine Details herzaubern, die im Ausgangsvideo gar nicht vorhanden waren."
+            "title": "Die Einstellung im Beispiel",
+            "text": "Die drei Sekunden werden mit „Ausgewogen“ (Balanced) und mit Ton gespeichert. Die beiden anderen Qualitätsstufen erkennst du am Stern."
           }
         ]
       },
       {
-        "title": "Live Photo direkt in Apple Fotos testen",
-        "text": "Warte auf die Meldung „Live Photo in Fotos gesichert“ (Live Photo saved to Photos), tippe auf „OK“ und halte das neue Bild in der Fotos-App gedrückt, um Bewegung, Titelbild und Ton zu prüfen.",
+        "title": "Das Live Photo in Fotos öffnen",
+        "text": "Warte auf „Live Photo in Fotos gesichert“ und tippe auf „OK“. Öffne das Bild in der Fotos-App und prüfe zuerst das Titelbild. Halte es dann gedrückt, um die Bewegung und gegebenenfalls den Ton zu prüfen.",
         "sections": []
       }
     ],
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Das Beispiel verwendet 3 Sekunden und „Ausgewogen“. Die App meldete erfolgreiches Speichern; die Wiedergabe durch langes Drücken in Fotos wurde nicht geprüft."
   },
   "transcode-video-iphone": {
-    "title": "Video auf dem iPhone umwandeln und Dateigröße verkleinern",
-    "description": "Wandle Videos auf iPhone oder iPad in MP4, MOV oder M4V um und reduziere die Dateigröße gezielt über Auflösung, Qualität, Codec und Bitrate mit ClipDock.",
-    "intro": "Ist die Datei zum Verschicken zu groß, senke zuerst die Bitrate. Kann der Empfänger das Video nicht öffnen, prüfe das unterstützte Dateiformat und den Codec.",
+    "title": "Video auf dem iPhone umwandeln oder verkleinern",
+    "description": "Ein Video ist zu groß oder lässt sich nicht öffnen? Wähle in ClipDock Format, Codec und Qualität und vergleiche die Dateigrößen im Exportverlauf.",
+    "intro": "Wenn ein Upload am Größenlimit scheitert, probiere zuerst „Kleinere Größe“ und lass die Bitrate auf „Auto“. Kann der Empfänger die Datei nicht abspielen, prüfe, welches Format und welchen Codec seine App unterstützt.",
     "overview": {
-      "title": "Welche Einstellung hilft beim Versenden?",
+      "title": "Was ändert die Dateigröße?",
       "sections": [
         {
-          "title": "Container (MP4, MOV, M4V) vs. Codec (H.264, HEVC*)",
-          "text": "Die Dateiendung (.mp4, .mov, .m4v) beschreibt nur die Verpackung, während der Codec die eigentliche Bildkomprimierung übernimmt. „MP4“ mit „H.264“ läuft praktisch auf jedem Smartphone, Fernseher und Webportal; „MOV“ oder „M4V“ brauchst du meist nur für bestimmte Apple- oder Schnitt-Workflows, und „HEVC*“ spart als VIP-Codec bei gleicher Schärfe oft Platz (prüfe aber vorab, ob dein Zielgerät HEVC abspielt)."
+          "title": "Das Format allein sagt wenig über die Größe aus",
+          "text": "MP4, MOV und M4V sind Dateiformate. Wie die Videobilder komprimiert werden, bestimmt der Codec. Zwei MP4-Dateien können daher unterschiedlich groß sein und sich auf demselben Gerät unterschiedlich gut abspielen lassen."
         },
         {
-          "title": "Warum kleine Videos nicht noch kleiner werden – und 1080p nicht schärfer macht",
-          "text": "Die endgültige Dateigröße hängt von Laufzeit, Pixelzahl, Bildinhalt und Bitrate ab. Ist ein Clip bereits stark komprimiert oder klein (wie das 640×338-Beispiel), schrumpft er mit „Standard“ kaum weiter; umgekehrt bringt das Hochskalieren auf 1080p* niemals verlorene Bildschärfe zurück."
+          "title": "Bei kleinen Videos zuerst die Qualität ändern",
+          "text": "Der Clip im Beispiel misst 640 × 338 Pixel. Er liegt schon unter der Grenze für 480p. Ein Wechsel von „Original“ auf 480p verkleinert das Bild hier also nicht. Willst du Platz sparen, ändere bei „Auto“ zunächst die Ausgabequalität."
         },
         {
-          "title": "Kostenlose Einstellungen vs. VIP-Optionen",
-          "text": "Ohne Abo nutzt du MP4/MOV/M4V, H.264, „Original“ sowie 720p und 480p, alle drei Qualitätsstufen und Bitrate „Auto“ – genau so exportiert das getestete 6-Sekunden-Beispiel mit „Original“, „Standard“, „Ton behalten“ und „Auto“. HEVC*, 1080p*, Original-HD, Zielgröße* und benutzerdefinierte Bitrate* sind VIP vorbehalten."
+          "title": "Was bedeutet „Zielgröße“?",
+          "text": "ClipDock berechnet aus der gewünschten Dateigröße und der Laufzeit eine Bitrate und berücksichtigt dabei auch den Ton. Bei gleicher Zielgröße bleiben für jede Sekunde eines längeren Videos weniger Daten übrig. Die fertige Datei kann größer oder kleiner ausfallen. Lass bei einem festen Uploadlimit etwas Spielraum."
         },
         {
-          "title": "Erst kürzen oder Format anpassen, dann komprimieren",
-          "text": "Jede Sekunde, die du vorher wegschneidest, spart deutlich mehr Speicherplatz als ein aggressives Herunterrechnen der Qualität. Kürze unnötige Pausen deshalb am besten zuerst.",
+          "title": "Muss der ganze Clip mit?",
+          "text": "Wenn du nur einen Teil der Aufnahme brauchst, schneide ihn vor dem Umwandeln aus. Dann kannst du die Qualität für die relevante Szene unter Umständen höher lassen.",
           "link": {
-            "label": "Video vor dem Komprimieren erst zuschneiden",
+            "label": "Nur den gewünschten Abschnitt behalten",
             "href": "/de/articles/trim-video-iphone/"
           }
         }
@@ -216,76 +216,76 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Die Datei bleibt zu groß oder verliert sichtbar an Schärfe",
-        "text": "Behalte immer das Original und teste zunächst einen Wechsel auf 720p oder „Kleinere Größe“ statt ein bereits stark komprimiertes Ergebnis mehrfach neu zu exportieren – jeder Durchgang kostet zusätzliche Bilddetails."
+        "title": "Zwei Einstellungen vergleichen",
+        "text": "Exportiere denselben Ausschnitt einmal mit „Standard“ und einmal mit „Kleinere Größe“. Nimm beide Male das Original und lass alle anderen Einstellungen gleich. Vergleiche die Größen im „Exportverlauf“ und schau dir an derselben Stelle feine Schrift oder schnelle Bewegungen an."
       }
     ],
     "faq": [
       {
-        "question": "Warum ist das umgewandelte Video kaum kleiner als das Original?",
-        "answer": "War das Ausgangsvideo bereits stark komprimiert oder nutzt hohe Bewegung, reicht „Standard“ bei „Original“-Auflösung manchmal nicht für eine große Ersparnis. Senke für spürbar weniger Megabyte die Auflösung (z. B. 720p oder 480p) oder wähle „Kleinere Größe“."
+        "question": "Warum ist die neue Datei sogar größer?",
+        "answer": "Ein stark komprimiertes Original kann mit weniger Daten pro Sekunde auskommen als die gewählte Einstellung. Prüfe die neue Dateigröße vor dem Versenden. Bei hochauflösenden Aufnahmen kannst du zusätzlich die Auflösung reduzieren."
       },
       {
-        "question": "Wird ein unscharfes Video durch die Wahl von 1080p* wieder scharf?",
-        "answer": "Nein. Beim Hochskalieren einer niedrigen Auflösung werden Pixel nur vergrößert – fehlende Details lassen sich damit nicht wiederherstellen, die Datei wird lediglich unnötig groß."
+        "question": "Wird ein unscharfes Video mit 1080p schärfer?",
+        "answer": "Nein. Die Auflösungsstufen begrenzen die lange Bildseite. ClipDock vergrößert kleinere Vorlagen dabei nicht. Fehlende Details lassen sich so nicht zurückholen."
       }
     ],
     "steps": [
       {
-        "title": "„Video transkodieren“ in Verarbeitung öffnen",
-        "text": "Tippe in ClipDock unten auf „Verarbeitung“ (Process) und wähle „Video transkodieren“ (Transcode Video). Alle Einstellungen werden direkt auf deinem Gerät berechnet."
+        "title": "„Video transkodieren“ öffnen",
+        "text": "Tippe in ClipDock unter „Verarbeitung“ auf „Video transkodieren“ (Transcode Video). Die Umwandlung läuft auf deinem Gerät."
       },
       {
-        "title": "Quellvideo aus Fotos oder Dateien laden",
-        "text": "Wähle unter „Video auswählen“ (Select Video) „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files), um eine lokale Datei zu laden."
+        "title": "Das Original laden",
+        "text": "Wähle die Aufnahme über „Aus Fotos auswählen“ oder „Aus Dateien auswählen“. Sieh dir die Pixelmaße unter der Vorschau an."
       },
       {
-        "title": "Ausgabeformat, Qualität, Auflösung und Ton wählen",
-        "text": "Stelle oben „Ausgabeformat“ (Output Format), „Ausgabequalität“ (Output Quality) und „Auflösung“ (Resolution) passend zu deinem Ziel ein und lege fest, ob der Ton bleiben soll.",
+        "title": "Format, Qualität und Auflösung festlegen",
+        "text": "Im Beispiel bleibt die Auflösung auf „Original“. Der Clip wird mit „Standard“ und „Ton behalten“ als MP4 exportiert.",
         "sections": [
           {
-            "title": "Ausgabeformat: MP4, MOV oder M4V",
-            "text": "Für Messenger, Web und maximale Kompatibilität ist MP4 die sicherste Wahl. Greife nur zu MOV oder M4V, wenn eine bestimmte App oder ein Schnittprogramm genau dieses Containerformat verlangt."
+            "title": "Das passende Dateiformat",
+            "text": "Wenn ein Schnittprogramm MOV oder M4V verlangt, wähle das entsprechende „Ausgabeformat“. Für den Austausch mit anderen Geräten ist MP4 mit H.264 ein guter Ausgangspunkt."
           },
           {
-            "title": "Ausgabequalität: Hohe Qualität, Standard oder Kleinere Größe",
-            "text": "„Hohe Qualität“ (High Quality) schont feine Details, „Standard“ bildet die ausgewogene Mitte, und „Kleinere Größe“ (Smaller Size) zielt auf kompakte Dateien für Upload-Limits. Wie stark sich das auswirkt, hängt auch von Bewegung und Auflösung ab."
+            "title": "Worauf kommt es im Bild an?",
+            "text": "Bei einer Bildschirmaufnahme mit kleiner Schrift lohnt sich „Hohe Qualität“. Muss das Video vor allem in eine Nachricht passen, probiere „Kleinere Größe“. „Standard“ liegt dazwischen."
           },
           {
-            "title": "Auflösung und „Sound“ abstimmen",
-            "text": "Zur Wahl stehen „Original“ (im Beispiel 640×338), 720p, 480p und 1080p*. Eine niedrigere Stufe spart bei hochauflösenden Kameraaufnahmen schnell viel Speicherplatz; über „Sound“ wählst du zwischen „Ton behalten“ (Keep Sound) und „Stummschalten“ (Mute)."
+            "title": "Auflösung und Ton",
+            "text": "Bei 720p begrenzt ClipDock die lange Bildseite auf 1280 Pixel, bei 480p auf 854 Pixel. Das Seitenverhältnis bleibt erhalten. Wähle unter „Sound“ entweder „Ton behalten“ oder „Stummschalten“."
           }
         ]
       },
       {
-        "title": "Codec, Bitrate und Zusammenfassung prüfen",
-        "text": "Scrolle weiter nach unten zu „Codec“, „Bitrate“ und der Ausgaben-Zusammenfassung am Seitenende. Stimmen alle Werte, tippe auf „Start Verarbeitung“ (Start Processing).",
+        "title": "Codec und Bitrate wählen",
+        "text": "Scrolle zu „Codec“ und „Bitrate“. Prüfe die Zusammenfassung am unteren Rand und tippe auf „Start Verarbeitung“ (Start Processing).",
         "sections": [
           {
-            "title": "Codec: H.264 vs. HEVC*",
-            "text": "H.264 funktioniert zuverlässig auf fast allen Geräten und Plattformen. HEVC erfordert VIP und packt Videos oft kompakter – prüfe vor dem Teilen aber, ob Empfänger oder Ziel-App HEVC abspielen."
+            "title": "H.264 oder HEVC",
+            "text": "Wähle HEVC nur, wenn die App auf dem Zielgerät diesen Codec unterstützt. Andernfalls probiere H.264."
           },
           {
-            "title": "Bitrate: Auto, Zielgröße* oder Benutzerdefinierte Bitrate*",
-            "text": "Mit „Auto“ wählt ClipDock automatisch eine passende Datenrate. „Zielgröße“ (Target Size) und „Benutzerdefinierte Bitrate“ (Custom Bitrate) sind VIP-Optionen, wenn du eine harte MB-Grenze exakt treffen musst."
+            "title": "Automatische oder eigene Bitrate",
+            "text": "Mit „Auto“ übernimmt ClipDock die Einstellung. Über „Zielgröße“ gibst du die gewünschte Größe in MB vor. Bei „Benutzerdefinierte Bitrate“ stellst du die Datenrate für Bild und gegebenenfalls Ton getrennt ein."
           },
           {
-            "title": "VIP-Grenzen in dieser Version",
-            "text": "HEVC, 1080p, Original-HD, Zielgröße und eine eigene Bitrate sind als VIP markiert. Das getestete Beispiel nutzt kostenlos „Original“, „Standard“, „Ton behalten“, H.264 und „Auto“."
+            "title": "Wann ist VIP nötig?",
+            "text": "H.264 mit „Auto“ und 720p oder 480p ist kostenlos. HEVC, 1080p, „Zielgröße“ und die eigene Bitrate erfordern VIP. Das gilt auch für „Original“, wenn die lange Bildseite über 1280 Pixel oder die kurze über 720 Pixel misst."
           }
         ]
       },
       {
-        "title": "Export mit dem Original vergleichen und sichern",
-        "text": "Spiele das transkodierte Video direkt an und achte besonders auf feine Schrift, dunkle Flächen und schnelle Bewegungen, bevor du es speicherst.",
+        "title": "Das Ergebnis prüfen",
+        "text": "Spiele den Export ab und achte auf die Details, die beim Empfänger erkennbar bleiben sollen. Prüfe bei einem Uploadlimit auch die Größe der fertigen Datei.",
         "sections": [
           {
-            "title": "Ergebnis prüfen und in Fotos speichern",
-            "text": "Passen Schärfe, Laufzeit und Ton, tippe auf „In Fotos speichern“ (Save to Photos) und bestätige beim ersten Mal den Mediathek-Zugriff. Dein Original bleibt unangetastet daneben erhalten."
+            "title": "In Fotos speichern",
+            "text": "Passen Schärfe, Laufzeit und Ton, tippe auf „In Fotos speichern“ (Save to Photos) und bestätige beim ersten Mal den Mediathek-Zugriff. Das Original bleibt erhalten."
           },
           {
-            "title": "Direkt weiterverarbeiten, teilen oder schließen",
-            "text": "Mit „Verarbeitung fortsetzen“ (Keep Processing) schickst du die neue Datei direkt in ein weiteres Werkzeug. „Datei teilen“ (Share File) öffnet sofort das Teilen-Menü, während „Fertig“ (Done) ohne Speichern schließt."
+            "title": "Die Datei teilen oder später wiederfinden",
+            "text": "„Datei teilen“ öffnet das Teilen-Menü. Mit „Fertig“ schließt du die Vorschau. Den Export findest du in ClipDock im „Exportverlauf“ wieder."
           }
         ]
       }
@@ -293,29 +293,29 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Mit „Original“, „Standard“, „Ton behalten“ und Bitrate „Auto“ wurde ein MP4/H.264-Video von etwa 6 Sekunden exportiert."
   },
   "trim-video-iphone": {
-    "title": "Video auf dem iPhone zuschneiden und den richtigen Ausschnitt behalten",
-    "description": "Kürze Videos auf iPhone oder iPad in Fotos oder ClipDock: So schneidest du gezielt Anfang, Ende oder einen Mittelteil zu, vermeidest abgeschnittene Sätze und speicherst den neuen Clip.",
+    "title": "Video auf dem iPhone kürzen und einen Abschnitt behalten",
+    "description": "So kürzt du eine Aufnahme am Anfang oder Ende, behältst nur die Mitte oder entfernst eine Pause und verbindest die beiden übrigen Teile.",
     "intro": "Um den Anfang oder das Ende zu kürzen, öffne das Video in „Fotos“ und ziehe die Griffe der Zeitleiste nach innen. Für einen Clip aus „Dateien“ kannst du den Schnitt direkt in ClipDock vornehmen.",
     "overview": {
-      "title": "Wann reicht die Fotos-App?",
+      "title": "Welcher Teil soll bleiben?",
       "sections": [
         {
-          "title": "iPhone Fotos vs. ClipDock „Video zuschneiden“",
-          "text": "In Apple Fotos öffnest du ein Video über „Bearbeiten“, ziehst die beiden Enden der Zeitleiste zusammen und wählst „Video als neuen Clip sichern“. ClipDock punktet dagegen, wenn deine Quelle in „Dateien“ liegt oder du den fertigen Ausschnitt anschließend ohne Umweg über die Mediathek weiterverarbeiten willst."
+          "title": "Anfang oder Ende kürzen",
+          "text": "In Fotos kannst du die Zeitleiste beim Bearbeiten von beiden Seiten her kürzen und das Video als neuen Clip sichern. Liegt die Aufnahme in „Dateien“, öffne sie in ClipDock über „Video zuschneiden“."
         },
         {
-          "title": "Nur einen Mittelteil behalten vs. eine Stelle herausschneiden",
-          "text": "„Segment auswählen“ behält genau einen zusammenhängenden Bereich zwischen linkem und rechtem Griff – zum Beispiel 00:10 bis 00:16 für einen 6-Sekunden-Clip aus der Mitte. Willst du stattdessen eine Pause oder einen Versprecher aus der Mitte entfernen und beide Außenteile behalten, exportiere erst den vorderen und dann den hinteren Abschnitt und füge beide danach zusammen.",
+          "title": "Die Mitte behalten oder entfernen",
+          "text": "Mit „Segment auswählen“ behältst du alles zwischen den Griffen. Soll genau diese Stelle entfallen, etwa ein Versprecher, speichere zuerst den Abschnitt davor. Öffne das Original erneut, speichere den Teil danach und füge beide Clips zusammen.",
           "link": {
-            "label": "Zwei getrennte Ausschnitte hintereinander zusammenfügen",
+            "label": "Die übrigen Teile zusammenfügen",
             "href": "/de/articles/join-videos-iphone/"
           }
         },
         {
-          "title": "Zeitlicher Schnitt oder anderes Bildformat?",
-          "text": "„Video zuschneiden“ kürzt ausschließlich die Laufzeit eines Clips; Bildränder oder das Seitenverhältnis bleiben unverändert. Wenn aus einem Querformat-Clip ein quadratisches 1:1- oder hochkantes 9:16-Video werden soll, nutze das Leinwand-Werkzeug.",
+          "title": "Den Bildrand ändern",
+          "text": "„Video zuschneiden“ legt fest, wie lange der Clip läuft. Für einen anderen Bildausschnitt oder ein neues Seitenverhältnis öffne „Größe/Leinwand ändern“.",
           "link": {
-            "label": "Seitenverhältnis und Leinwand statt Laufzeit anpassen",
+            "label": "Das Bild in ein Quadrat oder Hochformat einpassen",
             "href": "/de/articles/resize-video-iphone/"
           }
         }
@@ -323,58 +323,58 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Zeitdauer und Bildausschnitt nicht verwechseln",
-        "text": "Hier legst du nur Start- und Endzeitpunkt fest. Möchtest du störende Ränder wegschneiden oder auf 9:16 beziehungsweise 1:1 wechseln, öffne stattdessen „Größe/Leinwand ändern“."
+        "title": "Der letzte Satz klingt abgeschnitten",
+        "text": "Spiele den Schluss mit Ton ab. Oft ist das Gesicht schon aus dem Bild, während noch die letzte Silbe zu hören ist. Ziehe den rechten Griff in diesem Fall ein Stück weiter nach rechts."
       }
     ],
     "faq": [
       {
-        "question": "Wie schneide ich gezielt einen Abschnitt aus der Mitte heraus?",
-        "answer": "Schiebe den linken Griff auf den ersten gewünschten Moment und den rechten auf den letzten – etwa auf 00:10 bis 00:16 für sechs Sekunden. Kontrolliere die berechnete Dauer direkt über den Griffen und spiele den Export vor dem Speichern ab, damit kein Wort am Rand fehlt."
+        "question": "Wie behalte ich sechs Sekunden aus der Mitte?",
+        "answer": "Setze den linken Griff beispielsweise auf 00:10 und den rechten auf 00:16. Die angezeigte Dauer sollte dann sechs Sekunden betragen."
       },
       {
-        "question": "Warum öffnet „Gerade Aufteilung“ eine VIP-Seite?",
-        "answer": "„Gerade Aufteilung“ zerlegt das gesamte Video automatisch in gleich lange Einzelteile und ist kostenpflichtigen VIP-Nutzern vorbehalten. Für einen einzelnen Ausschnitt bleibt „Segment auswählen“ kostenlos."
+        "question": "Was bedeutet „Gerade Aufteilung“?",
+        "answer": "Du gibst die Anzahl der Teile vor. ClipDock teilt das gesamte Video in etwa gleich lange Abschnitte und exportiert jeden als eigene Datei. Dafür brauchst du VIP. Einen einzelnen Abschnitt kannst du mit „Segment auswählen“ kostenlos sichern."
       }
     ],
     "steps": [
       {
-        "title": "„Video zuschneiden“ in Verarbeitung öffnen",
-        "text": "Öffne in ClipDock unten den Tab „Verarbeitung“ (Process) und tippe auf „Video zuschneiden“ (Trim Video). Der Schnitt läuft komplett offline auf deinem iPhone oder iPad; die Abbildungen zeigen die englische Oberfläche."
+        "title": "„Video zuschneiden“ öffnen",
+        "text": "Öffne in ClipDock „Verarbeitung“ → „Video zuschneiden“ (Trim Video). Der Schnitt läuft komplett offline auf deinem iPhone oder iPad."
       },
       {
-        "title": "Clip aus Fotos oder Dateien laden",
-        "text": "Tippe unter „Video auswählen“ (Select Video) auf „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files). Du kannst jede lokale Aufnahme direkt einlesen, auch wenn deine Download-Liste leer ist."
+        "title": "Die Aufnahme laden",
+        "text": "Wähle den Clip über „Aus Fotos auswählen“ oder „Aus Dateien auswählen“."
       },
       {
-        "title": "Zuschneidemodus und genauen Zeitbereich einstellen",
-        "text": "Stelle unter „Zuschneidemodus“ (Trim Mode) sicher, dass „Segment auswählen“ (Select Segment) aktiv ist, und ziehe die beiden Griffe im „Trimmbereich“ (Trim Range) an die gewünschten Stellen.",
+        "title": "Start und Ende festlegen",
+        "text": "Wähle unter „Zuschneidemodus“ die Option „Segment auswählen“ (Select Segment). Ziehe die Griffe im „Trimmbereich“ an die gewünschten Stellen.",
         "sections": [
           {
-            "title": "Segment auswählen: Start, Ende und Dauer prüfen",
-            "text": "Der linke Griff setzt den Einstieg, der rechte das Ende; Startzeit, Endzeit und berechnete Länge stehen direkt darüber und werden unten als Exportbereich wiederholt. Im Beispiel bleibt mit 00:00–00:06 ein rund 6 Sekunden langer Einstieg erhalten."
+            "title": "Die ersten Sekunden behalten",
+            "text": "Im Beispiel bleibt der linke Griff am Anfang. Der rechte steht bei 00:06. Damit beginnt der neue Clip wie das Original und endet nach sechs Sekunden."
           },
           {
-            "title": "Originaldauer unter der Vorschau nicht missverstehen",
-            "text": "Die Gesamtlänge unter dem Vorschaufenster gehört zum ungekürzten Quellvideo (im Beispiel rund 2 Minuten 26 Sekunden). Entscheidend für den Export ist allein der „Trimmbereich“ – prüfe das Vorschaubild an beiden Griffen, damit keine Bewegung und kein Satzende abgeschnitten wird."
+            "title": "Warum steht unter der Vorschau noch 02:26?",
+            "text": "Das ist die Länge der ganzen Aufnahme. Für den Export zählen Start, Ende und Dauer im „Trimmbereich“."
           },
           {
-            "title": "Gerade Aufteilung* für gleichmäßige Teile (VIP)",
-            "text": "„Gerade Aufteilung“ (Even Split) teilt das vollständige Video automatisch in gleich lange Stücke für einen gemeinsamen Export und erfordert VIP. Für einzelne Highlights, Intros oder Mittelteile ist „Segment auswählen“ die richtige Wahl."
+            "title": "Mehrere Dateien erstellen",
+            "text": "Für gleich lange Teile wechselst du zu „Gerade Aufteilung“ (Even Split, VIP). Unter „Segmente“ legst du die Anzahl fest."
           }
         ]
       },
       {
-        "title": "Schnitt prüfen, sichern oder direkt weiterbearbeiten",
-        "text": "Tippe auf „Start Verarbeitung“ (Start Processing) und spiele den fertigen Ausschnitt sofort ab, um Einstieg und Schlusssekunde zu kontrollieren.",
+        "title": "Den Schnitt prüfen und speichern",
+        "text": "Tippe auf „Start Verarbeitung“. Höre dir besonders den ersten und letzten Satz des neuen Clips an.",
         "sections": [
           {
-            "title": "Als neuen Clip in Fotos speichern",
-            "text": "Passt das Timing mit Bild und Ton, sichere die Datei über „In Fotos speichern“ (Save to Photos) – beim ersten Mal fragt iOS eventuell nach der Schreibberechtigung. Dein Originalvideo bleibt unverändert erhalten; der neue Ausschnitt erscheint separat in Fotos."
+            "title": "Eine Kopie in Fotos sichern",
+            "text": "Tippe auf „In Fotos speichern“ (Save to Photos). Beim ersten Mal fragt iOS eventuell nach der Schreibberechtigung. Fotos legt den Ausschnitt als neuen Clip ab."
           },
           {
-            "title": "Ohne Umweg weiterverarbeiten oder teilen",
-            "text": "Mit „Verarbeitung fortsetzen“ (Keep Processing) schickst du den gekürzten Clip direkt weiter an „Video in GIF“, „Video umkehren“ oder „Größe/Leinwand ändern“. „Datei teilen“ (Share File) öffnet das iOS-Teilen-Menü; „Fertig“ (Done) schließt die Ansicht ohne Speicherung."
+            "title": "Den Ausschnitt weiterverwenden",
+            "text": "Über „Verarbeitung fortsetzen“ kannst du den gekürzten Clip zum Beispiel in ein GIF umwandeln. Mit „Datei teilen“ öffnest du das Teilen-Menü."
           }
         ]
       }
@@ -383,149 +383,149 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "join-videos-iphone": {
     "title": "Mehrere Videos auf dem iPhone zu einem Clip zusammenfügen",
-    "description": "Verbinde auf iPhone oder iPad mehrere Clips der Reihe nach mit „Videos zusammenfügen“ in ClipDock: Hauptvideo wählen, weitere Clips anhängen, sortieren und nahtlos speichern.",
-    "intro": "Ordne die Clips in der gewünschten Reihenfolge an. Prüfe am Übergang zwischen Hoch- und Querformat, ob Personen oder Untertitel am Rand abgeschnitten werden.",
+    "description": "Der erste Clip bestimmt das Bildformat des fertigen Videos. So ordnest du die übrigen Aufnahmen in ClipDock an und prüfst die Übergänge vor dem Speichern.",
+    "intro": "Wähle zuerst den Clip, mit dem dein Video beginnen soll. Er gibt auch das Bildformat vor. Die übrigen Clips kannst du später mit den Pfeilen umsortieren.",
     "overview": {
-      "title": "Hochformat und Querformat kombinieren",
+      "title": "Was legt der erste Clip fest?",
       "sections": [
         {
-          "title": "Hauptvideo vs. angehängte Liste – warum „2 Clips hinzugefügt“ drei Videos ergibt",
-          "text": "Du wählst zuerst ein Hauptvideo, das fest am Anfang steht, und hängst dann weitere Clips an. Der Zähler „2 Clips hinzugefügt“ zählt nur die angehängten Videos – zusammen mit dem Hauptvideo werden es drei (im getesteten Beispiel 02:26 + 05:11 + 04:10 = 11:46). Die Pfeiltasten sortieren nur die angehängte Liste; für einen anderen Anfang wählst du das Hauptvideo neu."
+          "title": "Der Anfang bleibt an erster Stelle",
+          "text": "Das zuerst gewählte Video ist dein Hauptvideo. Die Liste darunter beginnt mit „Clip 2“. Steht dort „2 Clips hinzugefügt“, besteht der Film aus drei Aufnahmen."
         },
         {
-          "title": "Hoch- und Querformat vorab auf eine gemeinsame Größe bringen",
-          "text": "Die Zusammenfügen-Seite bietet keinen eigenen Beschnitt und keine Leinwand-Anpassung. Wenn du Hochkant- und Querformat-Clips kombinieren möchtest, vereinheitliche das Seitenverhältnis besser vorab, damit keine unerwarteten Bildsprünge entstehen.",
+          "title": "Hochformat und Querformat kombinieren",
+          "text": "Ist das Hauptvideo im Querformat, passt ClipDock einen hochkant gefilmten Clip mittig ein. Links und rechts bleibt dann Platz. Möchtest du den Bildausschnitt selbst bestimmen, bringe die Aufnahmen vorab auf dasselbe Seitenverhältnis.",
           "link": {
-            "label": "Seitenverhältnis der Clips vorher angleichen",
+            "label": "Die Bildformate vor dem Zusammenfügen angleichen",
             "href": "/de/articles/resize-video-iphone/"
           }
         },
         {
-          "title": "Mittelteil entfernen oder Clips erst sauber schneiden",
-          "text": "„Videos zusammenfügen“ hängt Clips direkt ohne Übergänge oder eigene Tonmischung hintereinander. Möchtest du einen Versprecher aus der Mitte eines Videos loswerden, schneide erst den vorderen und den hinteren Teil aus und verbinde beide anschließend hier.",
+          "title": "Eine Pause herausschneiden",
+          "text": "Speichere den Abschnitt vor der Pause und den danach als zwei Clips. Wähle den ersten als Hauptvideo und hänge den zweiten an.",
           "link": {
-            "label": "Einzelne Abschnitte zuerst genau zuschneiden",
+            "label": "Zwei Abschnitte aus einer Aufnahme schneiden",
             "href": "/de/articles/trim-video-iphone/"
           }
         },
         {
-          "title": "Während der Zusammenstellung nicht über „Schnellbearbeitung“ abbiegen",
-          "text": "Der Zauberstab oben rechts öffnet die „Schnellbearbeitung“ für das Hauptvideo. Im Test wurde beim Zurückkehren über dieses Menü die Liste der angehängten Clips zurückgesetzt – ordne deine Clips also fertig an und tippe direkt auf „Start Verarbeitung“."
+          "title": "Wann lohnt sich die Schnellbearbeitung?",
+          "text": "Der Zauberstab oben rechts öffnet die „Schnellbearbeitung“ für das Hauptvideo. Nimm Änderungen daran möglichst vor, bevor du weitere Aufnahmen hinzufügst. Im gezeigten Beispiel war die Liste nach der Rückkehr ins Werkzeug wieder leer."
         }
       ]
     },
     "tips": [
       {
-        "title": "Gemischte Formate oder Ausrichtungen vor dem Start vorbereiten",
-        "text": "Da auf dieser Seite keine Optionen für Ränder, Zuschneiden oder Leinwand vorhanden sind, bereite stark abweichende Clips vorher mit „Größe/Leinwand ändern“ oder „Video drehen“ vor und prüfe nach dem Export alle Schnittstellen."
+        "title": "Die Laufzeiten im Beispiel",
+        "text": "Die drei angezeigten Längen 02:26, 05:11 und 04:10 ergeben zusammen 11:47. Beim fertigen Video steht 11:46. Die Anzeigen allein erklären die Abweichung von einer Sekunde nicht."
       },
       {
-        "title": "Angehängte Liste nicht durch Werkzeugwechsel verlieren",
-        "text": "Wechselst du über den Zauberstab („Schnellbearbeitung“) in ein anderes Werkzeug, kann beim Rücksprung deine bereits sortierte Clip-Liste geleert werden. Kontrolliere bei einem Wechsel auf jeden Fall die Anzahl, bevor du startest."
+        "title": "Nach einem Werkzeugwechsel",
+        "text": "Kontrolliere vor dem Start noch einmal die Anzahl und die Reihenfolge der angehängten Clips."
       }
     ],
     "faq": [
       {
-        "question": "Warum entstehen bei „2 Clips hinzugefügt“ insgesamt drei Videos im Ergebnis?",
-        "answer": "Der Zähler erfasst ausschließlich die zusätzlich über „Video hinzufügen“ angehängten Clips. Dein zuerst gewähltes Hauptvideo zählt extra – eins plus zwei ergibt drei zusammenhängende Clips."
+        "question": "Was bedeutet „0 Clips hinzugefügt“, obwohl ich ein Video sehe?",
+        "answer": "Die Vorschau zeigt dein Hauptvideo. Der Zähler erfasst nur die weiteren Aufnahmen. Tippe auf „Video hinzufügen“, um den nächsten Clip auszuwählen."
       },
       {
-        "question": "Kann ich einen angehängten Clip ganz an den Anfang vor das Hauptvideo schieben?",
-        "answer": "Nein. Die Pfeile sortieren nur die angehängten Clips ab „Clip 2“ – beim ersten angehängten Eintrag ist der Aufwärtspfeil daher gesperrt. Für einen anderen Einstieg kehre zurück und wähle ein neues Hauptvideo."
+        "question": "Kann ich „Clip 2“ ganz an den Anfang schieben?",
+        "answer": "Nein. Der Aufwärtspfeil bei „Clip 2“ ist gesperrt. Soll dieser Clip am Anfang stehen, gehe zurück und wähle ihn als Hauptvideo."
       },
       {
-        "question": "Lassen sich hier Übergänge, Hintergrundmusik oder Auflösung einstellen?",
-        "answer": "Nein, diese Seite verbindet die Clips direkt hintereinander ohne Effekte, Audiospur-Mischung oder eigene Qualitätsregler. Nutze für Musik, Tempo oder Formatwechsel vorher oder nachher die jeweiligen Einzelwerkzeuge."
+        "question": "Kann ich die Clips überblenden oder Musik unterlegen?",
+        "answer": "Das Werkzeug setzt die Clips mit einem direkten Schnitt hintereinander. Für Musik oder eine andere Tonspur kannst du das fertige Video separat bearbeiten."
       },
       {
-        "question": "Warum fehlt das fertige Video nach dem Tippen auf „Fertig“ in Fotos?",
-        "answer": "„Fertig“ schließt lediglich die Vorschau ohne zu speichern. Tippe vorher unbedingt auf „In Fotos speichern“ und prüfe, ob die Erfolgsmeldung erscheint."
+        "question": "Warum fehlt der fertige Film in Fotos?",
+        "answer": "„Fertig“ schließt die Vorschau. Öffne den Film im „Exportverlauf“ und wähle „In Fotos speichern“, wenn du eine Kopie in der Mediathek möchtest."
       }
     ],
     "steps": [
       {
-        "title": "„Videos zusammenfügen“ in Verarbeitung öffnen",
-        "text": "Öffne in ClipDock unten den Tab „Verarbeitung“ (Process) und tippe auf „Videos zusammenfügen“ (Stitch Videos). Die Zusammenführung erfolgt lokal auf deinem Gerät."
+        "title": "„Videos zusammenfügen“ öffnen",
+        "text": "Tippe unter „Verarbeitung“ auf „Videos zusammenfügen“ (Stitch Videos). Die Zusammenführung erfolgt lokal auf deinem Gerät."
       },
       {
-        "title": "Hauptvideo laden und Vorschau prüfen",
-        "text": "Wähle unter „Video auswählen“ (Select Video) über „Aus Fotos auswählen“ (Choose from Photos) den Clip für den Anfang aus und kontrolliere die Angaben auf der Einstellungsseite.",
+        "title": "Den ersten Clip auswählen",
+        "text": "Tippe auf „Aus Fotos auswählen“ und öffne die Aufnahme für den Anfang.",
         "sections": [
           {
-            "title": "Vorschau, Dateiname und Laufzeit des Einstiegsclips",
-            "text": "Mit der Wiedergabetaste prüfst du, ob wirklich die richtige Fassung geladen ist. Die angezeigte Dauer (im Beispiel 02:26) gehört allein zum Hauptvideo, noch nicht zum fertigen Gesamtclip."
+            "title": "Den Einstieg abspielen",
+            "text": "Prüfe mit der Wiedergabetaste, ob der Film an der richtigen Stelle beginnt. Die angezeigte Dauer von 02:26 gehört hier zum ersten Clip."
           },
           {
-            "title": "Was die Pixelangabe wie 640×338 bedeutet",
-            "text": "Dieser Wert zeigt lediglich die Auflösung des aktuellen Hauptvideos als Info an – auf dieser Seite gibt es keine eigene Auswahl für Ausgabegröße, Bildrate oder Bitrate."
+            "title": "Das Bildformat prüfen",
+            "text": "Im Beispiel hat das Hauptvideo 640 × 338 Pixel. Soll der Film hochkant sein, bereite den ersten Clip vor dem Zusammenfügen entsprechend vor."
           },
           {
-            "title": "Warum zunächst „0 hinzugefügt“ angezeigt wird",
-            "text": "Solange du noch keinen weiteren Clip angehängt hast, steht der Zähler auf 0 – das Hauptvideo zählt nicht mit. Erst ab mindestens einem weiteren Clip verbindet das Werkzeug mehrere Dateien."
+            "title": "Den nächsten Clip vorbereiten",
+            "text": "Prüfe, an welcher Stelle die zweite Aufnahme beginnt. Soll sie später einsetzen, kürze sie vorab."
           }
         ]
       },
       {
-        "title": "Weitere Clips aus Fotos, Downloads oder Dateien anhängen",
-        "text": "Tippe unter „Verarbeitungsoptionen“ (Processing Options) auf „Video hinzufügen“ (Add Video) und wähle im Dialog „Videos zum Zusammenfügen auswählen“ (Select Videos to Stitch) die nächsten Aufnahmen.",
+        "title": "Die weiteren Aufnahmen hinzufügen",
+        "text": "Tippe auf „Video hinzufügen“ (Add Video). Im Menü „Videos zum Zusammenfügen auswählen“ legst du fest, woher die nächsten Clips kommen.",
         "sections": [
           {
-            "title": "Zwischen drei Quellen wählen",
-            "text": "„Aus Downloads auswählen“ (Choose from Downloads) greift auf in ClipDock geladene Videos zu, „Aus Fotos auswählen“ auf deine Mediathek und „Aus Dateien auswählen“ (Choose from Files) auf die Dateien-App."
+            "title": "Den Speicherort wählen",
+            "text": "Über „Aus Downloads auswählen“ greifst du auf die in ClipDock geladenen Videos zu. Eigene Aufnahmen findest du in „Fotos“ oder „Dateien“."
           },
           {
-            "title": "Mehrere Clips in Fotos auf einmal markieren",
-            "text": "Tippe mehrere Clips der Reihe nach an – kleine Zahlen zeigen deine Markierung – und bestätige rechts oben mit dem blauen Haken. Kontrolliere anschließend, ob das Hauptvideo nicht versehentlich doppelt drinsteht."
+            "title": "Mehrere Videos aus Fotos übernehmen",
+            "text": "Tippe die Aufnahmen nacheinander an und bestätige die Auswahl mit dem Haken oben rechts. Lass das Hauptvideo dabei aus, damit es nur einmal im Film vorkommt."
           }
         ]
       },
       {
-        "title": "Reihenfolge und Anzahl vor dem Start kontrollieren",
-        "text": "Prüfe, ob alle gewünschten Clips hinter dem Hauptvideo in der richtigen Reihenfolge von „Clip 2“ abwärts stehen – im Beispiel folgt auf 02:26 zuerst Clip 2 (05:11) und dann Clip 3 (04:10).",
+        "title": "Die Reihenfolge festlegen",
+        "text": "Lies die Liste von oben nach unten. Im Beispiel folgt auf das Hauptvideo der längere Clip mit 05:11, danach der kürzere mit 04:10.",
         "sections": [
           {
-            "title": "Angehängte Clips mit den Pfeilen umsortieren",
-            "text": "Mit den Auf- und Abwärtspfeilen verschiebst du jeden angehängten Clip in der Liste. Gibt es nur einen angehängten Clip, bleiben beide Pfeile inaktiv."
+            "title": "Aufnahmen verschieben",
+            "text": "Verschiebe eine Aufnahme mit dem Pfeil nach oben oder unten. Wenn du nur einen Clip angehängt hast, bleiben beide Pfeile inaktiv."
           },
           {
-            "title": "Fester Platz des Hauptvideos",
-            "text": "Das Hauptvideo ganz oben nimmt nicht an der Pfeil-Sortierung teil. Soll später ein anderer Clip eröffnen, gehe zurück und wähle ihn neu als Hauptvideo."
+            "title": "Die erste Schnittstelle prüfen",
+            "text": "„Clip 2“ folgt unmittelbar auf das Hauptvideo. Kontrolliere am Vorschaubild, ob die richtige Szene anschließt."
           },
           {
-            "title": "Vorschaubild, Dauer und Papierkorb",
-            "text": "Anhand von Vorschaubild, Dateiname und gerundeter Dauer erkennst du jeden Eintrag leicht; der rote Papierkorb entfernt versehentlich hinzugefügte oder doppelte Clips."
+            "title": "Doppelte Einträge entfernen",
+            "text": "Vergleiche bei ähnlichen Vorschaubildern Dateinamen und Laufzeiten. Tippe auf den Papierkorb, um den überzähligen Eintrag aus der Liste zu nehmen."
           }
         ]
       },
       {
-        "title": "Verarbeitung starten und Fortschritt abwarten",
-        "text": "Tippe auf „Start Verarbeitung“ (Start Processing) und verfolge die Prozentanzeige unter „Video wird verarbeitet“ (Processing video), bis sich die Ergebnisseite öffnet.",
+        "title": "Den Film zusammenfügen",
+        "text": "Tippe auf „Start Verarbeitung“ und warte, bis sich die Vorschau öffnet.",
         "sections": [
           {
-            "title": "Benachrichtigung bei längeren Videos",
-            "text": "Bei größeren Projekten erscheint „Nach Abschluss benachrichtigen“ (Notify me when complete). Aktiviere den Schalter bei Bedarf – wechsle aber möglichst nicht für lange Zeit in andere Apps, da iOS Hintergrundprozesse beenden kann."
+            "title": "Bei längeren Filmen",
+            "text": "Wenn die Option „Nach Abschluss benachrichtigen“ erscheint, kannst du sie einschalten. So erfährst du, wann der Export fertig ist."
           },
           {
-            "title": "Wirkung von „Abbrechen“",
-            "text": "Ein Tippen auf „Abbrechen“ (Cancel) bricht das Zusammenfügen komplett ab und blendet das Fenster nicht nur aus."
+            "title": "Den Vorgang stoppen",
+            "text": "„Abbrechen“ beendet das Zusammenfügen. Lasse den Vorgang weiterlaufen, wenn du den fertigen Film noch speichern möchtest."
           }
         ]
       },
       {
-        "title": "Übergänge prüfen und verbundenes Video sichern",
-        "text": "Spiele das fertige Video an und orientiere dich an der tatsächlichen Gesamtdauer (im Beispiel 11:46), da die Eingabeliste nur gerundete Sekunden anzeigt.",
+        "title": "Die Übergänge anhören und den Film sichern",
+        "text": "Spiele die letzten Sekunden jeder Szene bis in die nächste hinein ab.",
         "sections": [
           {
-            "title": "Anfang, Schnittstellen und Tonübergänge testen",
-            "text": "Springe gezielt an die Nahtstellen – im Beispiel rund um 02:26 und 07:37 – und kontrolliere Reihenfolge, Bildformat und Tonlautstärke, bevor du dich zum Speichern entscheidest."
+            "title": "Wo liegen die Schnitte?",
+            "text": "Im Beispiel liegen die Übergänge ungefähr bei 02:26 und 07:37. Achte darauf, ob die Lautstärke springt und wie sich die Bildränder beim Wechsel der Szene verändern."
           },
           {
             "title": "In Fotos speichern",
             "text": "Tippe auf „In Fotos speichern“ (Save to Photos), bestätige beim ersten Mal die Fotoberechtigung und warte auf „In Fotos gespeichert“ (Saved to Photos)."
           },
           {
-            "title": "Weiterverarbeiten, teilen oder schließen",
-            "text": "Über „Verarbeitung fortsetzen“ (Keep Processing) schickst du das Gesamtvideo direkt weiter an andere Werkzeuge, „Datei teilen“ (Share File) öffnet AirDrop oder Messenger, und „Fertig“ (Done) verlässt die Ansicht ohne Speicherung."
+            "title": "Den Film weiterverwenden",
+            "text": "Mit „Verarbeitung fortsetzen“ öffnest du den Film in einem weiteren Werkzeug. Über „Datei teilen“ kannst du ihn direkt verschicken."
           }
         ]
       }
@@ -689,33 +689,33 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Exportiert wurde mit stummem Ton, 2×2 und „Originalvideogröße“. Bei etwa 6 Sekunden Ausgangsmaterial wurde die Dauer auf rund 2 Sekunden geschätzt, während die ganze Sekunden anzeigende Ergebnisbeschriftung etwa 1 Sekunde zeigte. Beide Angaben sind keine bildgenaue Messung."
   },
   "resize-video-iphone": {
-    "title": "Video-Seitenverhältnis auf dem iPhone ändern (1:1, 9:16, 16:9)",
-    "description": "Passe Videos auf iPhone oder iPad für Reels, Shorts, Feeds oder YouTube an. Vergleiche „Anpassen“ mit Rändern gegen „Füllausschnitt“ ohne Balken und wähle das passende Canvas-Verhältnis.",
-    "intro": "Wähle für ein Hochkantvideo etwa 9:16. Soll bei einer breiten Aufnahme der ganze Bildausschnitt sichtbar bleiben, verkleinere das Video auf der Leinwand.",
+    "title": "Seitenverhältnis eines Videos auf dem iPhone ändern",
+    "description": "Wie passt ein breites Video in ein Quadrat oder ins Hochformat? Vergleiche „Anpassen“ und „Ausfüllen“ und prüfe, welche Bildränder sichtbar bleiben.",
+    "intro": "Soll eine Aufnahme im Querformat als Hochkantvideo erscheinen? Wähle 9:16 für die Leinwand. Entscheide dann, ob du das gesamte Bild zeigen möchtest oder ob an den Seiten etwas wegfallen darf.",
     "overview": {
-      "title": "Welches Seitenverhältnis passt?",
+      "title": "Was passiert mit dem Bildrand?",
       "sections": [
         {
-          "title": "Was Apple Fotos nicht bietet: vollständiges Bild auf neuer Leinwand",
-          "text": "Beim Zuschneiden in Fotos wird immer in das vorhandene Bild hineingezoomt. Möchtest du einen breiten 16:9-Clip komplett in einem 1:1-Quadrat oder 9:16-Hochformat zeigen, ohne links und rechts etwas wegzuschneiden, brauchst du ein Leinwand-Layout wie „Anpassen“."
+          "title": "Ein breites Video im Quadrat",
+          "text": "Im Beispiel siehst du einen Querformatclip auf einer quadratischen Leinwand. Mit „Anpassen“ bleibt das ganze Bild sichtbar. Den freien Platz oben und unten füllt ClipDock hier mit Schwarz."
         },
         {
-          "title": "„Anpassen“ erhält alles – „Füllausschnitt“ füllt die ganze Fläche",
-          "text": "„Anpassen“ (Fit) skaliert dein Video proportional in die neue Leinwand und füllt verbleibende Flächen mit dem Hintergrund – genau so zeigt das 6-Sekunden-Beispiel einen Querformat-Clip im 1:1-Format auf schwarzem Grund. „Füllausschnitt“ (Fill) vergrößert das Bild ohne Verzerrung bis zum Rand, schneidet bei abweichendem Format aber Seiten oder Oben/Unten ab."
+          "title": "Wenn das Bild bis zum Rand reichen soll",
+          "text": "Mit „Ausfüllen“ würde ClipDock denselben Clip so weit vergrößern, dass er das Quadrat ausfüllt. Links und rechts fällt dabei ein Teil des Bildes weg. Bei 9:16 ist der sichtbare Ausschnitt noch schmaler."
         },
         {
-          "title": "Seitenverhältnis ist nicht dasselbe wie Pixelauflösung",
-          "text": "Werte wie 9:16, 16:9 oder 1:1 beschreiben nur das Verhältnis von Breite zu Höhe, keine Auflösung wie 1080p oder Dateigröße. Wenn du ein Video in erster Linie verkleinern, komprimieren oder in ein anderes Containerformat umwandeln möchtest, starte mit „Video transkodieren“.",
+          "title": "Form oder Dateigröße ändern?",
+          "text": "1:1 bedeutet, dass Breite und Höhe gleich sind. Wie viele Pixel oder Megabyte die Datei hat, verrät das Verhältnis allein nicht. Zum Verkleinern gibt es in ClipDock ein eigenes Werkzeug.",
           "link": {
-            "label": "Auflösung, Format oder Dateigröße per Transkodierung ändern",
+            "label": "Auflösung und Dateigröße ändern",
             "href": "/de/articles/transcode-video-iphone/"
           }
         },
         {
-          "title": "Liegt der Clip nur auf der Seite?",
-          "text": "Ist eine Aufnahme um 90° gekippt, hilft ein neues Seitenverhältnis nicht – drehe zuerst die Ausrichtung des Videos und passe erst danach bei Bedarf die Leinwand an.",
+          "title": "Wenn das Motiv auf der Seite liegt",
+          "text": "Drehe die Aufnahme zuerst, bis das Motiv aufrecht steht. Oft passt dann schon das Seitenverhältnis.",
           "link": {
-            "label": "Seitliches oder kopfstehendes Video zuerst drehen",
+            "label": "Ein Video um 90° oder 180° drehen",
             "href": "/de/articles/rotate-video-iphone/"
           }
         }
@@ -723,72 +723,72 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Erst prüfen, ob Ränder abgeschnitten werden dürfen",
-        "text": "Sobald Untertitel, App-Menüs oder Köpfe nah am Bildrand liegen, wähle zuerst „Anpassen“, damit nichts verloren geht. Nutzt du „Füllausschnitt“, spiele die kritischen Stellen einmal komplett ab."
+        "title": "Eine Person geht aus dem Bild",
+        "text": "Spiele die Stelle ab, an der die Person dem Rand am nächsten kommt. Verschwindet sie bei „Ausfüllen“ aus dem Bild, wechsle zu „Anpassen“."
       }
     ],
     "faq": [
       {
-        "question": "Wird mein Video beim Ändern des Seitenverhältnisses verzerrt oder gestreckt?",
-        "answer": "Nein. Sowohl „Anpassen“ als auch „Füllausschnitt“ behalten die natürlichen Proportionen des Bildes bei: „Anpassen“ ergänzt Hintergrundflächen, „Füllausschnitt“ schneidet überstehende Ränder sauber ab. Kontrolliere bei VIP-Mehrfachlayouts vorab die Vorschau."
+        "question": "Wird mein Video dabei gestreckt?",
+        "answer": "Nein. „Anpassen“ und „Ausfüllen“ skalieren Breite und Höhe im selben Verhältnis. Kreise bleiben also rund."
       },
       {
-        "question": "Wie reduziere ich stattdessen die Pixelauflösung oder Dateigröße?",
-        "answer": "„Größe/Leinwand ändern“ steuert Format und Bildausschnitt der Leinwand. Für feste Auflösungsstufen, Qualitätsstufen und Dateigrößen nutze „Video transkodieren“."
+        "question": "Wo entstehen bei einem Hochkantvideo die Balken?",
+        "answer": "Wenn du ein Hochkantvideo mit „Anpassen“ auf eine breite Leinwand setzt, bleibt links und rechts Platz. Oben und unten siehst du weiterhin das vollständige Bild."
       }
     ],
     "steps": [
       {
-        "title": "„Größe/Leinwand ändern“ in Verarbeitung öffnen",
-        "text": "Wechsle in ClipDock unten zum Tab „Verarbeitung“ (Process) und wähle „Größe/Leinwand ändern“ (Resize / Canvas). Die Verarbeitung geschieht lokal auf deinem Gerät; die Screenshots stammen aus der englischen Oberfläche."
+        "title": "„Größe/Leinwand ändern“ öffnen",
+        "text": "Tippe unter „Verarbeitung“ auf „Größe/Leinwand ändern“ (Resize / Canvas). Die Verarbeitung geschieht lokal auf deinem Gerät."
       },
       {
-        "title": "Video aus Fotos oder Dateien importieren",
-        "text": "Wähle über „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files) den gewünschten Clip aus. Das ist auch praktisch, um unterschiedlich gefilmte Clips vor dem Zusammenfügen auf ein einheitliches Format zu bringen."
+        "title": "Den Clip laden",
+        "text": "Tippe je nach Speicherort auf „Aus Fotos auswählen“ oder „Aus Dateien auswählen“."
       },
       {
-        "title": "Canvas-Verhältnis und Hintergrund abstimmen",
-        "text": "Lege unter „Canvas-Verhältnis“ (Canvas Ratio) die Zielform fest und kontrolliere darunter „Layout“ und Hintergrundfarbe. Das Beispiel nutzt 1:1 mit „Anpassen“ (Fit) und schwarzem Hintergrund.",
+        "title": "Das Seitenverhältnis einstellen",
+        "text": "Tippe unter „Canvas-Verhältnis“ auf die gewünschte Form. Für das Quadrat im Beispiel wählst du 1:1.",
         "sections": [
           {
-            "title": "Original, 16:9, 9:16, 1:1, 4:3 und 3:4",
-            "text": "„Original“ behält die Quelle bei. 9:16 eignet sich für Shorts, Reels und TikTok, 16:9 für klassisches Querformat und YouTube, 1:1 für quadratische Feeds, während 4:3 und 3:4 kompakte Zwischenformate abdecken."
+            "title": "Hochformat oder Querformat",
+            "text": "9:16 und 3:4 sind Hochformate. Für Querformat eignen sich 16:9 und 4:3. „Original“ übernimmt das Seitenverhältnis der Aufnahme."
           },
           {
-            "title": "Hintergrundfarbe* bei „Anpassen“",
-            "text": "#000000 steht für Schwarz und bildet die Standardfläche, sobald Motiv und Leinwand nicht deckungsgleich sind. Eigene Hintergrundfarben unter „Hintergrundfarbe*“ erfordern VIP."
+            "title": "Hintergrundfarbe",
+            "text": "Bei „Anpassen“ füllt ClipDock freie Flächen standardmäßig mit Schwarz (#000000). Für eine eigene Farbe brauchst du VIP."
           }
         ]
       },
       {
-        "title": "Layout wählen und Export starten",
-        "text": "Öffne „Layout“, wähle die gewünschte Einpassung aus, kontrolliere die Übersicht auf der Einstellungsseite und tippe auf „Start Verarbeitung“ (Start Processing).",
+        "title": "Das Layout wählen",
+        "text": "Öffne „Layout“. Vergleiche die Wirkung in der Vorschau, bevor du auf „Start Verarbeitung“ tippst.",
         "sections": [
           {
-            "title": "Anpassen: gesamtes Bild ohne Randverlust",
-            "text": "Das vollständige Videobild wird proportional in die gewählte Leinwand gesetzt; überstehende Bereiche zeigen die Hintergrundfarbe. Ideal für Bildschirmaufnahmen, Untertitel oder breite Aufnahmen, bei denen nichts weggeschnitten werden darf – so wie im 1:1-Beispiel."
+            "title": "„Anpassen“ (Fit)",
+            "text": "Wähle diese Option bei Bildschirmaufnahmen, wenn auch die Menüs am Rand lesbar bleiben sollen."
           },
           {
-            "title": "Füllausschnitt: randlos ohne schwarze Balken",
-            "text": "Das Video wird proportional vergrößert, bis kein Hintergrund mehr sichtbar ist. Bei stark unterschiedlichem Verhältnis von Quelle und Leinwand fallen linke/rechte oder obere/untere Randbereiche weg – prüfe Gesichter und Einblendungen vor dem Export."
+            "title": "„Ausfüllen“ (Fill)",
+            "text": "Diese Option heißt in der Zusammenfassung „Füllausschnitt“. Prüfe beim Wechsel vom Hochformat ins Querformat vor allem, ob Köpfe und Untertitel vollständig zu sehen sind."
           },
           {
-            "title": "Unschärfe- und Mehrfach-Layouts mit Stern*",
-            "text": "„Unschärfe 1:1*“ (Blur 1:1*), „Doppelt 1:1*“ (Double 1:1*), „Symmetrische doppelte 1:1*“ (Symmetric Double 1:1*), „dreifache 1:1*“ (Triple 1:1*) und „dreifache Unschärfe 1:1*“ (Triple Blur 1:1*) füllen freie Flächen mit Weichzeichner oder doppelten Bildfeldern und setzen VIP voraus."
+            "title": "Layouts mit Stern",
+            "text": "Für einen unscharfen Hintergrund oder mehrere Bildfelder brauchst du VIP. Die Vorschau zeigt, wie die Flächen im gewählten Format angeordnet sind."
           }
         ]
       },
       {
-        "title": "Form, Ränder und Ergebnis sichern",
-        "text": "Spiele das gerenderte Video ab und achte besonders auf die äußeren Bildränder und Hintergrundbalken, bevor du es abspeicherst.",
+        "title": "Die Ränder im fertigen Video prüfen",
+        "text": "Spiele auch Stellen ab, an denen die Kamera schwenkt oder Text eingeblendet wird.",
         "sections": [
           {
-            "title": "Ergebnis prüfen und in Fotos ablegen",
-            "text": "Kontrolliere Seitenverhältnis, Ton und Beschnitt. Mit „In Fotos speichern“ (Save to Photos) landet der formatierte Clip als neue Datei in deiner Mediathek; dein Original bleibt unangetastet."
+            "title": "Eine Kopie speichern",
+            "text": "Tippe auf „In Fotos speichern“, wenn der Ausschnitt über die ganze Laufzeit passt. Das Original bleibt erhalten."
           },
           {
-            "title": "Direkt weiterleiten oder teilen",
-            "text": "Über „Verarbeitung fortsetzen“ (Keep Processing) schickst du das neue Format direkt an „Videos zusammenfügen“ oder „Video in GIF“. „Datei teilen“ (Share File) öffnet sofort das Teilen-Menü, während „Fertig“ (Done) ohne Speichern zur Übersicht zurückkehrt."
+            "title": "Weitere Clips vorbereiten",
+            "text": "Willst du mehrere Videos zusammenfügen, kannst du die übrigen Aufnahmen vorab auf dasselbe Seitenverhältnis bringen."
           }
         ]
       }
@@ -796,29 +796,29 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Exportiert wurde mit 1:1-Leinwand, „Anpassen“ und schwarzem Hintergrund. Ausgaben mit kostenpflichtiger Unschärfe oder mehreren Bildfeldern wurden nicht geprüft."
   },
   "rotate-video-iphone": {
-    "title": "Video auf dem iPhone drehen (90° oder 180° korrigieren)",
-    "description": "Steht eine iPhone-Aufnahme seitlich oder auf dem Kopf? So drehst du Videos mit ClipDock um 90° nach rechts, 90° nach links oder 180°, prüfst die Vorschau und speicherst sie dauerhaft.",
-    "intro": "Zeigt der Kopf im Bild nach links, drehe das Video um 90° nach rechts. Steht das ganze Bild auf dem Kopf, wähle 180°.",
+    "title": "Video auf dem iPhone um 90° oder 180° drehen",
+    "description": "Liegt das Video auf der Seite oder steht es auf dem Kopf? So wählst du in ClipDock die Drehrichtung und prüfst sie am Horizont oder an einer Person im Bild.",
+    "intro": "Zeigt der Kopf einer stehenden Person nach links, drehe das Video um 90° nach rechts. Zeigt er nach rechts, drehe es nach links. Steht das ganze Bild auf dem Kopf, wähle 180°.",
     "overview": {
-      "title": "Nach links oder rechts drehen?",
+      "title": "Woran erkenne ich die richtige Richtung?",
       "sections": [
         {
-          "title": "Drehen oder Spiegeln – woran erkennst du den Unterschied?",
-          "text": "Wenn Personen, Horizont oder Schrift seitlich liegen oder auf dem Kopf stehen, musst du das Video drehen. Steht das Motiv zwar aufrecht, aber Schrift auf einem T-Shirt oder Schild läuft von rechts nach links (häufig bei der Frontkamera), hilft kein Drehen – dafür brauchst du „Video spiegeln“.",
+          "title": "Schrift als Orientierungshilfe",
+          "text": "Suche ein Schild im Bild. Liegt die Schrift auf der Seite, kannst du sie mit einer Vierteldrehung aufrichten. Steht das Schild aufrecht und die Buchstaben sind seitenverkehrt, hilft eine Spiegelung.",
           "link": {
-            "label": "Stattdessen seitenverkehrte Selfies oder Schrift spiegeln",
+            "label": "Spiegelverkehrte Schrift korrigieren",
             "href": "/de/articles/mirror-video-iphone/"
           }
         },
         {
-          "title": "Welcher Winkel korrigiert welches Problem?",
-          "text": "Eine Vierteldrehung (90° nach rechts oder links) tauscht Hoch- und Querformat und stellt seitliche Aufnahmen aufrecht. 180° dreht ein kopfstehendes Video um eine halbe Drehung, ohne Hoch- oder Querformat zu wechseln. Im getesteten Beispiel richtet „Um 90° nach rechts drehen“ einen rund 6 Sekunden langen Clip auf."
+          "title": "Warum steht der Horizont im Beispiel senkrecht?",
+          "text": "Die Bilder zeigen, was eine Drehung um 90° nach rechts bewirkt. Im Ergebnis liegt der Himmel rechts und das Meer links. Um genau diese Ansicht aufzurichten, müsstest du sie um 90° nach links drehen."
         },
         {
-          "title": "Wann ein anschließender Formatwechsel sinnvoll ist",
-          "text": "Nach einer 90°-Drehung ändert sich das Seitenverhältnis der Datei von Quer- zu Hochformat (oder umgekehrt). Möchtest du den gedrehten Clip danach fest in eine 16:9-, 9:16- oder 1:1-Leinwand einpassen, öffne im Anschluss „Größe/Leinwand ändern“.",
+          "title": "Das neue Bildformat",
+          "text": "Eine Vierteldrehung vertauscht Breite und Höhe. Soll die Aufnahme anschließend in ein Quadrat passen, öffne „Größe/Leinwand ändern“.",
           "link": {
-            "label": "Gedrehtes Video in eine feste 9:16- oder 1:1-Leinwand einpassen",
+            "label": "Die gedrehte Aufnahme in ein Quadrat einpassen",
             "href": "/de/articles/resize-video-iphone/"
           }
         }
@@ -826,54 +826,54 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Drehen hilft nicht bei spiegelverkehrtem Text",
-        "text": "Eine 180°-Drehung stellt Schrift nur auf den Kopf, macht sie aber nicht lesbar, wenn sie horizontal gespiegelt ist. Nutze für seitenverkehrte Selfie-Aufnahmen „Video spiegeln“."
+        "title": "Nach dem Drehen steht das Bild auf dem Kopf",
+        "text": "Öffne das Original erneut und wähle die entgegengesetzte Drehrichtung. Hat das Original den Himmel links, muss er sich bei der Drehung nach oben bewegen."
       }
     ],
     "faq": [
       {
-        "question": "Welche Option korrigiert ein Video, das auf dem Kopf steht?",
-        "answer": "Wähle „180“ unter „Rotation“ und kontrolliere in der Vorschau, ob Horizont, Personen und eventueller Text wieder richtig herum stehen."
+        "question": "Welche Option hilft bei einem kopfstehenden Video?",
+        "answer": "Wähle „180“ unter „Rotation“. Bei einer halben Drehung bleibt das Format erhalten."
       },
       {
         "question": "Ändert sich beim Drehen die Videolänge?",
-        "answer": "Nein. Drehen verändert nur die räumliche Ausrichtung – der rund 6 Sekunden lange Beispielclip bleibt auch nach der 90°-Drehung etwa 6 Sekunden lang."
+        "answer": "Nein. Im Beispiel dauert der Clip vor und nach der Drehung rund sechs Sekunden."
       }
     ],
     "steps": [
       {
-        "title": "„Video drehen“ in Verarbeitung öffnen",
-        "text": "Tippe in ClipDock unten auf „Verarbeitung“ (Process) und wähle „Video drehen“ (Rotate Video). Alle Änderungen werden direkt auf deinem iPhone oder iPad berechnet."
+        "title": "„Video drehen“ öffnen",
+        "text": "Tippe unter „Verarbeitung“ auf „Video drehen“ (Rotate Video). Alle Änderungen werden direkt auf deinem iPhone oder iPad berechnet."
       },
       {
-        "title": "Quellvideo aus Fotos oder Dateien wählen",
-        "text": "Lade deine Aufnahme unter „Video auswählen“ (Select Video) über „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files). Gerade bei Clips aus der Dateien-App sparst du dir den Umweg über einen Import in Fotos."
+        "title": "Die Aufnahme wählen",
+        "text": "Wähle die Aufnahme aus „Fotos“ oder „Dateien“. Merke dir eine Stelle, an der die Kamera das Motiv von der Seite zeigt."
       },
       {
-        "title": "Drehwinkel festlegen und Vorschau prüfen",
-        "text": "Wähle unter „Rotation“ die passende Richtung und kontrolliere direkt im Vorschaubild, ob das Motiv aufrecht steht. Das Beispiel nutzt „Um 90° nach rechts drehen“ (Rotate Right 90).",
+        "title": "Die Drehrichtung festlegen",
+        "text": "Wähle unter „Rotation“ den Winkel. Im Bild ist „Um 90° nach rechts drehen“ (Rotate Right 90) gewählt.",
         "sections": [
           {
-            "title": "90° nach rechts, 180° oder 90° nach links",
-            "text": "„Um 90° nach rechts drehen“ dreht eine Vierteldrehung im Uhrzeigersinn, „Nach links drehen 90“ (Rotate Left 90) eine Vierteldrehung gegen den Uhrzeigersinn – beides wechselt zwischen Hoch- und Querformat. „180“ dreht das Bild um eine halbe Umdrehung."
+            "title": "Links oder rechts",
+            "text": "„Um 90° nach rechts drehen“ dreht im Uhrzeigersinn. „Nach links drehen 90“ (Rotate Left 90) dreht gegen den Uhrzeigersinn."
           },
           {
-            "title": "Schwarze Balken im Vorschaubild richtig einordnen",
-            "text": "Zeigt das breite Vorschaufenster bei einem nun hochkanten Clip seitliche schwarze Flächen, gehören diese nur zur Darstellung in der Vorschaukarte – sie werden nicht automatisch als Balken ins Video kodiert. Prüfe nach dem Export die tatsächlichen Abmessungen."
+            "title": "Schwarze Flächen in der Vorschau",
+            "text": "Ein Hochkantvideo lässt im breiten Vorschaufenster Platz an den Seiten. Prüfe die fertige Datei im Hochformat, bevor du wegen dieser Flächen das Video beschneidest."
           }
         ]
       },
       {
-        "title": "Ausrichtung kontrollieren und Video speichern",
-        "text": "Tippe auf „Start Verarbeitung“ (Start Processing) und spiele die exportierte Datei kurz an, um sicherzugehen, dass Ausrichtung und Schrift passen.",
+        "title": "Das gedrehte Video speichern",
+        "text": "Tippe auf „Start Verarbeitung“ und sieh dir eine Stelle mit einem deutlichen Horizont oder einem Gebäude an.",
         "sections": [
           {
-            "title": "Dauerhaft in Fotos sichern",
-            "text": "Prüfe Bild, Laufzeit und Ton und sichere den Clip über „In Fotos speichern“ (Save to Photos). Erlaube beim ersten Mal den Mediathek-Zugriff; deine ursprüngliche Aufnahme bleibt erhalten."
+            "title": "In Fotos sichern",
+            "text": "Mit „In Fotos speichern“ legst du eine gedrehte Kopie an. Erlaube ClipDock bei der ersten Nachfrage, sie zur Mediathek hinzuzufügen."
           },
           {
-            "title": "Weiterbearbeiten, teilen oder schließen",
-            "text": "Mit „Verarbeitung fortsetzen“ (Keep Processing) schickst du das aufgerichtete Video sofort weiter an „Video zuschneiden“ oder „Größe/Leinwand ändern“. „Datei teilen“ (Share File) versendet die Datei direkt, während „Fertig“ (Done) die Ansicht ohne Speichern verlässt."
+            "title": "Einen weiteren Schnitt vornehmen",
+            "text": "Wähle „Verarbeitung fortsetzen“, wenn du nach dem Drehen noch den Anfang kürzen möchtest."
           }
         ]
       }
@@ -881,33 +881,33 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Ein etwa 6 Sekunden langer Clip wurde um 90° nach rechts gedreht. Vorschau und Export zeigen die geänderte Ausrichtung."
   },
   "mirror-video-iphone": {
-    "title": "Video auf dem iPhone spiegeln: horizontal (H Flip) oder vertikal",
-    "description": "Korrigiere spiegelverkehrte Frontkamera-Selfies oder erstelle Spiegeleffekte auf iPhone und iPad. Vergleiche Apple Fotos mit ClipDocks „H Flip“, „V Flip“ und 180°-Optionen.",
-    "intro": "Selfies mit der Frontkamera oder gespiegelte Screen-Clips zeigen Logos, T-Shirts und Schilder oft seitenverkehrt. Für ein schnelles Links-Rechts-Spiegeln reicht bereits die iPhone-Fotos-App; mit ClipDock nutzt du zusätzlich vertikales Spiegeln („V Flip“), verarbeitest Dateien direkt aus der Dateien-App und übergibst den Clip ohne Zwischenspeichern an weitere Werkzeuge.",
+    "title": "Video auf dem iPhone horizontal oder vertikal spiegeln",
+    "description": "Schrift im Selfie ist spiegelverkehrt? So tauschst du links und rechts mit „H Flip“ und erkennst, wann „V Flip“ oder eine Drehung besser passt.",
+    "intro": "Wenn die Schrift auf einem T-Shirt im Selfie seitenverkehrt ist, wähle „H Flip“. Damit tauschst du links und rechts im ganzen Video. Schon lesbare Einblendungen werden dabei ebenfalls gespiegelt.",
     "overview": {
-      "title": "Vor dem Spiegeln: Richtige Option wählen und Schrift kontrollieren",
+      "title": "Welcher Effekt passt zu deiner Aufnahme?",
       "sections": [
         {
-          "title": "Wann die iPhone-Fotos-App reicht – und wann ClipDock besser passt",
-          "text": "In Apple Fotos öffnest du ein Video unter „Bearbeiten“ → „Zuschneiden“ und tippst oben links auf das Spiegeln-Symbol, um links und rechts zu vertauschen. ClipDock lohnt sich, wenn du oben und unten tauschen („V Flip“), einen Clip aus „Dateien“ bearbeiten oder das Ergebnis direkt weiter schneiden möchtest."
+          "title": "Links und rechts vertauschen",
+          "text": "Für eine einfache horizontale Spiegelung kannst du in Fotos beim Bearbeiten das Spiegeln-Symbol unter „Zuschneiden“ wählen. Liegt die Aufnahme in „Dateien“, öffne sie in ClipDock mit „Video spiegeln“."
         },
         {
-          "title": "Warum Spiegeln das ganze Bild inklusive Schrift umdreht",
-          "text": "„H Flip“ vertauscht die linke und rechte Bildhälfte – perfekt, um spiegelverkehrten Text aus Frontkamera-Aufnahmen lesbar zu machen. Andersherum wird bisher lesbarer Text inklusive eingebrannter Untertitel oder Wasserzeichen durch „H Flip“ spiegelverkehrt. Orientiere dich an einer Beschriftung oder einem Objekt am Rand."
+          "title": "Oben und unten vertauschen",
+          "text": "„V Flip“ wirkt wie eine Spiegelung an einer Wasseroberfläche. Ein Gegenstand oben links erscheint danach unten links. Bei einer Drehung um 180° würde er unten rechts landen."
         },
         {
-          "title": "Liegt der Clip seitlich oder soll er rückwärts laufen?",
-          "text": "Spiegeln ändert niemals die zeitliche Reihenfolge und richtet auch kein um 90° gekipptes Video auf. Liegt dein Clip auf der Seite, drehe ihn zuerst; soll eine Bewegung von hinten nach vorne abgespielt werden, nutze „Video umkehren“.",
+          "title": "Eine Bewegung umkehren",
+          "text": "Bei „H Flip“ fliegt ein nach rechts geworfener Ball nach links. Soll er zurück in die Hand fliegen, brauchst du eine rückwärts laufende Aufnahme.",
           "link": {
-            "label": "Stattdessen ein Video zeitlich rückwärts abspielen",
+            "label": "Ein Video rückwärts abspielen",
             "href": "/de/articles/reverse-video-iphone/"
           }
         },
         {
-          "title": "Seitliches Bild erst drehen, nicht spiegeln",
-          "text": "Stehen Personen oder Gebäude im Video quer, hilft weder „H Flip“ noch „V Flip“ – korrigiere in diesem Fall zuerst die Ausrichtung per Drehung.",
+          "title": "Eine seitliche Aufnahme aufrichten",
+          "text": "Liegt der Horizont senkrecht im Bild, wähle im Werkzeug „Video drehen“ eine Vierteldrehung nach links oder rechts.",
           "link": {
-            "label": "Seitliches Video um 90° oder 180° drehen",
+            "label": "Die richtige Drehrichtung finden",
             "href": "/de/articles/rotate-video-iphone/"
           }
         }
@@ -915,59 +915,59 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Eingebrannte Untertitel und Logos prüfen",
-        "text": "Das Spiegeln erfasst jedes Detail im Videobild. Sind bereits Untertitel, Wasserzeichen oder Markenlogos im Video eingebettet, werden sie mitgespiegelt und dadurch rückwärts dargestellt."
+        "title": "Untertitel erst danach einfügen",
+        "text": "Wenn du selbst Text einblenden möchtest, spiegele das Video zuerst. Bereits fest ins Bild eingefügte Schrift lässt sich beim Spiegeln nicht aussparen."
       }
     ],
     "faq": [
       {
-        "question": "Welche Option korrigiert spiegelverkehrte Frontkamera-Selfies?",
-        "answer": "Wähle „H Flip“: Dadurch werden linke und rechte Seite vertauscht, sodass Schrift auf Schildern oder Kleidung wieder normal lesbar ist. Kontrolliere ein eindeutiges Detail am Bildrand in der Vorschau."
+        "question": "Woran erkenne ich, ob ein Selfie schon richtig herum ist?",
+        "answer": "Suche im gespeicherten Video eine Aufschrift, etwa auf einem Buch. Kannst du sie lesen, ist für die Schrift keine horizontale Spiegelung nötig."
       },
       {
-        "question": "Spielt ein gespiegeltes Video auch die Bewegung rückwärts ab?",
-        "answer": "Nein. Spiegeln vertauscht nur die Seiten im Bild (räumlich). Für eine umgekehrte Wiedergabe in der Zeit verwende „Video umkehren“."
+        "question": "Was tun, wenn nur eine Hälfte des Bildes zu sehen ist?",
+        "answer": "Prüfe den „Spiegelmodus“. Ein Symmetrieeffekt kann dieselbe Bildhälfte zweimal zeigen. Wähle „H Flip“ oder „V Flip“, um das gesamte Bild zu spiegeln."
       }
     ],
     "steps": [
       {
-        "title": "„Video spiegeln“ in Verarbeitung öffnen",
-        "text": "Wechsle in ClipDock unten zum Tab „Verarbeitung“ (Process) und tippe auf „Video spiegeln“ (Mirror Video). Der Vorgang läuft komplett lokal auf dem iPhone oder iPad."
+        "title": "„Video spiegeln“ öffnen",
+        "text": "Tippe in ClipDock unter „Verarbeitung“ auf „Video spiegeln“ (Mirror Video). Der Vorgang läuft komplett lokal auf dem iPhone oder iPad."
       },
       {
-        "title": "Quellvideo aus Fotos oder Dateien laden",
-        "text": "Importiere deinen Clip über „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files). Eigene Kameraaufnahmen lassen sich sofort auswählen, ohne dass vorher etwas heruntergeladen werden muss."
+        "title": "Das Video auswählen",
+        "text": "Öffne das ursprüngliche Selfie aus „Fotos“ oder „Dateien“. Bei einem bereits bearbeiteten Clip kann die Schrift schon richtig herum stehen."
       },
       {
-        "title": "Spiegelung in der Vorschau prüfen",
-        "text": "Nach dem Laden zeigt „Spiegelmodus“ (Mirror Mode) direkt die aktive Einstellung – im Beispiel „H Flip“. Suche dir im Vorschaubild ein klares Merkmal oder Schrift am linken beziehungsweise rechten Rand, bevor du die Modusliste öffnest.",
+        "title": "In der Vorschau einen Bezugspunkt suchen",
+        "text": "Unter „Spiegelmodus“ steht im Beispiel „H Flip“. Gibt es im Video keine Schrift, merke dir, auf welcher Seite des Originals ein auffälliges Detail zu sehen ist.",
         "sections": []
       },
       {
-        "title": "Spiegelmodus wählen und von Symmetrie unterscheiden",
-        "text": "Tippe auf „Spiegelmodus“ (Mirror Mode), um alle Optionen anzuzeigen, wähle den passenden Modus aus, kehre zurück und starte mit „Start Verarbeitung“ (Start Processing).",
+        "title": "Den Spiegelmodus festlegen",
+        "text": "Tippe auf „Spiegelmodus“, wähle den Effekt und prüfe die Vorschau. Tippe anschließend auf „Start Verarbeitung“.",
         "sections": [
           {
-            "title": "„H Flip“, „V Flip“ und „180“ im Vergleich",
-            "text": "„H Flip“ tauscht links und rechts (ideal für Selfie-Videos), „V Flip“ tauscht oben und unten (z. B. für Wassereffekte), und „180“ dreht das ganze Bild um 180°. Prüfe anhand von Text im Bild, ob du „V Flip“ oder doch „180“ möchtest."
+            "title": "Das ganze Bild spiegeln",
+            "text": "„H Flip“ tauscht links und rechts, „V Flip“ oben und unten. „180“ kombiniert beide Spiegelungen und entspricht einer halben Drehung."
           },
           {
-            "title": "Horizontale, vertikale und zentrale Symmetrie* (VIP)",
-            "text": "Diese mit Stern markierten VIP-Modi spiegeln nicht das gesamte Originalbild um, sondern erzeugen geteilte Kaleidoskop- und Symmetrieeffekte. Kontrolliere die Wirkung direkt in der Vorschau."
+            "title": "Symmetrische Muster erzeugen",
+            "text": "Die mit einem Stern markierten Effekte erfordern VIP. Bei „Side Sym“ etwa bleibt die linke Bildhälfte erhalten und erscheint gespiegelt auch rechts."
           }
         ]
       },
       {
-        "title": "Gespiegeltes Video kontrollieren und speichern",
-        "text": "Spiele den Export ab und prüfe, ob Schriftzüge, Logos oder Blickrichtungen nun genau so sitzen wie gewünscht.",
+        "title": "Das Ergebnis prüfen",
+        "text": "Spiele den Clip ab. Sieh dir auch die Stellen an, an denen später noch Schrift ins Bild kommt.",
         "sections": [
           {
-            "title": "Als neues Video in Fotos sichern",
-            "text": "Stimmen Bild, Ton und Dauer, tippe auf „In Fotos speichern“ (Save to Photos) und bestätige beim ersten Mal gegebenenfalls die Mediathek-Freigabe. Kontrolliere den neuen Clip anschließend in Fotos."
+            "title": "Eine Kopie in Fotos sichern",
+            "text": "Tippe auf „In Fotos speichern“ (Save to Photos) und bestätige beim ersten Mal gegebenenfalls die Mediathek-Freigabe."
           },
           {
-            "title": "Direkt weiterverarbeiten oder versenden",
-            "text": "„Verarbeitung fortsetzen“ (Keep Processing) übernimmt den gespiegelten Clip direkt für „Video zuschneiden“ oder „Größe/Leinwand ändern“. Über „Datei teilen“ (Share File) teilst du sofort per Messenger oder AirDrop; „Fertig“ (Done) schließt die Ansicht ohne Speicherung."
+            "title": "Den Clip weiterbearbeiten oder teilen",
+            "text": "Wähle „Verarbeitung fortsetzen“, um die gespiegelte Aufnahme zuzuschneiden. Über „Datei teilen“ kannst du sie direkt verschicken."
           }
         ]
       }
@@ -1053,7 +1053,7 @@ export const copy: Record<string, TutorialCopy> = {
     "example": {
       "kind": "wheel",
       "title": "In welche Richtung rollt das Rad?",
-      "note": "Starte beide Clips nacheinander. Im Original rollt das Rad von 1 nach 5, in der zweiten Fassung von 5 nach 1. Für diesen Vergleich haben wir die 144 Bilder der sechs Sekunden langen Animation in umgekehrter Reihenfolge ausgegeben. Beide Beispiele sind stumm."
+      "note": "Starte beide Clips nacheinander. Im Original rollt das Rad von 1 nach 5, in der zweiten Fassung von 5 nach 1. Für diesen Vergleich haben wir die 144 Bilder der sechs Sekunden langen Animation in umgekehrter Reihenfolge ausgegeben. Beide Beispiele sind stumm. Die Screenshots unten zeigen die Bearbeitung eines anderen Clips in ClipDock."
     }
   },
   "change-video-speed-iphone": {
@@ -1328,32 +1328,32 @@ export const copy: Record<string, TutorialCopy> = {
   },
   "extract-audio-iphone": {
     "title": "Tonspur aus einem iPhone-Video als M4A extrahieren",
-    "description": "Apple Fotos kann keinen Ton als separate Audiodatei exportieren. Ziehe mit ClipDock direkt auf iPhone oder iPad die Tonspur als .m4a aus jedem Video und sichere sie in Dateien.",
-    "intro": "Wähle die Aufnahme aus und spiele die extrahierte Tonspur kurz ab. Über „In Dateien sichern“ legst du fest, in welchem Ordner die M4A-Datei landet.",
+    "description": "So speicherst du den Ton eines Videos mit ClipDock als M4A-Datei, wählst einen Ordner in „Dateien“ und hörst dir das Ergebnis an.",
+    "intro": "Sobald du in „Audio extrahieren“ ein Video auswählst, beginnt der Export. Brauchst du nur einen bestimmten Satz, kürze zuerst das Video. Die fertige Tonspur speicherst du über „Datei teilen“ in einem Ordner deiner Wahl.",
     "overview": {
-      "title": "Wo liegt die fertige Audiodatei?",
+      "title": "Welchen Teil der Aufnahme brauchst du?",
       "sections": [
         {
-          "title": "Warum Fotos keinen Ton exportiert – und ClipDock direkt .m4a liefert",
-          "text": "Die iOS-Fotos-App verwaltet ausschließlich Bilder und Videos und bietet deshalb keinen reinen Audio-Export. Sobald du in „Audio extrahieren“ ein Video auswählst, startet der Export automatisch ohne Formatmenü und erstellt eine .m4a-Datei – Apples natives AAC-Format für Sprachmemos, GarageBand, iMovie und den Finder."
+          "title": "Den vollständigen Ton",
+          "text": "Für ein ganzes Interview kannst du direkt die Originalaufnahme wählen. ClipDock übernimmt die Tonspur über die gesamte Laufzeit. Eine eigene Zeitleiste gibt es in diesem Werkzeug nicht."
         },
         {
-          "title": "In „Dateien“ sichern statt in der Fotos-App suchen",
-          "text": "Weil eine .m4a-Datei kein Videobild enthält, kann Apple Fotos sie nicht aufnehmen – nach Abschluss erscheint deshalb „Datei teilen“ statt „In Fotos speichern“. Tippe dort auf „In Dateien sichern“, um die Audiodatei dauerhaft in iCloud Drive oder „Auf meinem iPhone“ abzulegen."
+          "title": "Eine M4A-Datei wiederfinden",
+          "text": "Suche in „Dateien“ in dem Ordner, den du beim Teilen gewählt hast. Falls du die Vorschau vorher geschlossen hast, öffne den „Exportverlauf“ in ClipDock. Dort kannst du die Datei erneut teilen."
         },
         {
-          "title": "Nur ein kurzes Zitat oder ein Liedstück herausholen?",
-          "text": "„Audio extrahieren“ verarbeitet sofort das komplette Video ohne eigene Zeitleiste. Brauchst du nur wenige Sekunden aus einem längeren Clip, schneide die Aufnahme vorher kurz zurecht.",
+          "title": "Ein einzelnes Zitat",
+          "text": "Speichere den gewünschten Abschnitt zuerst als kurzen Videoclip. Spiele Anfang und Ende ab, damit keine Silbe fehlt. Wähle dann diesen Clip in „Audio extrahieren“.",
           "link": {
-            "label": "Video zuerst auf den gewünschten Abschnitt zuschneiden",
+            "label": "Ein Video auf den gewünschten Abschnitt kürzen",
             "href": "/de/articles/trim-video-iphone/"
           }
         },
         {
-          "title": "Ton direkt aus einem Online-Video sichern",
-          "text": "Das Werkzeug greift auf Videos zu, die bereits lokal auf deinem iPhone liegen. Stammt die gesuchte Tonspur aus einem YouTube-Video, lade den Clip zuerst herunter und extrahiere danach den Ton.",
+          "title": "Ton aus einem YouTube-Video",
+          "text": "Wenn dir das Video gehört oder du es herunterladen und verwenden darfst, speichere es zuerst in ClipDock. Spiele es kurz ab und prüfe, ob der Ton zu hören ist.",
           "link": {
-            "label": "Zuerst das YouTube-Video herunterladen",
+            "label": "Ein YouTube-Video herunterladen und den Ton prüfen",
             "href": "/de/articles/download-youtube-video-iphone/"
           }
         }
@@ -1361,44 +1361,44 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Die exportierte Audiodatei bleibt stumm",
-        "text": "Prüfe zuerst am Originalvideo bei aufgedrehter Lautstärke, ob überhaupt Ton vorhanden ist. Enthält die Quelle keine hörbare Tonspur, kann auch das Werkzeug keinen Ton herbeizaubern – ebenso wenig verbessert die Extraktion eine bereits übersteuerte Aufnahme."
+        "title": "Fehlende Tonspur oder stille Passage?",
+        "text": "Enthält das Video gar keine Audiospur, meldet ClipDock das beim Export. Ist die M4A-Datei vorhanden, aber an einer Stelle stumm, höre dir denselben Abschnitt im Original an und prüfe die Wiedergabelautstärke."
       },
       {
-        "title": "Auch bei leerer Download-Liste fortfahren",
-        "text": "Der Hinweis „Keine heruntergeladenen Videos zur Verarbeitung verfügbar“ zeigt nur an, dass in ClipDock selbst noch keine Downloads liegen. Tippe einfach auf „Aus Fotos auswählen“ oder „Aus Dateien auswählen“, um jede lokale Aufnahme direkt zu verarbeiten."
+        "title": "Die Download-Liste ist leer",
+        "text": "„Keine heruntergeladenen Videos zur Verarbeitung verfügbar“ bezieht sich auf die Downloads in ClipDock. Eigene Aufnahmen kannst du weiterhin aus „Fotos“ oder „Dateien“ auswählen."
       }
     ],
     "faq": [
       {
         "question": "Kann ich beim Extrahieren zwischen MP3 und M4A wählen?",
-        "answer": "Nein. „Audio extrahieren“ exportiert automatisch eine .m4a-Datei ohne vorgeschaltetes Formatmenü – auf iPhone, Mac, in Sprachmemos und in GarageBand läuft M4A direkt ohne Zusatz-App."
+        "answer": "Nein. Das Werkzeug erstellt eine M4A-Datei. Eine MP3-Ausgabe lässt sich hier nicht einstellen."
       },
       {
         "question": "Warum erscheint die extrahierte Audiodatei nicht in Apple Fotos?",
-        "answer": "Apple Fotos speichert keine reinen Audiodateien. Tippe nach der Extraktion auf „Datei teilen“ und wähle „In Dateien sichern“, um die .m4a-Spur in der Dateien-App abzulegen."
+        "answer": "Fotos verwaltet Bilder und Videos. Für reine Audiodateien bietet ClipDock „Datei teilen“ an. Wähle dort „In Dateien sichern“."
       },
       {
-        "question": "Lässt sich der Ton direkt aus einem YouTube- oder Social-Link ziehen?",
-        "answer": "„Audio extrahieren“ arbeitet immer mit lokalen Videodateien aus Fotos oder „Dateien“. Lade ein freigegebenes Online-Video zunächst über die passende Plattform-Anleitung herunter und extrahiere anschließend seine Tonspur."
+        "question": "Kann ich einen Videolink direkt einfügen?",
+        "answer": "„Audio extrahieren“ braucht eine Videodatei. Wenn du nur einen Link hast, lade das Video zuerst mit Erlaubnis herunter."
       }
     ],
     "steps": [
       {
-        "title": "„Audio extrahieren“ in Verarbeitung öffnen",
-        "text": "Tippe in ClipDock unten auf „Verarbeitung“ (Process) und wähle „Audio extrahieren“ (Extract Audio). Die Umwandlung erfolgt lokal auf deinem iPhone oder iPad."
+        "title": "„Audio extrahieren“ öffnen",
+        "text": "Tippe in ClipDock unter „Verarbeitung“ auf „Audio extrahieren“ (Extract Audio). Die Umwandlung erfolgt lokal auf deinem iPhone oder iPad."
       },
       {
-        "title": "Quellvideo aus Fotos oder Dateien auswählen",
-        "text": "Wähle auf „Video auswählen“ (Select Video) „Aus Fotos auswählen“ (Choose from Photos) oder „Aus Dateien auswählen“ (Choose from Files) – auch wenn in ClipDock noch keine Downloads gespeichert sind."
+        "title": "Die Aufnahme auswählen",
+        "text": "Wähle einen vorhandenen Download oder tippe auf „Aus Fotos auswählen“ beziehungsweise „Aus Dateien auswählen“."
       },
       {
-        "title": "Sofortige Extraktion bis zur .m4a-Datei abwarten",
-        "text": "Nach der Auswahl startet der Export direkt ohne weitere Starttaste. Sobald „Verarbeitung abgeschlossen“ (Processing Complete) samt .m4a-Datei erscheint, tippe auf „Datei teilen“ (Share File) – „Fertig“ (Done) schließt die Ansicht ohne Sicherung."
+        "title": "Den Dateinamen prüfen",
+        "text": "Warte auf „Verarbeitung abgeschlossen“. Prüfe, ob der angezeigte Dateiname auf .m4a endet, und tippe auf „Datei teilen“ (Share File)."
       },
       {
-        "title": "Über „In Dateien sichern“ dauerhaft ablegen",
-        "text": "Wähle im Teilen-Menü „In Dateien sichern“ für iCloud Drive oder „Auf meinem iPhone“ (alternativ direkt eine Ziel-App wie Sprachmemos) und spiele die gespeicherte M4A-Datei zur Kontrolle kurz an."
+        "title": "Einen Ordner wählen und die Tonspur anhören",
+        "text": "Tippe auf „In Dateien sichern“. Wähle einen Ordner in iCloud Drive oder unter „Auf meinem iPhone“ und bestätige. Öffne die M4A-Datei dort und höre dir eine Stelle mit gut verständlicher Sprache an."
       }
     ],
     "exampleNote": "Die Screenshots stammen aus der englischen Oberfläche eines iPhone-17-Pro-Max-Simulators mit iOS 26.0; die Anleitung nennt deutsche Bedienelemente. Parameter und Grenzen beziehen sich auf diese Version. Nach der Auswahl wurde direkt M4A erzeugt, ohne Formatmenü. Die Bilder reichen bis zum Teilen-Dialog; abgeschlossenes Speichern in Dateien wird nicht gezeigt. Systemtasten können der Gerätesprache folgen."

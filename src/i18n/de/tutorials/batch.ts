@@ -254,33 +254,33 @@ export const copy: Record<string, TutorialCopy> = {
     "exampleNote": "Die Screenshots zeigen die laufende Warteschlange, keinen vollständigen Abschluss aller Downloads oder erfolgreichen Speichervorgang in Fotos. Die Gesamtzahlen in „Verwaltung“ enthalten weitere Aufgaben und sind keine Bilanz dieser Auswahl. Kontolimits und Medienzahlen gehören zum Beispiel."
   },
   "download-youtube-playlist-iphone": {
-    "title": "Ganze YouTube-Playlist auf dem iPhone im Stapel herunterladen",
-    "description": "Lade mehrere Videos einer YouTube-Playlist auf iPhone oder iPad gesammelt mit ClipDock: Playlist-Link einfügen, Liste laden, gemeinsame Qualität wählen und Warteschlange starten.",
-    "intro": "Öffne in YouTube die Playlist und kopiere ihren Link über „Teilen“. In ClipDock kannst du anschließend einzelne Folgen auswählen und die Anzahl vor dem Download prüfen.",
+    "title": "Videos aus einer YouTube-Playlist auf dem iPhone herunterladen",
+    "description": "Wähle in ClipDock mehrere Folgen einer YouTube-Playlist aus und prüfe vor dem Download, welche Videos geladen und markiert sind.",
+    "intro": "Siehst du in ClipDock unter „Extraktion“ den Reiter „Stapel“ (Batch)? Dort kannst du mehrere Videos aus einer Playlist auswählen. Die kostenlose Version lädt die ersten 2 Seiten der Liste. Fehlt der Reiter, kannst du die gewünschten Videos einzeln über ihre Links aufrufen.",
     "overview": {
-      "title": "Woran erkenne ich den Playlist-Link?",
+      "title": "Welche Folgen kommen in die Warteschlange?",
       "sections": [
         {
-          "title": "Playlist-Adresse statt eines einzelnen Videolinks kopieren",
-          "text": "Teile direkt über die Übersichtsseite der Playlist, damit der Link tatsächlich auf die Liste verweist (etwa mit „/playlist?list=“). Brauchst du ohnehin nur einen einzigen Clip aus der Reihe, bist du im Einzel-Downloader mit direkter Formatwahl schneller am Ziel.",
+          "title": "Den Link zur Playlist erkennen",
+          "text": "Öffne die Übersicht der Playlist und teile die Liste. Ein typischer Link enthält „/playlist?list=“. Wenn du nur eine Folge brauchst, öffne sie und teile das Video selbst.",
           "link": {
-            "label": "Stattdessen ein einzelnes YouTube-Video herunterladen",
+            "label": "Ein einzelnes YouTube-Video herunterladen",
             "href": "/de/articles/download-youtube-video-iphone/"
           }
         },
         {
-          "title": "Kostenlose 2-Seiten-Grenze vs. kostenpflichtiges VIP",
-          "text": "Ein Tippen auf „Liste laden“ holt zunächst nur Titel und Vorschaubilder ab – ein Download startet dabei noch nicht. Die kostenlose Version lädt die ersten 2 Seiten der Liste; für weitere Seiten bei sehr großen Playlists ist kostenpflichtiges VIP erforderlich. „Geladene auswählen“ markiert entsprechend genau die bereits abgerufenen Einträge."
+          "title": "Seiten und Videos auseinanderhalten",
+          "text": "Eine Seite kann viele Videos enthalten. Im Beispiel siehst du eine geladene Seite mit 24 Einträgen. Um über die ersten 2 Seiten hinaus weitere Einträge abzurufen, brauchst du kostenpflichtiges VIP."
         },
         {
-          "title": "Warum weniger Videos erscheinen als YouTube zählt",
-          "text": "YouTubes eigener Zähler schließt oft gelöschte, private oder ausgeblendete Videos ein, die öffentlich nicht abrufbar sind. Vergleiche die zurückgegebenen Titel und die gewählte Anzahl auf der Taste „Zur Download-Warteschlange“, bevor du startest."
+          "title": "Die Zahl auf der Taste prüfen",
+          "text": "„24 items“ zeigt, wie viele Einträge ClipDock geladen hat. „24 selected“ heißt, dass hier alle markiert sind. Die Zahl auf „Add to queue (24)“ gibt an, wie viele du in die Warteschlange aufnehmen willst. Erst danach beginnt der Download."
         },
         {
-          "title": "Folgen danach zusammenfügen oder Untertitel holen",
-          "text": "Nach dem Download liegen alle ausgewählten Videos in „Verwaltung“. Du kannst sie in Fotos sichern, mehrere Teile nahtlos zu einem Clip verbinden oder für einzelne Lektionen zusätzlich die Untertitel als SRT/VTT ziehen.",
+          "title": "Mehrere Folgen als eine Datei speichern",
+          "text": "ClipDock legt für jedes Video einen eigenen Auftrag an. Möchtest du mehrere Folgen hintereinander abspielen, kannst du die fertigen Dateien in der gewünschten Reihenfolge verbinden.",
           "link": {
-            "label": "Heruntergeladene Teile zu einem Video zusammenfügen",
+            "label": "Folgen zu einem Video zusammenfügen",
             "href": "/de/articles/join-videos-iphone/"
           }
         }
@@ -288,36 +288,36 @@ export const copy: Record<string, TutorialCopy> = {
     },
     "tips": [
       {
-        "title": "Es fehlen Videos aus der Playlist",
-        "text": "Prüfe zuerst, ob wirklich der Playlist-Link und nicht die Adresse eines laufenden Einzelvideos kopiert wurde. Private, regionale oder entfernte Beiträge tauchen in der Liste nicht auf – sende nicht einfach die komplette Auswahl doppelt ab, sondern kontrolliere vorher den Inhalt."
+        "title": "Eine bestimmte Folge fehlt",
+        "text": "Prüfe, ob du noch eine weitere Seite laden kannst. Vergleiche die Titel mit der Playlist auf YouTube. Private oder nicht mehr verfügbare Videos können fehlen. Ist eine Folge schon in der Warteschlange, sieh unter „Verwaltung“ nach, wie weit der Download ist."
       }
     ],
     "faq": [
       {
-        "question": "Kann ich mit derselben Methode auch einen ganzen YouTube-Kanal laden?",
-        "answer": "Das Prinzip im Tab „Stapel“ ist ähnlich, allerdings lädt ein Kanallink andere Seitenbereiche als eine Playlist. Prüfe nach „Liste laden“ immer direkt in der Vorschau, welche Beiträge tatsächlich zurückkommen."
+        "question": "Was wählt „Geladene auswählen“ aus?",
+        "answer": "ClipDock berücksichtigt die bereits geladenen Einträge im aktuellen Filter und überspringt bestehende Aufträge. Auch dein verbleibendes Kontingent kann die Auswahl begrenzen. Vergleiche deshalb vor dem Start die Häkchen mit der Zahl auf der Taste."
       },
       {
-        "question": "Landen fertige Playlist-Downloads automatisch in Apple Fotos?",
-        "answer": "Nur wenn du in den „Download-Einstellungen“ die Option „Abgeschlossene Downloads automatisch in Fotos speichern“ einschaltest und den Fotozugriff erlaubst. Sonst bleiben die Videos zunächst in „Verwaltung“ und wandern erst per „In Fotos speichern“ in deine Mediathek."
+        "question": "Erscheinen fertige Downloads automatisch in Fotos?",
+        "answer": "Nur wenn du in den „Download-Einstellungen“ die Option „Abgeschlossene Downloads automatisch in Fotos speichern“ einschaltest und den Fotozugriff erlaubst. Andernfalls öffne den fertigen Download und tippe auf „In Fotos speichern“."
       }
     ],
     "steps": [
       {
-        "title": "Freigabelink der YouTube-Playlist kopieren und einfügen",
-        "text": "Öffne auf YouTube die Playlist-Übersicht, tippe auf Teilen und kopiere den Link. Wechsle in ClipDock zu „Extraktion“ (Extract) → „Stapel“ (Batch) und tippe auf „Einfügen“ (Paste) – achte darauf, dass es der Listenlink und keine einzelne Watch-URL ist."
+        "title": "Den Playlist-Link einfügen",
+        "text": "Kopiere den Link über „Teilen“ auf der Playlist-Seite in YouTube. Öffne in ClipDock „Extraktion“ → „Stapel“ und tippe auf „Einfügen“."
       },
       {
-        "title": "Playlist einlesen und Seitenlimit beachten",
-        "text": "Tippe auf „Liste laden“ (Load list) und warte, bis „Liste wird geladen“ (Loading list) verschwindet. Kostenlos werden die ersten 2 Seiten abgerufen; für umfangreichere Listen ist kostenpflichtiges VIP nötig. Downloads starten erst im nächsten Schritt."
+        "title": "Die Liste laden",
+        "text": "Tippe auf „Liste laden“ (Load list). Prüfe anhand der ersten Titel und Vorschaubilder, ob du die richtige Playlist geöffnet hast."
       },
       {
-        "title": "Folgen markieren, Qualität festlegen und einreihen",
-        "text": "Prüfe den Listennamen, wähle einzelne Videos oder nutze „Geladene auswählen“ (Select loaded) samt Medienfilter. Lege unter „Gemeinsame Qualität“ (Batch quality) die Zielauflösung fest, kontrolliere den Zähler und tippe auf „Zur Download-Warteschlange“ (Add to queue)."
+        "title": "Folgen und Qualität wählen",
+        "text": "Markiere die gewünschten Videos einzeln oder tippe auf „Geladene auswählen“. Im Beispiel übernimmt „Gemeinsame Qualität“ die Download-Einstellungen. Du kannst hier auch eine Auflösung vorgeben. Prüfe die Anzahl und tippe auf „Zur Download-Warteschlange“ (Add to queue)."
       },
       {
-        "title": "Fortschritt und fertige Dateien in „Verwaltung“ prüfen",
-        "text": "Wechsle zu „Verwaltung“ (Manager): Unter „Herunterladen“ (Active im Screenshot) siehst du laufende und wartende Folgen, unter „Abgeschlossen“ (Done) die fertigen Clips und unter „Fehlgeschlagen“ (Failed) eventuelle Abbrüche zum Prüfen."
+        "title": "Den Status einzelner Folgen prüfen",
+        "text": "Öffne „Verwaltung“ (Manager) und suche die Titel unter „Aktiv“, „Fertig“ oder „Fehler“. Die Zähler erfassen auch andere Aufträge. Aus ihnen lässt sich nicht ablesen, wie viele der 24 ausgewählten Videos schon fertig sind."
       }
     ],
     "exampleNote": "Die Screenshots zeigen die laufende Warteschlange, keinen vollständigen Abschluss aller Downloads oder erfolgreichen Speichervorgang in Fotos. Die Gesamtzahlen in „Verwaltung“ enthalten weitere Aufgaben und sind keine Bilanz dieser Auswahl. Kontolimits und Medienzahlen gehören zum Beispiel."

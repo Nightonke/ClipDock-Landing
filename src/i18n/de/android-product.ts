@@ -3,13 +3,13 @@ import type { AndroidProductCopy } from '../android-product';
 export const androidProduct = {
  title: 'ClipDock für Android | Webvideos herunterladen und bearbeiten',
  description: 'Unterstützte Webvideos auf Android speichern, Links über die schwebende Schaltfläche einfügen und lokale Videos schneiden oder konvertieren. Infos zu Gratis-Kontingent und Premium.',
- heading: 'Videos speichern. Weiter gestalten.',
- intro: 'ClipDock für Android vereint Downloads von unterstützten Links, einen Browser für Webvideos, eine Medienbibliothek und lokale Werkzeuge für Video und Audio. Wähle die benötigten Medien, prüfe die verfügbare Qualität und speichere oder teile das Ergebnis.',
+ heading: 'Videos auf Android speichern und bearbeiten',
+ intro: 'Füge den geteilten Link ein oder öffne die Seite im Browser von ClipDock. Wähle vor dem Download aus den verfügbaren Formaten und Qualitätsstufen. Die fertige Datei findest du in der App.',
  requirements: 'Android 8.0 oder neuer · App kostenlos herunterladen · In-App-Käufe',
- featuresTitle: 'Vom Link zur nutzbaren Datei',
+ featuresTitle: 'So lädst du Videos herunter',
  features: [
   { title: 'Von unterstützten Links herunterladen', text: 'Füge einen geteilten Link aus unterstützten Quellen wie X, Instagram, Facebook, TikTok, Douyin, Xiaohongshu oder Bilibili ein. Direkte HTTP-/HTTPS-Links zu Mediendateien und unterstützte HLS-Abrufstreams sind ebenfalls möglich. Wähle aus den Qualitätsstufen und Formaten, die die Quelle bereitstellt. Die Verfügbarkeit hängt vom jeweiligen Link ab.' },
-  { title: 'Kopieren und die schwebende Schaltfläche antippen', text: 'Solange ClipDock geöffnet ist, kannst du das automatische Einfügen oder Herunterladen von Links aktivieren. Um einen in einer anderen App kopierten Link zu verwenden, aktiviere die optionale schwebende Einfügehilfe und erlaube die Anzeige über anderen Apps. Kopiere den Link und tippe dann auf die schwebende Schaltfläche. Bereits gestartete Downloads können mit einer sichtbaren Benachrichtigung im Hintergrund weiterlaufen.' },
+  { title: 'Kopieren und die schwebende Schaltfläche antippen', text: 'Du kannst den Link direkt in ClipDock einfügen oder dort das automatische Einfügen und Herunterladen aktivieren. Willst du in der anderen App bleiben, erlaube die Anzeige über anderen Apps. Kopiere den Link und tippe auf die schwebende Schaltfläche. Den Fortschritt siehst du in den Benachrichtigungen.' },
   { title: 'Ein Video auf einer Webseite finden', text: 'Öffne die Seite im integrierten Webvideo-Browser und starte das Video. Halte ein unterstütztes Video gedrückt oder öffne die Liste erkannter Videos, um eine Ressource auszuwählen. DRM-geschützte Inhalte und Livestreams werden nicht unterstützt. Häufig verwendete Seiten kannst du als Lesezeichen speichern; zuletzt besuchte Adressen lassen sich erneut öffnen.' },
   { title: 'Dateien ordnen und lokal bearbeiten', text: 'Sieh Videos, Bilder und Audiodateien an, benenne sie um, suche, filtere und teile sie. Importiere lokale Medien zum Schneiden, Konvertieren, Zusammenfügen, Anpassen der Bildfläche, Drehen oder Ändern des Tons. Weitere Werkzeuge bieten Wasserzeichen, GIFs, Motion Photos und die Extraktion einzelner Bilder. Prüfe das Ergebnis vor dem Speichern oder Teilen. Verfügbare Optionen hängen von der App-Version und dem Kaufstatus ab.' },
  ],

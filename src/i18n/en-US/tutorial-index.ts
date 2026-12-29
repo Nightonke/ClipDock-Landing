@@ -2,7 +2,7 @@ export const categories = [
   {
     "id": "platform",
     "name": "Downloads",
-    "description": "Save a video, select several posts or export YouTube captions."
+    "description": "Start with a link to a video, profile or playlist. Choose what to save or look for YouTube captions."
   },
   {
     "id": "clipboard",
@@ -22,7 +22,7 @@ export const categories = [
   {
     "id": "tools",
     "name": "File tools",
-    "description": "Trim, join or convert a video, make a GIF or save the audio."
+    "description": "Start with a video in Photos, Files or ClipDock. Trim it, join clips, make a GIF or save the audio."
   }
 ];
 export const platformNotes: Record<string, string> = {

@@ -64,7 +64,7 @@ export const featureSections = [
     "video": "web-long-press",
     "kicker": "Abspielen und verfügbare Videos erkennen",
     "title": "Webvideo abspielen und gedrückt halten",
-    "description": "Öffne „Webvideo“, rufe die gewünschte Seite auf und spiele das Video ab. Überspringe Werbung oder warte, bis sie endet. Halte dann das Video gedrückt, um eine verfügbare Quelle auszuwählen. Über die Erkennungstaste unten kannst du auch die Liste erkannter Videos öffnen. Ob ein Download möglich ist, hängt von der Website und den Zugriffsbedingungen ab.",
+    "description": "Wenn du den Tab für Webvideos siehst, öffne dort die Seite. Warte, bis nach der Werbung der eigentliche Film läuft. Halte das Video gedrückt oder wähle es aus der Trefferliste aus.",
     "points": [
       "Verfügbare Videos auf der Seite erkennen",
       "Die gewünschte Quelle aus der Liste wählen",
@@ -78,7 +78,7 @@ export const featureSections = [
     "video": "batch-playlist",
     "kicker": "Mehrere Dateien herunterladen",
     "title": "Liste laden. Auswahl speichern.",
-    "description": "Füge einen unterstützten Link zu einem Kanal, Profil, einer Playlist oder Hashtag-Seite ein. Lade die Liste, wähle Videos oder Bilder aus und füge sie zur Download-Warteschlange hinzu. Die Liste wird seitenweise geladen; in der kostenlosen Version sind die ersten 2 Seiten verfügbar. Die Ergebnisse enthalten möglicherweise nicht alle Beiträge.",
+    "description": "Wenn du „Stapel“ siehst, füge den Link zu einem Profil oder einer Playlist ein. Lade die Liste und stelle die gewünschten Einträge in die Warteschlange. Die ersten zwei Seiten sind kostenlos, weitere Seiten erfordern ein kostenpflichtiges VIP-Abo oder die VIP-Freischaltung.",
     "points": [
       "Unterstützte Listen ansehen"
     ],
@@ -90,7 +90,7 @@ export const featureSections = [
     "number": "05",
     "kicker": "YouTube-Untertitel extrahieren",
     "title": "Untertitel separat speichern",
-    "description": "Füge einen YouTube-Videolink ein, um vorhandene Untertitel zu extrahieren. Wähle Sprache und Dateiformat und speichere sie in „Dateien“ oder teile sie mit einer anderen App, um sie zu lesen und weiterzuverwenden.",
+    "description": "Wenn der Tab für Untertitel erscheint, füge den Link zum YouTube-Video ein. Wähle eine vorhandene Sprache und prüfe, welche Formate für diese Spur angeboten werden.",
     "points": [
       "Vorhandene automatisch erzeugte Untertitel und mehrere Sprachspuren",
       "Mehrfachauswahl und sieben Formate, darunter SRT und VTT",
@@ -202,7 +202,7 @@ export const tools = [
     "mark": "FRAMES",
     "slug": "capture-video-frames-iphone",
     "title": "Videoaufnahme",
-    "description": "Extrahiere Einzelbilder oder nutze Serienaufnahmen, intelligente Auswahl und die große Bildübersicht."
+    "description": "Ein einzelnes Bild kannst du kostenlos speichern. Serienaufnahmen, intelligente Auswahl und die große Bildübersicht erfordern VIP."
   },
   {
     "mark": "MD5",
@@ -214,11 +214,11 @@ export const tools = [
 export const faqs = [
   {
     "question": "Welche Links unterstützt ClipDock?",
-    "answer": "ClipDock unterstützt YouTube, Sora (OpenAI), Instagram (einschließlich Stories), X (Twitter), TikTok, Threads, Facebook, Vimeo, afreecatv, Tumblr, Triller, Likee, Twitch, Pinterest, Snapchat, Reddit, VK, Dailymotion, SoundCloud, Lemon8, Suno, AcFun, Bilibili, Tmall, Xianyu, Dianping, UC Video, Qutoutiao, Pipixia, Pipigaoxiao, Weibo, Miaopai, Oasis, Xiaokaxiu, Meitu, Meipai, NetEase Cloud Music, CCTV, Xinhua, Huxiu, Huya, Douyu, Tangdou, Ximalaya, Momo, Inke, Xunlei, WIDE, Zuiyou, Eyepetizer, KuRan, Jianying, Qiushibaike, Pear Video und weitere Plattformen. Welche Inhalte heruntergeladen werden können, zeigt das Ergebnis der Link-Extraktion."
+    "answer": "Kopiere für ein einzelnes Video den Link direkt aus dem Beitrag. Für ein Profil oder eine Playlist brauchst du den Reiter „Stapel“. Welche Qualität zur Auswahl steht, hängt vom jeweiligen Video ab."
   },
   {
     "question": "Warum werden manche Links nicht erkannt?",
-    "answer": "Änderungen an Websites, Anmeldepflichten, regionale Einschränkungen, die Netzwerkverbindung, nicht mehr verfügbare Inhalte sowie DRM oder Zugriffskontrollen können die Extraktion verhindern. Prüfe zunächst, ob sich der Link regulär öffnen lässt, und versuche es dann erneut."
+    "answer": "Öffne den Link im Browser. Landest du im Profil, kopiere den Link direkt am Beitrag. Bei einer Anmeldepflicht, regionalen Sperren oder abgelaufenen Links kann das Auslesen scheitern."
   },
   {
     "question": "Wo finde ich heruntergeladene Videos?",
@@ -240,8 +240,8 @@ export const faqs = [
 export const ui = {
   "ogAlt": "ClipDock: Video-Downloader für iPhone, iPad und Android",
   "eyebrow": "iPhone · iPad · Android",
-  "heroLine1": "Link kopieren.",
-  "heroLine2": "Video behalten.",
+  "heroLine1": "Videos per Link laden",
+  "heroLine2": "und direkt bearbeiten",
   "heroDescription": "Speichere Videos, Bilder und Audio von unterstützten Links. Verwalte Dateien und schneide, konvertiere oder skaliere lokale Videos auf iPhone, iPad und Android. Funktionen und unterstützte Quellen unterscheiden sich je nach Plattform.",
   "freeDownload": "Kostenlos laden",
   "qrLabel": "Scannen und ClipDock für iPhone, iPad oder Android wählen",
@@ -257,8 +257,8 @@ export const ui = {
   "progress": "Videofortschritt",
 
   "toolsKicker": "Nach dem Download",
-  "toolsTitle": "Deine Video-Werkzeuge für unterwegs",
-  "toolsDescription": "Mit dem Speichern geht es los. Zuschneiden, umwandeln, zusammenfügen und teilen kannst du ebenfalls direkt in ClipDock.",
+  "toolsTitle": "Videos auf dem Gerät bearbeiten",
+  "toolsDescription": "Wähle eine Aufnahme aus „Fotos“, „Dateien“ oder deinen Downloads. Schneide den Anfang weg, füge Clips zusammen oder ändere das Dateiformat.",
   "readTutorial": "Anleitung lesen",
   "trustKicker": "Funktionen und Grenzen verständlich erklärt",
   "trustTitle": "Was geht. Und wo die Grenzen liegen.",
@@ -272,9 +272,9 @@ export const ui = {
   "trustLabel3": "Nur erlaubte Inhalte speichern",
   "trustText3": "Keine Umgehung von DRM, Bezahlschranken, Zugriffskontrollen oder Plattformbeschränkungen.",
   "faqKicker": "Häufige Fragen",
-  "faqTitle": "Gut informiert zum nächsten Download.",
-  "closingKicker": "Bereit für den nächsten Link?",
-  "closingTitle": "Deine Videos immer griffbereit.",
+  "faqTitle": "Links, Downloads und Speicherorte",
+  "closingKicker": "App Store und Google Play",
+  "closingTitle": "ClipDock für dein Gerät",
   "closingDescription": "Kostenlos im App Store und bei Google Play erhältlich, mit In-App-Käufen. Kostenlose Kontingente und Funktionen unterscheiden sich je nach Plattform.",
   "storeDownload": "Im App Store laden",
   "closingQr": "Scannen und ClipDock für iPhone, iPad oder Android wählen"
